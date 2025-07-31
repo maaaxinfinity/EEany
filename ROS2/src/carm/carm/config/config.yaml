@@ -1,0 +1,5 @@
+# 相机 端口
+camera_port: ”/dev/video0”
+
+# RS485
+rs485_port: "/dev/ttyUSB0"
