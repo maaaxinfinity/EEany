@@ -384,8 +384,8 @@ class VisualServoingNode(Node):
                             )
 
                             L = calculate_interaction_matrix(feature_3d_world, pose, translation)
-                            self.get_logger().info(f"PnP output tvec: {translation.flatten()}")
-                            self.get_logger().info(f"PnP output tvec norm (distance from world origin to camera): {np.linalg.norm(translation):.4f}")
+                            # self.get_logger().info(f"PnP output tvec: {translation.flatten()}")
+                            # self.get_logger().info(f"PnP output tvec norm (distance from world origin to camera): {np.linalg.norm(translation):.4f}")
                             
                             # 计算v_c - 使用棋盘中心的像素坐标作为当前特征
                             feature_3d_world_reshaped = feature_3d_world.reshape(1, 1, 3).astype(np.float32)
@@ -393,7 +393,7 @@ class VisualServoingNode(Node):
                             current_pixel = current_pixel.reshape(2)
                         
                             desired_pixel = np.array([960, 540])
-                            v_c, error = ibvs_control_law(current_pixel, L, desired_pixel, self.intrinsics_matrix, gain=0.5)
+                            v_c, error = ibvs_control_law(current_pixel, L, desired_pixel, self.intrinsics_matrix, gain=0.2)
 
                             # 速度限制
                             max_linear_velocity = 0.1
@@ -410,7 +410,7 @@ class VisualServoingNode(Node):
                                 angular_velocity = angular_velocity * max_angular_velocity / angular_velocity_norm
                             
                             v_c_limited = np.concatenate([linear_velocity, angular_velocity])
-                            
+                            self.get_logger().info(f"Original v_c: {v_c}")                            
                             self.get_logger().info(f"Limited v_c: {v_c_limited}")
                             self.get_logger().info(f"Error: {error}")
                             
@@ -420,8 +420,8 @@ class VisualServoingNode(Node):
                             cmd_vel_msg.linear.y = v_c_limited[1]
                             cmd_vel_msg.linear.z = v_c_limited[2]
                             cmd_vel_msg.angular.x = 0.0 # Should be float
-                            cmd_vel_msg.angular.y = v_c_limited[3]
-                            cmd_vel_msg.angular.z = v_c_limited[4]
+                            cmd_vel_msg.angular.y = v_c_limited[3]  # pitch
+                            cmd_vel_msg.angular.z = v_c_limited[4]  # yaw
                             self.cmd_vel_pub.publish(cmd_vel_msg)
                             
                             # 在图像上绘制当前特征点和期望特征点
@@ -441,6 +441,14 @@ class VisualServoingNode(Node):
                         self.get_logger().error(f"Traceback: {traceback.format_exc()}")
             else:
                 rectangle_corners = None
+                cmd_vel_msg = Twist()
+                cmd_vel_msg.linear.x = 0.0
+                cmd_vel_msg.linear.y = 0.0
+                cmd_vel_msg.linear.z = 0.0
+                cmd_vel_msg.angular.x = 0.0 # Should be float
+                cmd_vel_msg.angular.y = 0.0
+                cmd_vel_msg.angular.z = 0.0
+                self.cmd_vel_pub.publish(cmd_vel_msg)
                 
             # cv2.imshow('corners_img', contour_image)
 

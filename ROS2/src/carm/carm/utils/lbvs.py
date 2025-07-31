@@ -45,11 +45,11 @@ def epnp_calculate_pose(corners):
         rotation_matrix_opt, _ = cv2.Rodrigues(rvec_optimized)
         euler_angles_opt = rotation_matrix_to_euler_angles(rotation_matrix_opt)
         
-        logger.info(f"优化后旋转向量: {rvec_optimized}")
-        logger.info(f"优化后旋转矩阵: {rotation_matrix_opt}")
-        logger.info(f"优化后欧拉角 (ZYX, 度): {euler_angles_opt}")
-        logger.info(f"优化后平移向量: {tvec_optimized}")
-        logger.info(f"最终重投影误差: {final_cost:.6f}")
+        # logger.info(f"优化后旋转向量: {rvec_optimized}")
+        # logger.info(f"优化后旋转矩阵: {rotation_matrix_opt}")
+        # logger.info(f"优化后欧拉角 (ZYX, 度): {euler_angles_opt}")
+        # logger.info(f"优化后平移向量: {tvec_optimized}")
+        # logger.info(f"最终重投影误差: {final_cost:.6f}")
         
         return rvec_optimized, tvec_optimized
     else:
@@ -305,7 +305,7 @@ def draw_simple_coordinate_axes(image, rvec, tvec, axis_length=270, intrinsics_m
                 cv2.putText(image, 'Z', (z_pt[0] + 5, z_pt[1] - 5),
                             cv2.FONT_HERSHEY_SIMPLEX, 0.6, (255, 0, 0), 2)
 
-        logger.info(f"Axes2D - Origin: {origin_pt}, X: {x_pt}, Y: {y_pt}, Z: {z_pt}")
+       # logger.info(f"Axes2D - Origin: {origin_pt}, X: {x_pt}, Y: {y_pt}, Z: {z_pt}")
 
     except Exception as e:
         logger.error(f"draw_simple_coordinate_axes error: {e}")
@@ -333,10 +333,10 @@ def calculate_interaction_matrix(feature_3d_world, rvec, tvec):
     rotated_point = R_wc @ feature_3d_world
     feature_3d_camera = rotated_point + tvec
     
-    logger.info(f"Feature 3D world coordinates: {feature_3d_world.flatten()}")
-    logger.info(f"Rotated feature (R_wc @ feature_3d_world): {rotated_point.flatten()}")
-    logger.info(f"Translation vector (tvec): {tvec.flatten()}")
-    logger.info(f"Final feature in camera coordinates: {feature_3d_camera.flatten()}")
+    # logger.info(f"Feature 3D world coordinates: {feature_3d_world.flatten()}")
+    # logger.info(f"Rotated feature (R_wc @ feature_3d_world): {rotated_point.flatten()}")
+    # logger.info(f"Translation vector (tvec): {tvec.flatten()}")
+    # logger.info(f"Final feature in camera coordinates: {feature_3d_camera.flatten()}")
     
     X_C, Y_C, Z_C = feature_3d_camera.flatten()
 
@@ -360,8 +360,8 @@ def ibvs_control_law(current_features, L, desired_features, intrinsics_matrix, g
     
     error = (current_normalized - desired_normalized).flatten()
     
-    logger.info(f"Pixel coordinates - Current: {current_features}, Desired: {desired_features}")
-    logger.info(f"Normalized coordinates - Current: {current_normalized}, Desired: {desired_normalized}")
+    # logger.info(f"Pixel coordinates - Current: {current_features}, Desired: {desired_features}")
+    # logger.info(f"Normalized coordinates - Current: {current_normalized}, Desired: {desired_normalized}")
     logger.info(f"Normalized error: {error}")
     
     v_c = -gain * np.linalg.pinv(L) @ error
