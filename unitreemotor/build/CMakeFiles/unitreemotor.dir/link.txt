@@ -1,0 +1,1 @@
+/usr/bin/c++  -O3 -rdynamic CMakeFiles/unitreemotor.dir/src/as.cpp.o -o unitreemotor   -L/home/roboter/Control-test/unitreemotor/lib  -Wl,-rpath,/home/roboter/Control-test/unitreemotor/lib -lUnitreeMotorSDK_Linux64 

@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/example.dir/src/example.cpp.o -o bin/example  -Wl,-rpath,/home/wx/Control-test/motor_cpp/build/lib lib/libhaitai_motor.so -lpthread 
