@@ -14,10 +14,7 @@
 class Filter
 {
 public:
-    Filter()
-    {
-        last_value_ = 0.0;
-    }
+    Filter() : last_value_(0.0) {}
 
     double filter(double value, double alpha)
     {
@@ -30,136 +27,144 @@ private:
     double last_value_;
 };
 
-
 class MotorController : public rclcpp::Node
 {
 public:
     MotorController()
     : Node("motor_controller")
     {
+        // Parameter declaration...
+
+
+        // // Get all parameters...
+        // yaw_alpha_ = this->get_parameter("alpha_yaw").as_double();
+        // pitch_alpha_ = this->get_parameter("alpha_pitch").as_double();
+        // motor_port_ = this->get_parameter("motor_port").as_string();
+        // yaw_kp = this->get_parameter("Yaw_PID_Kp").as_double();
+        // pitch_kp = this->get_parameter("Pitch_PID_Kp").as_double();
+
+
         this->declare_parameter<std::string>("motor_port", "/dev/ttyUSB0");
         this->declare_parameter<double>("Yaw_PID_Kp", 100.0);
-        // this->declare_parameter<double>("Yaw_PID_Ki", 0.1);
-        // this->declare_parameter<double>("Yaw_PID_Kd", 0.05);
         this->declare_parameter<double>("Pitch_PID_Kp", 100.0);
-        // this->declare_parameter<double>("Pitch_PID_Ki", 0.1);
-        // this->declare_parameter<double>("Pitch_PID_Kd", 0.05);
-
         this->declare_parameter<double>("alpha_yaw", 0.5);
         this->declare_parameter<double>("alpha_pitch", 0.5);
 
-        // --- Get all parameters ---
-        yaw_alpha_ = this->get_parameter("alpha_yaw").as_double();
-        pitch_alpha_ = this->get_parameter("alpha_pitch").as_double();
-        motor_port_ = this->get_parameter("motor_port").as_string();
-        yaw_kp = this->get_parameter("Yaw_PID_Kp").as_double();
-        pitch_kp = this->get_parameter("Pitch_PID_Kp").as_double();
-        // double yaw_ki = this->get_parameter("Yaw_PID_Ki").as_double();
-        // double yaw_kd = this->get_parameter("Yaw_PID_Kd").as_double();
-        // double pitch_ki = this->get_parameter("Pitch_PID_Ki").as_double();
-        // double pitch_kd = this->get_parameter("Pitch_PID_Kd").as_double();
-
-
+        // Logging...
         RCLCPP_INFO(this->get_logger(), "motor_port: %s", motor_port_.c_str());
         RCLCPP_INFO(this->get_logger(), "Yaw PID parameters: Kp=%.2f", yaw_kp);
         RCLCPP_INFO(this->get_logger(), "Pitch PID parameters: Kp=%.2f", pitch_kp);
         RCLCPP_INFO(this->get_logger(), "Yaw filter alpha: %.2f", yaw_alpha_);
         RCLCPP_INFO(this->get_logger(), "Pitch filter alpha: %.2f", pitch_alpha_);
-        // RCLCPP_INFO(this->get_logger(), "Yaw PID parameters: Kp=%.2f, Ki=%.2f, Kd=%.2f", yaw_kp, yaw_ki, yaw_kd);
-        // RCLCPP_INFO(this->get_logger(), "Pitch PID parameters: Kp=%.2f, Ki=%.2f, Kd=%.2f", pitch_kp, pitch_ki, pitch_kd);
-
-
 
         cmd_vel_subscription_ = this->create_subscription<geometry_msgs::msg::Twist>(
             "cmd_vel", 10, std::bind(&MotorController::cmd_vel_callback, this, std::placeholders::_1));
 
-            
-        // 启动主控制任务线程
-        std::thread t(&MotorController::task, this);
-        t.detach();
+        // OPTIMIZATION 4: Manage the thread's lifetime instead of detaching it.
+        // Start the thread and store it in the member variable.
+        control_thread_ = std::thread(&MotorController::task, this);
+    }
+
+    // OPTIMIZATION 4: Add a destructor to safely shut down the thread.
+    ~MotorController()
+    {
+        // When the MotorController object is destroyed, ensure the thread is finished.
+        if (control_thread_.joinable())
+        {
+            control_thread_.join();
+        }
     }
 
     void cmd_vel_callback(const geometry_msgs::msg::Twist::SharedPtr msg)
     {
-        
-        {
-            std::lock_guard<std::mutex> lock(mutex_);
-            cmd_vel_ = *msg;
-        }
+        std::lock_guard<std::mutex> lock(mutex_);
+        cmd_vel_ = *msg;
     }
 
 private:
-
     void task()
     {
+        RCLCPP_INFO(this->get_logger(), "Control task waiting for rclcpp to be ready...");
+        while (!rclcpp::ok()) {
+            if (!rclcpp::ok()) return; // Exit if shutdown is requested during setup
+            std::this_thread::sleep_for(std::chrono::milliseconds(100));
+        }
 
-        Filter yaw_filter_ = Filter();
-        Filter pitch_filter_ = Filter();
+        Filter yaw_filter;
+        Filter pitch_filter;
 
         RCLCPP_INFO(this->get_logger(), "Control task started.");
         HaitaiMotor motor_pitch(motor_port_, 115200, 0x01, 1.0);
         HaitaiMotor motor_yaw(motor_port_, 115200, 0x02, 1.0);
         
         RCLCPP_INFO(this->get_logger(), "Motors returning to origin...");
-
-        // 等待电机回零完成，具体时间根据你的电机情况调整
         motor_pitch.returnToOriginShortest();
         motor_yaw.returnToOriginShortest();
         std::this_thread::sleep_for(std::chrono::seconds(5));
         RCLCPP_INFO(this->get_logger(), "Motors homed.");
-
-        // 标定完成后，将电机设置到绝对零位，与IMU的零位姿态对齐
-        auto pitch_motor_data = motor_pitch.absolutePositionControl(0);
-        auto yaw_motor_data = motor_yaw.absolutePositionControl(0);
+        
+        auto pitch_data = motor_pitch.absolutePositionControl(0);
+        auto yaw_data = motor_yaw.absolutePositionControl(0);
         RCLCPP_INFO(this->get_logger(), "System calibrated. Entering control loop.");
         
+        // OPTIMIZATION 1: Declare the command variable OUTSIDE the loop.
+        // This makes it "remember" the last command received.
+        geometry_msgs::msg::Twist last_cmd_vel;
 
-        double roll = 0.0, pitch = 0.0, yaw = 0.0;
-        // ------------------ 主控制循环 ------------------
+        // OPTIMIZATION 3: Use a Rate object for efficient, stable loop timing.
+        rclcpp::Rate loop_rate(100); // 100 Hz
+
         while (rclcpp::ok()) 
         {
-            // 读取时间 保持 100Hz
-            geometry_msgs::msg::Twist cmd_vel;
+            // --- Step 1: Get the latest command ---
             {
-                std::unique_lock<std::mutex> lock(mutex_);
-                // 判断是否有新的控制指令
+                std::lock_guard<std::mutex> lock(mutex_);
                 if(cmd_vel_.has_value())
                 {
-                    cmd_vel = cmd_vel_.value();
-                    cmd_vel_.reset();
+                    // A new command has arrived, update our persistent variable
+                    last_cmd_vel = cmd_vel_.value();
+                    cmd_vel_.reset(); // Clear the optional
                 }
             }
 
-            
+            // --- Step 2: Calculate motor speeds from the last command ---
+            double desired_pitch_speed = last_cmd_vel.angular.y * pitch_kp;
+            double desired_yaw_speed = last_cmd_vel.angular.z * yaw_kp;
 
-            pitch = pitch_filter_.filter(cmd_vel.linear.y*yaw_kp, pitch_alpha_);
-            yaw = yaw_filter_.filter(cmd_vel.angular.z*yaw_kp, yaw_alpha_);
-            
-
-            // 输出调试信息
             std::cout << std::fixed << std::setprecision(2)
-                      << "Delta RPY (deg): Roll=" << roll * 180.0/M_PI
-                      << ", Pitch=" << pitch * 180.0/M_PI
-                      << ", Yaw=" << yaw * 180.0/M_PI
-                      << std::endl;
-            // 控制电机
-            motor_pitch.speedClosedLoop(pitch);
-            motor_yaw.speedClosedLoop(yaw);
+            << "Pitch (cmd | filtered): " << desired_pitch_speed << ", Yaw (cmd | filtered): " << desired_yaw_speed <<  std::endl;
+
+
+            // OPTIMIZATION 2: Apply the filter and USE the result.
+            // The filtered value is assigned back to the variable.
+            double filtered_pitch_speed = pitch_filter.filter(desired_pitch_speed, pitch_alpha_);
+            double filtered_yaw_speed = yaw_filter.filter(desired_yaw_speed, yaw_alpha_);
+
+            // --- Step 3: Send commands to motors ---
+            motor_pitch.speedClosedLoop(filtered_pitch_speed);
+            motor_yaw.speedClosedLoop(filtered_yaw_speed);
+
+            // Optional: A cleaner way to print debug info
+
+            // OPTIMIZATION 3: Sleep to maintain the loop rate.
+            loop_rate.sleep();
         }
+        RCLCPP_INFO(this->get_logger(), "Control task finished.");
     }
 
 private:
-    // 线程安全机制
-    double yaw_alpha_ = 0.5;
-    double pitch_alpha_ = 0.8;
-    double yaw_kp = 100.0;
-    double pitch_kp = 100.0;
-
+    double yaw_alpha_{0.5};
+    double pitch_alpha_{0.5};
+    double yaw_kp{100.0};
+    double pitch_kp{100.0};
 
     std::mutex mutex_;
-    std::string motor_port_;
+    std::string motor_port_="/dev/ttyUSB0";
     rclcpp::Subscription<geometry_msgs::msg::Twist>::SharedPtr cmd_vel_subscription_;
     std::optional<geometry_msgs::msg::Twist> cmd_vel_;
+    
+    // OPTIMIZATION 4: Member variable for the thread
+    std::thread control_thread_;
 };
 
 int main(int argc, char * argv[])
@@ -169,176 +174,3 @@ int main(int argc, char * argv[])
     rclcpp::shutdown();
     return 0;
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-// #include <iostream>
-// #include <cmath>
-// #include <vector>
-// #include <string>
-// #include <thread>
-// #include <mutex>
-// #include <optional>
-// #include "rclcpp/rclcpp.hpp"
-// #include "geometry_msgs/msg/twist.hpp"
-// #include "haitai_motor.h"
-// #include <iomanip>
-// #include <chrono>
-
-// class Filter
-// {
-// public:
-//     Filter()
-//     {
-//         last_value_ = 0.0;
-//     }
-
-//     double filter(double value, double alpha)
-//     {
-//         double filtered_value = alpha * value + (1.0 - alpha) * last_value_;
-//         last_value_ = filtered_value;
-//         return filtered_value;
-//     }
-
-// private:
-//     double last_value_;
-// };
-
-
-// class MotorController : public rclcpp::Node
-// {
-// public:
-//     MotorController()
-//     : Node("motor_controller")
-//     {
-//         this->declare_parameter<std::string>("motor_port", "/dev/ttyUSB0");
-//         this->declare_parameter<double>("Yaw_PID_Kp", 100.0);
-//         this->declare_parameter<double>("Pitch_PID_Kp", 100.0);
-//         this->declare_parameter<double>("alpha_yaw", 0.5);
-//         this->declare_parameter<double>("alpha_pitch", 0.5);
-
-//         // --- Get all parameters ---
-//         yaw_alpha_ = this->get_parameter("alpha_yaw").as_double();
-//         pitch_alpha_ = this->get_parameter("alpha_pitch").as_double();
-//         motor_port_ = this->get_parameter("motor_port").as_string();
-//         yaw_kp = this->get_parameter("Yaw_PID_Kp").as_double();
-//         pitch_kp = this->get_parameter("Pitch_PID_Kp").as_double();
-
-//         RCLCPP_INFO(this->get_logger(), "motor_port: %s", motor_port_.c_str());
-
-//         cmd_vel_subscription_ = this->create_subscription<geometry_msgs::msg::Twist>(
-//             "cmd_vel", 10, std::bind(&MotorController::cmd_vel_callback, this, std::placeholders::_1));
-
-//         // 启动主控制任务线程
-//         std::thread t(&MotorController::task, this);
-//         t.detach();
-//     }
-
-//     void cmd_vel_callback(const geometry_msgs::msg::Twist::SharedPtr msg)
-//     {
-//         // 读取控制指令
-//         {
-//             std::lock_guard<std::mutex> lock(mutex_);
-//             // FIX 1: Use assignment (=) instead of .value() to set the optional's value.
-//             cmd_vel_ = *msg;
-//         }
-//     }
-
-// private:
-//     void task()
-//     {
-//         Filter yaw_filter_ = Filter();
-//         Filter pitch_filter_ = Filter();
-
-//         RCLCPP_INFO(this->get_logger(), "Control task started.");
-//         HaitaiMotor motor_pitch(motor_port_, 115200, 0x01, 1.0);
-//         HaitaiMotor motor_yaw(motor_port_, 115200, 0x02, 1.0);
-        
-//         RCLCPP_INFO(this->get_logger(), "Motors returning to origin...");
-
-//         // 等待电机回零完成，具体时间根据你的电机情况调整
-//         motor_pitch.returnToOriginShortest();
-//         motor_yaw.returnToOriginShortest();
-//         std::this_thread::sleep_for(std::chrono::seconds(5));
-//         RCLCPP_INFO(this->get_logger(), "Motors homed.");
-
-//         // 标定完成后，将电机设置到绝对零位，与IMU的零位姿态对齐
-//         motor_pitch.absolutePositionControl(0);
-//         motor_yaw.absolutePositionControl(0);
-//         RCLCPP_INFO(this->get_logger(), "System calibrated. Entering control loop.");
-        
-//         double roll = 0.0, pitch = 0.0, yaw = 0.0;
-
-//         // FIX 2: Declare the command variable outside the loop to persist its value.
-//         geometry_msgs::msg::Twist last_cmd_vel;
-
-//         // ------------------ 主控制循环 ------------------
-//         while (rclcpp::ok()) 
-//         {
-//             // 读取时间 保持 100Hz
-//             auto start_time = std::chrono::steady_clock::now();
-
-//             {
-//                 std::unique_lock<std::mutex> lock(mutex_);
-//                 // Check for a new command
-//                 if(cmd_vel_.has_value())
-//                 {
-//                     // If one exists, update our persistent command variable
-//                     last_cmd_vel = cmd_vel_.value();
-//                     cmd_vel_.reset(); // Clear the optional so we know we've processed it
-//                 }
-//             }
-
-//             // Always use the last received command for control calculations
-//             pitch = pitch_filter_.filter(last_cmd_vel.linear.y * pitch_kp, pitch_alpha_);
-//             yaw = yaw_filter_.filter(last_cmd_vel.angular.z * yaw_kp, yaw_alpha_);
-            
-//             // 输出调试信息
-//             std::cout << std::fixed << std::setprecision(2)
-//                       << "Delta RPY (deg): Roll=" << roll * 180.0/M_PI
-//                       << ", Pitch=" << pitch * 180.0/M_PI
-//                       << ", Yaw=" << yaw * 180.0/M_PI
-//                       << std::endl;
-//             // 控制电机
-//             motor_pitch.speedClosedLoop(pitch);
-//             motor_yaw.speedClosedLoop(yaw);
-//             auto end_time = std::chrono::steady_clock::now();
-//             auto elapsed_time = std::chrono::duration_cast<std::chrono::milliseconds>(end_time - start_time).count();
-//             if(elapsed_time < 10)
-//             {
-//                 std::this_thread::sleep_for(std::chrono::milliseconds(10 - elapsed_time));
-//             }
-//         }
-//     }
-
-// private:
-//     // 线程安全机制
-//     double yaw_alpha_ = 0.5;
-//     double pitch_alpha_ = 0.5;
-//     double yaw_kp = 100.0;
-//     double pitch_kp = 100.0;
-
-//     std::mutex mutex_;
-//     std::string motor_port_;
-//     rclcpp::Subscription<geometry_msgs::msg::Twist>::SharedPtr cmd_vel_subscription_;
-//     std::optional<geometry_msgs::msg::Twist> cmd_vel_;
-// };
-
-// int main(int argc, char * argv[])
-// {
-//     rclcpp::init(argc, argv);
-//     rclcpp::spin(std::make_shared<MotorController>());
-//     rclcpp::shutdown();
-//     return 0;
-// }
