@@ -128,8 +128,8 @@ private:
             }
 
             // --- Step 2: Calculate motor speeds from the last command ---
-            double desired_pitch_speed = last_cmd_vel.angular.y * pitch_kp;
-            double desired_yaw_speed = last_cmd_vel.angular.z * yaw_kp;
+            double desired_pitch_speed = last_cmd_vel.angular.y * pitch_kp+(0-pitch_data["speed"])*kd_yaw;
+            double desired_yaw_speed = last_cmd_vel.angular.z * yaw_kp+(0-yaw_data["speed"])*kd_pitch;
 
             std::cout << std::fixed << std::setprecision(2)
             << "Pitch (cmd | filtered): " << desired_pitch_speed << ", Yaw (cmd | filtered): " << desired_yaw_speed <<  std::endl;
@@ -141,8 +141,8 @@ private:
             double filtered_yaw_speed = yaw_filter.filter(desired_yaw_speed, yaw_alpha_);
 
             // --- Step 3: Send commands to motors ---
-            motor_pitch.speedClosedLoop(filtered_pitch_speed);
-            motor_yaw.speedClosedLoop(filtered_yaw_speed);
+            pitch_data = motor_pitch.speedClosedLoop(filtered_pitch_speed);
+            yaw_data = motor_yaw.speedClosedLoop(filtered_yaw_speed);
 
             // Optional: A cleaner way to print debug info
 
@@ -155,8 +155,10 @@ private:
 private:
     double yaw_alpha_{0.5};
     double pitch_alpha_{0.5};
-    double yaw_kp{100.0};
-    double pitch_kp{100.0};
+    double yaw_kp{150.0};
+    double pitch_kp{150.0};
+    double kd_yaw{0.4};
+    double kd_pitch{0.4};
 
     std::mutex mutex_;
     std::string motor_port_="/dev/ttyUSB0";
