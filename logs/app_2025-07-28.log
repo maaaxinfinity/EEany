@@ -1,0 +1,1218 @@
+2025-07-28 00:05:23.397 | INFO     | __main__:main:13 - Starting application
+2025-07-28 00:05:23.398 | INFO     | components.NavigationBarControl:__init__:13 - Initializing NavigationBarC
+2025-07-28 00:05:23.398 | INFO     | utils.ReadDataFromCV:__init__:9 - ReadDataFromCV initialized
+2025-07-28 00:05:23.398 | INFO     | components.Dashboard:__init__:12 - 项目根目录：F:\Control-test\src
+2025-07-28 00:05:23.398 | INFO     | components.Dashboard:__init__:24 - 使用本地默认图片
+2025-07-28 00:05:23.399 | INFO     | components.Dashboard:__init__:52 - DashboardPage init
+2025-07-28 00:05:23.399 | INFO     | components.VideoCard:__init__:15 - Initializing VideoCardControl
+2025-07-28 00:05:23.399 | INFO     | components.VideoCard:__init__:21 - Looking for default image at: F:\Control-test\src\assets\default.jpg
+2025-07-28 00:05:23.405 | INFO     | components.VideoCard:__init__:24 - Default image file found
+2025-07-28 00:05:23.407 | INFO     | components.VideoCard:__init__:28 - Default image loaded successfully
+2025-07-28 00:05:23.440 | INFO     | components.VideoCard:__init__:35 - Default image processed and encoded
+2025-07-28 00:05:23.440 | INFO     | components.VideoCard:__init__:50 - Creating layout card
+2025-07-28 00:05:23.441 | INFO     | components.VideoCard:__init__:68 - Layout card created successfully
+2025-07-28 00:05:23.441 | INFO     | components.VideoCard:__init__:73 - VideoCardControl initialized successfully
+2025-07-28 00:05:23.441 | INFO     | components.NavigationBarControl:__init__:22 - Creating default video card
+2025-07-28 00:05:23.441 | INFO     | components.VideoCard:VideoCardFactory:107 - Creating new VideoCard
+2025-07-28 00:05:23.441 | INFO     | components.VideoCard:__init__:129 - Initializing VideoCard instance
+2025-07-28 00:05:23.441 | INFO     | components.VideoCard:__init__:168 - VideoCard instance 0 created successfully
+2025-07-28 00:05:23.441 | INFO     | components.VideoCard:VideoCardFactory:114 - VideoCard added to layout
+2025-07-28 00:05:23.442 | INFO     | components.NavigationBarControl:__init__:34 - NavigationBarC initialized successfully
+2025-07-28 00:05:23.442 | INFO     | __main__:main:20 - Application started successfully
+2025-07-28 00:05:24.349 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到1
+2025-07-28 00:05:24.349 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 1
+2025-07-28 00:05:24.349 | INFO     | components.NavigationBarControl:update_control:53 - Switching to video card control
+2025-07-28 00:05:24.349 | INFO     | components.NavigationBarControl:update_control:56 - VideoCardControl added to controls
+2025-07-28 00:05:24.349 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:05:24.350 | INFO     | components.NavigationBarControl:update_control:65 - Page updated successfully
+2025-07-28 00:07:16.810 | INFO     | __main__:main:13 - Starting application
+2025-07-28 00:07:16.810 | INFO     | components.NavigationBarControl:__init__:13 - Initializing NavigationBarC
+2025-07-28 00:07:16.811 | INFO     | utils.ReadDataFromCV:__init__:9 - ReadDataFromCV initialized
+2025-07-28 00:07:16.811 | INFO     | components.Dashboard:__init__:12 - 项目根目录：F:\Control-test\src
+2025-07-28 00:07:16.811 | INFO     | components.Dashboard:__init__:24 - 使用本地默认图片
+2025-07-28 00:07:16.811 | INFO     | components.Dashboard:__init__:52 - DashboardPage init
+2025-07-28 00:07:16.811 | INFO     | components.VideoCard:__init__:15 - Initializing VideoCardControl
+2025-07-28 00:07:16.811 | INFO     | components.VideoCard:__init__:21 - Looking for default image at: F:\Control-test\src\assets\default.jpg
+2025-07-28 00:07:16.811 | INFO     | components.VideoCard:__init__:24 - Default image file found
+2025-07-28 00:07:16.813 | INFO     | components.VideoCard:__init__:28 - Default image loaded successfully
+2025-07-28 00:07:16.844 | INFO     | components.VideoCard:__init__:35 - Default image processed and encoded
+2025-07-28 00:07:16.844 | INFO     | components.VideoCard:__init__:50 - Creating layout
+2025-07-28 00:07:16.844 | INFO     | components.VideoCard:__init__:63 - VideoCardControl initialized successfully
+2025-07-28 00:07:16.845 | INFO     | components.NavigationBarControl:__init__:22 - Creating default video card
+2025-07-28 00:07:16.845 | INFO     | components.VideoCard:VideoCardFactory:97 - Creating new VideoCard
+2025-07-28 00:07:16.845 | INFO     | components.VideoCard:__init__:127 - Initializing VideoCard instance
+2025-07-28 00:07:16.845 | INFO     | components.VideoCard:__init__:160 - VideoCard instance 0 created successfully
+2025-07-28 00:07:16.845 | INFO     | components.VideoCard:VideoCardFactory:104 - VideoCard added to layout
+2025-07-28 00:07:16.845 | INFO     | components.NavigationBarControl:__init__:34 - NavigationBarC initialized successfully
+2025-07-28 00:07:16.846 | INFO     | __main__:main:20 - Application started successfully
+2025-07-28 00:07:18.845 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到2
+2025-07-28 00:07:18.845 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 2
+2025-07-28 00:07:18.845 | INFO     | components.NavigationBarControl:update_control:58 - Switching to info page
+2025-07-28 00:07:18.845 | INFO     | components.NavigationBarControl:update_control:61 - Info page added to controls
+2025-07-28 00:07:18.847 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:07:18.847 | INFO     | components.NavigationBarControl:update_control:65 - Page updated successfully
+2025-07-28 00:07:20.778 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到1
+2025-07-28 00:07:20.778 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 1
+2025-07-28 00:07:20.779 | INFO     | components.NavigationBarControl:update_control:53 - Switching to video card control
+2025-07-28 00:07:20.779 | INFO     | components.NavigationBarControl:update_control:56 - VideoCardControl added to controls
+2025-07-28 00:07:20.779 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:07:20.779 | INFO     | components.NavigationBarControl:update_control:65 - Page updated successfully
+2025-07-28 00:09:50.048 | INFO     | __main__:main:13 - Starting application
+2025-07-28 00:09:50.049 | INFO     | components.NavigationBarControl:__init__:13 - Initializing NavigationBarC
+2025-07-28 00:09:50.049 | INFO     | utils.ReadDataFromCV:__init__:9 - ReadDataFromCV initialized
+2025-07-28 00:09:50.049 | INFO     | components.Dashboard:__init__:12 - 项目根目录：F:\Control-test\src
+2025-07-28 00:09:50.050 | INFO     | components.Dashboard:__init__:24 - 使用本地默认图片
+2025-07-28 00:09:50.050 | INFO     | components.Dashboard:__init__:52 - DashboardPage init
+2025-07-28 00:09:50.050 | INFO     | components.VideoCard:__init__:15 - Initializing VideoCardControl
+2025-07-28 00:09:50.050 | INFO     | components.VideoCard:__init__:21 - Looking for default image at: F:\Control-test\src\assets\default.jpg
+2025-07-28 00:09:50.050 | INFO     | components.VideoCard:__init__:24 - Default image file found
+2025-07-28 00:09:50.052 | INFO     | components.VideoCard:__init__:28 - Default image loaded successfully
+2025-07-28 00:09:50.084 | INFO     | components.VideoCard:__init__:35 - Default image processed and encoded
+2025-07-28 00:09:50.084 | INFO     | components.VideoCard:__init__:50 - Creating minimal layout
+2025-07-28 00:09:50.084 | INFO     | components.VideoCard:__init__:59 - VideoCardControl initialized successfully with minimal layout
+2025-07-28 00:09:50.084 | INFO     | components.NavigationBarControl:__init__:22 - Creating default video card
+2025-07-28 00:09:50.084 | INFO     | components.VideoCard:VideoCardFactory:88 - Creating simplified VideoCard
+2025-07-28 00:09:50.085 | ERROR    | components.VideoCard:VideoCardFactory:121 - Error creating simplified VideoCard: module 'flet' has no attribute 'colors'
+2025-07-28 00:09:50.085 | ERROR    | components.VideoCard:VideoCardFactory:122 - module 'flet' has no attribute 'colors'
+Traceback (most recent call last):
+
+  File "E:\miniforge\Lib\threading.py", line 1032, in _bootstrap
+    self._bootstrap_inner()
+    │    └ <function Thread._bootstrap_inner at 0x000001A040173E20>
+    └ <Thread(ThreadPoolExecutor-0_0, started 35108)>
+  File "E:\miniforge\Lib\threading.py", line 1075, in _bootstrap_inner
+    self.run()
+    │    └ <function Thread.run at 0x000001A040173B00>
+    └ <Thread(ThreadPoolExecutor-0_0, started 35108)>
+  File "E:\miniforge\Lib\threading.py", line 1012, in run
+    self._target(*self._args, **self._kwargs)
+    │    │        │    │        │    └ {}
+    │    │        │    │        └ <Thread(ThreadPoolExecutor-0_0, started 35108)>
+    │    │        │    └ (<weakref at 0x000001A06A4F7B50; to 'ThreadPoolExecutor' at 0x000001A06A4BA270>, <_queue.SimpleQueue object at 0x000001A06A4D...
+    │    │        └ <Thread(ThreadPoolExecutor-0_0, started 35108)>
+    │    └ <function _worker at 0x000001A040D94CC0>
+    └ <Thread(ThreadPoolExecutor-0_0, started 35108)>
+  File "E:\miniforge\Lib\concurrent\futures\thread.py", line 93, in _worker
+    work_item.run()
+    │         └ <function _WorkItem.run at 0x000001A040D96340>
+    └ <concurrent.futures.thread._WorkItem object at 0x000001A06A4EF560>
+  File "E:\miniforge\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             │    │   │    │       │    └ {}
+             │    │   │    │       └ <concurrent.futures.thread._WorkItem object at 0x000001A06A4EF560>
+             │    │   │    └ (Page(id='page', route='/', pwa='false', web='false', debug='false', platform='windows', platformbrightness='light', media='{...
+             │    │   └ <concurrent.futures.thread._WorkItem object at 0x000001A06A4EF560>
+             │    └ <function main at 0x000001A042BA4360>
+             └ <concurrent.futures.thread._WorkItem object at 0x000001A06A4EF560>
+
+  File "F:\Control-test\src\app.py", line 18, in main
+    nav = NavigationBarC(page)
+          │              └ Page(id='page', route='/', pwa='false', web='false', debug='false', platform='windows', platformbrightness='light', media='{"...
+          └ <class 'components.NavigationBarControl.NavigationBarC'>
+
+  File "F:\Control-test\src\components\NavigationBarControl.py", line 23, in __init__
+    self.VideoCardControl.VideoCardFactory()
+    │    │                └ <function VideoCardControl.VideoCardFactory at 0x000001A06A4E9D00>
+    │    └ VideoCardControl(expand=1)
+    └ NavigationBarC()
+
+> File "F:\Control-test\src\components\VideoCard.py", line 100, in VideoCardFactory
+    bgcolor=ft.colors.GREY_300
+            └ <module 'flet' from 'E:\\miniforge\\Lib\\site-packages\\flet\\__init__.py'>
+
+AttributeError: module 'flet' has no attribute 'colors'. Did you mean: 'Colors'?
+2025-07-28 00:09:50.090 | INFO     | components.NavigationBarControl:__init__:34 - NavigationBarC initialized successfully
+2025-07-28 00:09:50.090 | INFO     | __main__:main:20 - Application started successfully
+2025-07-28 00:09:55.823 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到2
+2025-07-28 00:09:55.824 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 2
+2025-07-28 00:09:55.824 | INFO     | components.NavigationBarControl:update_control:58 - Switching to info page
+2025-07-28 00:09:55.824 | INFO     | components.NavigationBarControl:update_control:61 - Info page added to controls
+2025-07-28 00:09:55.825 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:09:55.825 | INFO     | components.NavigationBarControl:update_control:65 - Page updated successfully
+2025-07-28 00:09:56.687 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到1
+2025-07-28 00:09:56.687 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 1
+2025-07-28 00:09:56.687 | INFO     | components.NavigationBarControl:update_control:53 - Switching to video card control
+2025-07-28 00:09:56.687 | INFO     | components.NavigationBarControl:update_control:56 - VideoCardControl added to controls
+2025-07-28 00:09:56.687 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:09:56.688 | INFO     | components.NavigationBarControl:update_control:65 - Page updated successfully
+2025-07-28 00:12:04.836 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到2
+2025-07-28 00:12:04.836 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 2
+2025-07-28 00:12:04.836 | INFO     | components.NavigationBarControl:update_control:58 - Switching to info page
+2025-07-28 00:12:04.836 | INFO     | components.NavigationBarControl:update_control:61 - Info page added to controls
+2025-07-28 00:12:04.837 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:12:04.837 | INFO     | components.NavigationBarControl:update_control:65 - Page updated successfully
+2025-07-28 00:12:06.074 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到0
+2025-07-28 00:12:06.074 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 0
+2025-07-28 00:12:06.074 | INFO     | components.NavigationBarControl:update_control:48 - Switching to dashboard
+2025-07-28 00:12:06.074 | INFO     | components.NavigationBarControl:update_control:51 - Dashboard added to controls
+2025-07-28 00:12:06.074 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:12:06.075 | INFO     | components.NavigationBarControl:update_control:65 - Page updated successfully
+2025-07-28 00:12:06.975 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到1
+2025-07-28 00:12:06.976 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 1
+2025-07-28 00:12:06.976 | INFO     | components.NavigationBarControl:update_control:53 - Switching to video card control
+2025-07-28 00:12:06.976 | INFO     | components.NavigationBarControl:update_control:56 - VideoCardControl added to controls
+2025-07-28 00:12:06.976 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:12:06.976 | INFO     | components.NavigationBarControl:update_control:65 - Page updated successfully
+2025-07-28 00:12:17.766 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到0
+2025-07-28 00:12:17.766 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 0
+2025-07-28 00:12:17.766 | INFO     | components.NavigationBarControl:update_control:48 - Switching to dashboard
+2025-07-28 00:12:17.766 | INFO     | components.NavigationBarControl:update_control:51 - Dashboard added to controls
+2025-07-28 00:12:17.766 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:12:17.767 | INFO     | components.NavigationBarControl:update_control:65 - Page updated successfully
+2025-07-28 00:12:18.333 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到2
+2025-07-28 00:12:18.334 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 2
+2025-07-28 00:12:18.334 | INFO     | components.NavigationBarControl:update_control:58 - Switching to info page
+2025-07-28 00:12:18.334 | INFO     | components.NavigationBarControl:update_control:61 - Info page added to controls
+2025-07-28 00:12:18.334 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:12:18.335 | INFO     | components.NavigationBarControl:update_control:65 - Page updated successfully
+2025-07-28 00:12:18.728 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到1
+2025-07-28 00:12:18.728 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 1
+2025-07-28 00:12:18.728 | INFO     | components.NavigationBarControl:update_control:53 - Switching to video card control
+2025-07-28 00:12:18.728 | INFO     | components.NavigationBarControl:update_control:56 - VideoCardControl added to controls
+2025-07-28 00:12:18.728 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:12:18.729 | INFO     | components.NavigationBarControl:update_control:65 - Page updated successfully
+2025-07-28 00:12:19.082 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到0
+2025-07-28 00:12:19.082 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 0
+2025-07-28 00:12:19.083 | INFO     | components.NavigationBarControl:update_control:48 - Switching to dashboard
+2025-07-28 00:12:19.083 | INFO     | components.NavigationBarControl:update_control:51 - Dashboard added to controls
+2025-07-28 00:12:19.083 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:12:19.083 | INFO     | components.NavigationBarControl:update_control:65 - Page updated successfully
+2025-07-28 00:12:19.458 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到1
+2025-07-28 00:12:19.458 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 1
+2025-07-28 00:12:19.459 | INFO     | components.NavigationBarControl:update_control:53 - Switching to video card control
+2025-07-28 00:12:19.459 | INFO     | components.NavigationBarControl:update_control:56 - VideoCardControl added to controls
+2025-07-28 00:12:19.459 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:12:19.459 | INFO     | components.NavigationBarControl:update_control:65 - Page updated successfully
+2025-07-28 00:12:19.816 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到2
+2025-07-28 00:12:19.816 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 2
+2025-07-28 00:12:19.817 | INFO     | components.NavigationBarControl:update_control:58 - Switching to info page
+2025-07-28 00:12:19.817 | INFO     | components.NavigationBarControl:update_control:61 - Info page added to controls
+2025-07-28 00:12:19.817 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:12:19.818 | INFO     | components.NavigationBarControl:update_control:65 - Page updated successfully
+2025-07-28 00:12:20.877 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到0
+2025-07-28 00:12:20.878 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 0
+2025-07-28 00:12:20.878 | INFO     | components.NavigationBarControl:update_control:48 - Switching to dashboard
+2025-07-28 00:12:20.878 | INFO     | components.NavigationBarControl:update_control:51 - Dashboard added to controls
+2025-07-28 00:12:20.878 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:12:20.879 | INFO     | components.NavigationBarControl:update_control:65 - Page updated successfully
+2025-07-28 00:12:23.593 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到1
+2025-07-28 00:12:23.593 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 1
+2025-07-28 00:12:23.593 | INFO     | components.NavigationBarControl:update_control:53 - Switching to video card control
+2025-07-28 00:12:23.593 | INFO     | components.NavigationBarControl:update_control:56 - VideoCardControl added to controls
+2025-07-28 00:12:23.593 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:12:23.594 | INFO     | components.NavigationBarControl:update_control:65 - Page updated successfully
+2025-07-28 00:12:24.441 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到0
+2025-07-28 00:12:24.442 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 0
+2025-07-28 00:12:24.442 | INFO     | components.NavigationBarControl:update_control:48 - Switching to dashboard
+2025-07-28 00:12:24.442 | INFO     | components.NavigationBarControl:update_control:51 - Dashboard added to controls
+2025-07-28 00:12:24.442 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:12:24.442 | INFO     | components.NavigationBarControl:update_control:65 - Page updated successfully
+2025-07-28 00:12:28.242 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到1
+2025-07-28 00:12:28.242 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 1
+2025-07-28 00:12:28.242 | INFO     | components.NavigationBarControl:update_control:53 - Switching to video card control
+2025-07-28 00:12:28.242 | INFO     | components.NavigationBarControl:update_control:56 - VideoCardControl added to controls
+2025-07-28 00:12:28.242 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:12:28.242 | INFO     | components.NavigationBarControl:update_control:65 - Page updated successfully
+2025-07-28 00:12:30.492 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到0
+2025-07-28 00:12:30.492 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 0
+2025-07-28 00:12:30.492 | INFO     | components.NavigationBarControl:update_control:48 - Switching to dashboard
+2025-07-28 00:12:30.492 | INFO     | components.NavigationBarControl:update_control:51 - Dashboard added to controls
+2025-07-28 00:12:30.493 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:12:30.493 | INFO     | components.NavigationBarControl:update_control:65 - Page updated successfully
+2025-07-28 00:12:32.620 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到1
+2025-07-28 00:12:32.620 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 1
+2025-07-28 00:12:32.620 | INFO     | components.NavigationBarControl:update_control:53 - Switching to video card control
+2025-07-28 00:12:32.620 | INFO     | components.NavigationBarControl:update_control:56 - VideoCardControl added to controls
+2025-07-28 00:12:32.620 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:12:32.621 | INFO     | components.NavigationBarControl:update_control:65 - Page updated successfully
+2025-07-28 00:12:33.337 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到0
+2025-07-28 00:12:33.337 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 0
+2025-07-28 00:12:33.337 | INFO     | components.NavigationBarControl:update_control:48 - Switching to dashboard
+2025-07-28 00:12:33.337 | INFO     | components.NavigationBarControl:update_control:51 - Dashboard added to controls
+2025-07-28 00:12:33.337 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:12:33.338 | INFO     | components.NavigationBarControl:update_control:65 - Page updated successfully
+2025-07-28 00:12:34.073 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到1
+2025-07-28 00:12:34.074 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 1
+2025-07-28 00:12:34.074 | INFO     | components.NavigationBarControl:update_control:53 - Switching to video card control
+2025-07-28 00:12:34.074 | INFO     | components.NavigationBarControl:update_control:56 - VideoCardControl added to controls
+2025-07-28 00:12:34.074 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:12:34.074 | INFO     | components.NavigationBarControl:update_control:65 - Page updated successfully
+2025-07-28 00:12:34.947 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到2
+2025-07-28 00:12:34.947 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 2
+2025-07-28 00:12:34.947 | INFO     | components.NavigationBarControl:update_control:58 - Switching to info page
+2025-07-28 00:12:34.947 | INFO     | components.NavigationBarControl:update_control:61 - Info page added to controls
+2025-07-28 00:12:34.948 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:12:34.948 | INFO     | components.NavigationBarControl:update_control:65 - Page updated successfully
+2025-07-28 00:12:36.193 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到1
+2025-07-28 00:12:36.193 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 1
+2025-07-28 00:12:36.193 | INFO     | components.NavigationBarControl:update_control:53 - Switching to video card control
+2025-07-28 00:12:36.194 | INFO     | components.NavigationBarControl:update_control:56 - VideoCardControl added to controls
+2025-07-28 00:12:36.194 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:12:36.194 | INFO     | components.NavigationBarControl:update_control:65 - Page updated successfully
+2025-07-28 00:12:36.960 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到0
+2025-07-28 00:12:36.960 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 0
+2025-07-28 00:12:36.960 | INFO     | components.NavigationBarControl:update_control:48 - Switching to dashboard
+2025-07-28 00:12:36.960 | INFO     | components.NavigationBarControl:update_control:51 - Dashboard added to controls
+2025-07-28 00:12:36.960 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:12:36.961 | INFO     | components.NavigationBarControl:update_control:65 - Page updated successfully
+2025-07-28 00:13:02.085 | INFO     | __main__:main:13 - Starting application
+2025-07-28 00:13:02.087 | INFO     | components.NavigationBarControl:__init__:13 - Initializing NavigationBarC
+2025-07-28 00:13:02.087 | INFO     | utils.ReadDataFromCV:__init__:9 - ReadDataFromCV initialized
+2025-07-28 00:13:02.087 | INFO     | components.Dashboard:__init__:12 - 项目根目录：F:\Control-test\src
+2025-07-28 00:13:02.088 | INFO     | components.Dashboard:__init__:24 - 使用本地默认图片
+2025-07-28 00:13:02.088 | INFO     | components.Dashboard:__init__:52 - DashboardPage init
+2025-07-28 00:13:02.088 | INFO     | components.VideoCard:__init__:15 - Initializing VideoCardControl
+2025-07-28 00:13:02.088 | INFO     | components.VideoCard:__init__:21 - Looking for default image at: F:\Control-test\src\assets\default.jpg
+2025-07-28 00:13:02.089 | INFO     | components.VideoCard:__init__:24 - Default image file found
+2025-07-28 00:13:02.091 | INFO     | components.VideoCard:__init__:28 - Default image loaded successfully
+2025-07-28 00:13:02.119 | INFO     | components.VideoCard:__init__:35 - Default image processed and encoded
+2025-07-28 00:13:02.120 | INFO     | components.VideoCard:__init__:50 - Creating minimal layout
+2025-07-28 00:13:02.120 | INFO     | components.VideoCard:__init__:59 - VideoCardControl initialized successfully with minimal layout
+2025-07-28 00:13:02.120 | INFO     | components.NavigationBarControl:__init__:22 - Creating default video card
+2025-07-28 00:13:02.120 | INFO     | components.VideoCard:VideoCardFactory:88 - Creating simplified VideoCard
+2025-07-28 00:13:02.120 | INFO     | components.VideoCard:VideoCardFactory:112 - Simplified VideoCard created and added
+2025-07-28 00:13:02.120 | INFO     | components.NavigationBarControl:__init__:34 - NavigationBarC initialized successfully
+2025-07-28 00:13:02.122 | INFO     | __main__:main:20 - Application started successfully
+2025-07-28 00:13:03.722 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到1
+2025-07-28 00:13:03.722 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 1
+2025-07-28 00:13:03.722 | INFO     | components.NavigationBarControl:update_control:53 - Switching to video card control
+2025-07-28 00:13:03.722 | INFO     | components.NavigationBarControl:update_control:56 - VideoCardControl added to controls
+2025-07-28 00:13:03.722 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:13:03.723 | INFO     | components.NavigationBarControl:update_control:65 - Page updated successfully
+2025-07-28 00:13:07.061 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到2
+2025-07-28 00:13:07.062 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 2
+2025-07-28 00:13:07.062 | INFO     | components.NavigationBarControl:update_control:58 - Switching to info page
+2025-07-28 00:13:07.062 | INFO     | components.NavigationBarControl:update_control:61 - Info page added to controls
+2025-07-28 00:13:07.063 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:13:07.063 | INFO     | components.NavigationBarControl:update_control:65 - Page updated successfully
+2025-07-28 00:13:07.925 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到0
+2025-07-28 00:13:07.925 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 0
+2025-07-28 00:13:07.925 | INFO     | components.NavigationBarControl:update_control:48 - Switching to dashboard
+2025-07-28 00:13:07.926 | INFO     | components.NavigationBarControl:update_control:51 - Dashboard added to controls
+2025-07-28 00:13:07.926 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:13:07.927 | INFO     | components.NavigationBarControl:update_control:65 - Page updated successfully
+2025-07-28 00:13:08.631 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到1
+2025-07-28 00:13:08.631 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 1
+2025-07-28 00:13:08.631 | INFO     | components.NavigationBarControl:update_control:53 - Switching to video card control
+2025-07-28 00:13:08.631 | INFO     | components.NavigationBarControl:update_control:56 - VideoCardControl added to controls
+2025-07-28 00:13:08.631 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:13:08.632 | INFO     | components.NavigationBarControl:update_control:65 - Page updated successfully
+2025-07-28 00:16:10.159 | INFO     | __main__:main:13 - Starting application
+2025-07-28 00:16:10.161 | INFO     | components.NavigationBarControl:__init__:13 - Initializing NavigationBarC
+2025-07-28 00:16:10.161 | INFO     | utils.ReadDataFromCV:__init__:9 - ReadDataFromCV initialized
+2025-07-28 00:16:10.162 | INFO     | components.Dashboard:__init__:12 - 项目根目录：F:\Control-test\src
+2025-07-28 00:16:10.162 | INFO     | components.Dashboard:__init__:24 - 使用本地默认图片
+2025-07-28 00:16:10.164 | INFO     | components.Dashboard:__init__:52 - DashboardPage init
+2025-07-28 00:16:10.164 | INFO     | components.VideoCard:__init__:15 - Initializing VideoCardControl
+2025-07-28 00:16:10.164 | INFO     | components.VideoCard:__init__:21 - Looking for default image at: F:\Control-test\src\assets\default.jpg
+2025-07-28 00:16:10.164 | INFO     | components.VideoCard:__init__:24 - Default image file found
+2025-07-28 00:16:10.169 | INFO     | components.VideoCard:__init__:28 - Default image loaded successfully
+2025-07-28 00:16:10.214 | INFO     | components.VideoCard:__init__:35 - Default image processed and encoded
+2025-07-28 00:16:10.214 | INFO     | components.VideoCard:__init__:50 - Creating minimal layout
+2025-07-28 00:16:10.215 | INFO     | components.VideoCard:__init__:65 - VideoCardControl initialized successfully with minimal layout
+2025-07-28 00:16:10.215 | INFO     | components.NavigationBarControl:__init__:22 - Creating default video card
+2025-07-28 00:16:10.215 | INFO     | components.VideoCard:VideoCardFactory:92 - Creating simplified VideoCard
+2025-07-28 00:16:10.215 | INFO     | components.VideoCard:VideoCardFactory:116 - Simplified VideoCard created and added
+2025-07-28 00:16:10.216 | INFO     | components.NavigationBarControl:__init__:34 - NavigationBarC initialized successfully
+2025-07-28 00:16:10.217 | INFO     | __main__:main:20 - Application started successfully
+2025-07-28 00:16:11.188 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到1
+2025-07-28 00:16:11.188 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 1
+2025-07-28 00:16:11.188 | INFO     | components.NavigationBarControl:update_control:53 - Switching to video card control
+2025-07-28 00:16:11.188 | INFO     | components.NavigationBarControl:update_control:56 - VideoCardControl added to controls
+2025-07-28 00:16:11.189 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:16:11.189 | ERROR    | components.NavigationBarControl:update_control:67 - Error updating control for index 1: 'mappingproxy' object has no attribute '__dict__'
+2025-07-28 00:16:11.189 | ERROR    | components.NavigationBarControl:update_control:68 - 'mappingproxy' object has no attribute '__dict__'
+Traceback (most recent call last):
+
+  File "E:\miniforge\Lib\threading.py", line 1032, in _bootstrap
+    self._bootstrap_inner()
+    │    └ <function Thread._bootstrap_inner at 0x0000019F33C73E20>
+    └ <Thread(ThreadPoolExecutor-0_0, started 41852)>
+  File "E:\miniforge\Lib\threading.py", line 1075, in _bootstrap_inner
+    self.run()
+    │    └ <function Thread.run at 0x0000019F33C73B00>
+    └ <Thread(ThreadPoolExecutor-0_0, started 41852)>
+  File "E:\miniforge\Lib\threading.py", line 1012, in run
+    self._target(*self._args, **self._kwargs)
+    │    │        │    │        │    └ {}
+    │    │        │    │        └ <Thread(ThreadPoolExecutor-0_0, started 41852)>
+    │    │        │    └ (<weakref at 0x0000019F5E027A60; to 'ThreadPoolExecutor' at 0x0000019F36668CE0>, <_queue.SimpleQueue object at 0x0000019F5E00...
+    │    │        └ <Thread(ThreadPoolExecutor-0_0, started 41852)>
+    │    └ <function _worker at 0x0000019F348B4CC0>
+    └ <Thread(ThreadPoolExecutor-0_0, started 41852)>
+  File "E:\miniforge\Lib\concurrent\futures\thread.py", line 93, in _worker
+    work_item.run()
+    │         └ <function _WorkItem.run at 0x0000019F348B6340>
+    └ <concurrent.futures.thread._WorkItem object at 0x0000019F5E01F440>
+  File "E:\miniforge\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             │    │   │    │       │    └ {}
+             │    │   │    │       └ <concurrent.futures.thread._WorkItem object at 0x0000019F5E01F440>
+             │    │   │    └ ()
+             │    │   └ <concurrent.futures.thread._WorkItem object at 0x0000019F5E01F440>
+             │    └ functools.partial(<function Page.__context_wrapper.<locals>.wrapper at 0x0000019F5E02F7E0>, ControlEvent(target='_2', name='c...
+             └ <concurrent.futures.thread._WorkItem object at 0x0000019F5E01F440>
+  File "E:\miniforge\Lib\site-packages\flet\core\page.py", line 906, in wrapper
+    handler(*args)
+    │        └ (ControlEvent(target='_2', name='change', data='1', control=NavigationBar(selectedindex='1'), page=Page(id='page', route='/',...
+    └ <bound method NavigationBarC.on_nav_change of NavigationBarC()>
+
+  File "F:\Control-test\src\components\NavigationBarControl.py", line 41, in on_nav_change
+    self.update_control(e.control.selected_index)
+    │    │              │ │       └ <property object at 0x0000019F35892390>
+    │    │              │ └ NavigationBar(selectedindex='1')
+    │    │              └ ControlEvent(target='_2', name='change', data='1', control=NavigationBar(selectedindex='1'), page=Page(id='page', route='/', ...
+    │    └ <function NavigationBarC.update_control at 0x0000019F5E01AFC0>
+    └ NavigationBarC()
+
+> File "F:\Control-test\src\components\NavigationBarControl.py", line 64, in update_control
+    self.page.update()
+    │    └ <property object at 0x0000019F34BADE90>
+    └ NavigationBarC()
+
+  File "E:\miniforge\Lib\site-packages\flet\core\page.py", line 735, in update
+    r = self.__update(self)
+        │             └ Page(id='page', route='/', pwa='false', web='false', debug='false', platform='windows', platformbrightness='light', media='{"...
+        └ Page(id='page', route='/', pwa='false', web='false', debug='false', platform='windows', platformbrightness='light', media='{"...
+  File "E:\miniforge\Lib\site-packages\flet\core\page.py", line 801, in __update
+    commands, added_controls, removed_controls = self.__prepare_update(*controls)
+                                                 │                      └ (Page(id='page', route='/', pwa='false', web='false', debug='false', platform='windows', platformbrightness='light', media='{...
+                                                 └ Page(id='page', route='/', pwa='false', web='false', debug='false', platform='windows', platformbrightness='light', media='{"...
+  File "E:\miniforge\Lib\site-packages\flet\core\page.py", line 817, in __prepare_update
+    control.build_update_commands(
+    │       └ <function Control.build_update_commands at 0x0000019F34B991C0>
+    └ Page(id='page', route='/', pwa='false', web='false', debug='false', platform='windows', platformbrightness='light', media='{"...
+  File "E:\miniforge\Lib\site-packages\flet\core\control.py", line 477, in build_update_commands
+    ctrl.build_update_commands(
+    │    └ <function Control.build_update_commands at 0x0000019F34B991C0>
+    └ View()
+  File "E:\miniforge\Lib\site-packages\flet\core\control.py", line 477, in build_update_commands
+    ctrl.build_update_commands(
+    │    └ <function Control.build_update_commands at 0x0000019F34B991C0>
+    └ NavigationBarC()
+  File "E:\miniforge\Lib\site-packages\flet\core\control.py", line 458, in build_update_commands
+    innerCmds = ctrl._build_add_commands(
+                │    └ <function Control._build_add_commands at 0x0000019F34B99300>
+                └ VideoCardControl(expand=1)
+  File "E:\miniforge\Lib\site-packages\flet\core\control.py", line 545, in _build_add_commands
+    childCmd = control._build_add_commands(
+               │       └ <function Control._build_add_commands at 0x0000019F34B99300>
+               └ Card()
+  File "E:\miniforge\Lib\site-packages\flet\core\control.py", line 545, in _build_add_commands
+    childCmd = control._build_add_commands(
+               │       └ <function Control._build_add_commands at 0x0000019F34B99300>
+               └ Container(n='content')
+  File "E:\miniforge\Lib\site-packages\flet\core\control.py", line 534, in _build_add_commands
+    command = self._build_command(False)
+              │    └ <function Control._build_command at 0x0000019F34B993A0>
+              └ Container(n='content')
+  File "E:\miniforge\Lib\site-packages\flet\core\control.py", line 561, in _build_command
+    self.before_update()
+    │    └ <function Container.before_update at 0x0000019F36442980>
+    └ Container(n='content')
+  File "E:\miniforge\Lib\site-packages\flet\core\container.py", line 226, in before_update
+    self._set_attr_json("alignment", self.__alignment)
+    │    │                           └ Container(n='content')
+    │    └ <function Control._set_attr_json at 0x0000019F34BBFE20>
+    └ Container(n='content')
+  File "E:\miniforge\Lib\site-packages\flet\core\control.py", line 194, in _set_attr_json
+    nv = self._convert_attr_json(
+         │    └ <function Control._convert_attr_json at 0x0000019F34BBFEC0>
+         └ Container(n='content')
+  File "E:\miniforge\Lib\site-packages\flet\core\control.py", line 202, in _convert_attr_json
+    json.dumps(value, cls=EmbedJsonEncoder, separators=(",", ":"))
+    │    │     │          └ <class 'flet.core.embed_json_encoder.EmbedJsonEncoder'>
+    │    │     └ <MainAxisAlignment.CENTER: 'center'>
+    │    └ <function dumps at 0x0000019F34855620>
+    └ <module 'json' from 'E:\\miniforge\\Lib\\json\\__init__.py'>
+  File "E:\miniforge\Lib\json\__init__.py", line 238, in dumps
+    **kw).encode(obj)
+      │          └ <MainAxisAlignment.CENTER: 'center'>
+      └ {}
+  File "E:\miniforge\Lib\site-packages\flet\core\embed_json_encoder.py", line 59, in encode
+    return super().encode(self._convert_enums(o))
+                          │    │              └ <MainAxisAlignment.CENTER: 'center'>
+                          │    └ <function EmbedJsonEncoder._convert_enums at 0x0000019F34BF7240>
+                          └ <flet.core.embed_json_encoder.EmbedJsonEncoder object at 0x0000019F5E09F140>
+  File "E:\miniforge\Lib\json\encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+             │    │          └ <MainAxisAlignment.CENTER: 'center'>
+             │    └ <function JSONEncoder.iterencode at 0x0000019F34856340>
+             └ <flet.core.embed_json_encoder.EmbedJsonEncoder object at 0x0000019F5E09F140>
+  File "E:\miniforge\Lib\json\encoder.py", line 258, in iterencode
+    return _iterencode(o, 0)
+           │           └ <MainAxisAlignment.CENTER: 'center'>
+           └ <_json.Encoder object at 0x0000019F5E06B4C0>
+  File "E:\miniforge\Lib\site-packages\flet\core\embed_json_encoder.py", line 49, in default
+    obj_as_dict = self._convert_enums(obj.__dict__)
+                  │    │              └ mappingproxy({'_generate_next_value_': <staticmethod(<function Enum._generate_next_value_ at 0x0000019F33BDEDE0>)>, '__module...
+                  │    └ <function EmbedJsonEncoder._convert_enums at 0x0000019F34BF7240>
+                  └ <flet.core.embed_json_encoder.EmbedJsonEncoder object at 0x0000019F5E09F140>
+
+AttributeError: 'mappingproxy' object has no attribute '__dict__'. Did you mean: '__dir__'?
+2025-07-28 00:16:11.196 | ERROR    | components.NavigationBarControl:update_control:75 - Fallback error handling also failed: module 'flet' has no attribute 'colors'
+2025-07-28 00:16:37.025 | INFO     | __main__:main:13 - Starting application
+2025-07-28 00:16:37.027 | INFO     | components.NavigationBarControl:__init__:13 - Initializing NavigationBarC
+2025-07-28 00:16:37.027 | INFO     | utils.ReadDataFromCV:__init__:9 - ReadDataFromCV initialized
+2025-07-28 00:16:37.027 | INFO     | components.Dashboard:__init__:12 - 项目根目录：F:\Control-test\src
+2025-07-28 00:16:37.028 | INFO     | components.Dashboard:__init__:24 - 使用本地默认图片
+2025-07-28 00:16:37.028 | INFO     | components.Dashboard:__init__:52 - DashboardPage init
+2025-07-28 00:16:37.028 | INFO     | components.VideoCard:__init__:15 - Initializing VideoCardControl
+2025-07-28 00:16:37.028 | INFO     | components.VideoCard:__init__:21 - Looking for default image at: F:\Control-test\src\assets\default.jpg
+2025-07-28 00:16:37.029 | INFO     | components.VideoCard:__init__:24 - Default image file found
+2025-07-28 00:16:37.032 | INFO     | components.VideoCard:__init__:28 - Default image loaded successfully
+2025-07-28 00:16:37.063 | INFO     | components.VideoCard:__init__:35 - Default image processed and encoded
+2025-07-28 00:16:37.064 | INFO     | components.VideoCard:__init__:50 - Creating minimal layout
+2025-07-28 00:16:37.064 | INFO     | components.VideoCard:__init__:65 - VideoCardControl initialized successfully with minimal layout
+2025-07-28 00:16:37.064 | INFO     | components.NavigationBarControl:__init__:22 - Creating default video card
+2025-07-28 00:16:37.064 | INFO     | components.VideoCard:VideoCardFactory:92 - Creating simplified VideoCard
+2025-07-28 00:16:37.065 | INFO     | components.VideoCard:VideoCardFactory:116 - Simplified VideoCard created and added
+2025-07-28 00:16:37.065 | INFO     | components.NavigationBarControl:__init__:34 - NavigationBarC initialized successfully
+2025-07-28 00:16:37.066 | INFO     | __main__:main:20 - Application started successfully
+2025-07-28 00:16:37.711 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到1
+2025-07-28 00:16:37.712 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 1
+2025-07-28 00:16:37.712 | INFO     | components.NavigationBarControl:update_control:53 - Switching to video card control
+2025-07-28 00:16:37.712 | INFO     | components.NavigationBarControl:update_control:56 - VideoCardControl added to controls
+2025-07-28 00:16:37.712 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:16:37.712 | ERROR    | components.NavigationBarControl:update_control:67 - Error updating control for index 1: 'mappingproxy' object has no attribute '__dict__'
+2025-07-28 00:16:37.712 | ERROR    | components.NavigationBarControl:update_control:68 - 'mappingproxy' object has no attribute '__dict__'
+Traceback (most recent call last):
+
+  File "E:\miniforge\Lib\threading.py", line 1032, in _bootstrap
+    self._bootstrap_inner()
+    │    └ <function Thread._bootstrap_inner at 0x000001F6782D3E20>
+    └ <Thread(ThreadPoolExecutor-0_0, started 32524)>
+  File "E:\miniforge\Lib\threading.py", line 1075, in _bootstrap_inner
+    self.run()
+    │    └ <function Thread.run at 0x000001F6782D3B00>
+    └ <Thread(ThreadPoolExecutor-0_0, started 32524)>
+  File "E:\miniforge\Lib\threading.py", line 1012, in run
+    self._target(*self._args, **self._kwargs)
+    │    │        │    │        │    └ {}
+    │    │        │    │        └ <Thread(ThreadPoolExecutor-0_0, started 32524)>
+    │    │        │    └ (<weakref at 0x000001F67F667A60; to 'ThreadPoolExecutor' at 0x000001F67AC78E60>, <_queue.SimpleQueue object at 0x000001F67F64...
+    │    │        └ <Thread(ThreadPoolExecutor-0_0, started 32524)>
+    │    └ <function _worker at 0x000001F678ED4CC0>
+    └ <Thread(ThreadPoolExecutor-0_0, started 32524)>
+  File "E:\miniforge\Lib\concurrent\futures\thread.py", line 93, in _worker
+    work_item.run()
+    │         └ <function _WorkItem.run at 0x000001F678ED6340>
+    └ <concurrent.futures.thread._WorkItem object at 0x000001F67F652960>
+  File "E:\miniforge\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             │    │   │    │       │    └ {}
+             │    │   │    │       └ <concurrent.futures.thread._WorkItem object at 0x000001F67F652960>
+             │    │   │    └ ()
+             │    │   └ <concurrent.futures.thread._WorkItem object at 0x000001F67F652960>
+             │    └ functools.partial(<function Page.__context_wrapper.<locals>.wrapper at 0x000001F67F66B920>, ControlEvent(target='_2', name='c...
+             └ <concurrent.futures.thread._WorkItem object at 0x000001F67F652960>
+  File "E:\miniforge\Lib\site-packages\flet\core\page.py", line 906, in wrapper
+    handler(*args)
+    │        └ (ControlEvent(target='_2', name='change', data='1', control=NavigationBar(selectedindex='1'), page=Page(id='page', route='/',...
+    └ <bound method NavigationBarC.on_nav_change of NavigationBarC()>
+
+  File "F:\Control-test\src\components\NavigationBarControl.py", line 41, in on_nav_change
+    self.update_control(e.control.selected_index)
+    │    │              │ │       └ <property object at 0x000001F679EB2390>
+    │    │              │ └ NavigationBar(selectedindex='1')
+    │    │              └ ControlEvent(target='_2', name='change', data='1', control=NavigationBar(selectedindex='1'), page=Page(id='page', route='/', ...
+    │    └ <function NavigationBarC.update_control at 0x000001F67F65EFC0>
+    └ NavigationBarC()
+
+> File "F:\Control-test\src\components\NavigationBarControl.py", line 64, in update_control
+    self.page.update()
+    │    └ <property object at 0x000001F6791CDE90>
+    └ NavigationBarC()
+
+  File "E:\miniforge\Lib\site-packages\flet\core\page.py", line 735, in update
+    r = self.__update(self)
+        │             └ Page(id='page', route='/', pwa='false', web='false', debug='false', platform='windows', platformbrightness='light', media='{"...
+        └ Page(id='page', route='/', pwa='false', web='false', debug='false', platform='windows', platformbrightness='light', media='{"...
+  File "E:\miniforge\Lib\site-packages\flet\core\page.py", line 801, in __update
+    commands, added_controls, removed_controls = self.__prepare_update(*controls)
+                                                 │                      └ (Page(id='page', route='/', pwa='false', web='false', debug='false', platform='windows', platformbrightness='light', media='{...
+                                                 └ Page(id='page', route='/', pwa='false', web='false', debug='false', platform='windows', platformbrightness='light', media='{"...
+  File "E:\miniforge\Lib\site-packages\flet\core\page.py", line 817, in __prepare_update
+    control.build_update_commands(
+    │       └ <function Control.build_update_commands at 0x000001F6791B91C0>
+    └ Page(id='page', route='/', pwa='false', web='false', debug='false', platform='windows', platformbrightness='light', media='{"...
+  File "E:\miniforge\Lib\site-packages\flet\core\control.py", line 477, in build_update_commands
+    ctrl.build_update_commands(
+    │    └ <function Control.build_update_commands at 0x000001F6791B91C0>
+    └ View()
+  File "E:\miniforge\Lib\site-packages\flet\core\control.py", line 477, in build_update_commands
+    ctrl.build_update_commands(
+    │    └ <function Control.build_update_commands at 0x000001F6791B91C0>
+    └ NavigationBarC()
+  File "E:\miniforge\Lib\site-packages\flet\core\control.py", line 458, in build_update_commands
+    innerCmds = ctrl._build_add_commands(
+                │    └ <function Control._build_add_commands at 0x000001F6791B9300>
+                └ VideoCardControl(expand=1)
+  File "E:\miniforge\Lib\site-packages\flet\core\control.py", line 545, in _build_add_commands
+    childCmd = control._build_add_commands(
+               │       └ <function Control._build_add_commands at 0x000001F6791B9300>
+               └ Card()
+  File "E:\miniforge\Lib\site-packages\flet\core\control.py", line 545, in _build_add_commands
+    childCmd = control._build_add_commands(
+               │       └ <function Control._build_add_commands at 0x000001F6791B9300>
+               └ Container(n='content')
+  File "E:\miniforge\Lib\site-packages\flet\core\control.py", line 534, in _build_add_commands
+    command = self._build_command(False)
+              │    └ <function Control._build_command at 0x000001F6791B93A0>
+              └ Container(n='content')
+  File "E:\miniforge\Lib\site-packages\flet\core\control.py", line 561, in _build_command
+    self.before_update()
+    │    └ <function Container.before_update at 0x000001F67AA52980>
+    └ Container(n='content')
+  File "E:\miniforge\Lib\site-packages\flet\core\container.py", line 226, in before_update
+    self._set_attr_json("alignment", self.__alignment)
+    │    │                           └ Container(n='content')
+    │    └ <function Control._set_attr_json at 0x000001F6791DFE20>
+    └ Container(n='content')
+  File "E:\miniforge\Lib\site-packages\flet\core\control.py", line 194, in _set_attr_json
+    nv = self._convert_attr_json(
+         │    └ <function Control._convert_attr_json at 0x000001F6791DFEC0>
+         └ Container(n='content')
+  File "E:\miniforge\Lib\site-packages\flet\core\control.py", line 202, in _convert_attr_json
+    json.dumps(value, cls=EmbedJsonEncoder, separators=(",", ":"))
+    │    │     │          └ <class 'flet.core.embed_json_encoder.EmbedJsonEncoder'>
+    │    │     └ <MainAxisAlignment.CENTER: 'center'>
+    │    └ <function dumps at 0x000001F678E75620>
+    └ <module 'json' from 'E:\\miniforge\\Lib\\json\\__init__.py'>
+  File "E:\miniforge\Lib\json\__init__.py", line 238, in dumps
+    **kw).encode(obj)
+      │          └ <MainAxisAlignment.CENTER: 'center'>
+      └ {}
+  File "E:\miniforge\Lib\site-packages\flet\core\embed_json_encoder.py", line 59, in encode
+    return super().encode(self._convert_enums(o))
+                          │    │              └ <MainAxisAlignment.CENTER: 'center'>
+                          │    └ <function EmbedJsonEncoder._convert_enums at 0x000001F679217240>
+                          └ <flet.core.embed_json_encoder.EmbedJsonEncoder object at 0x000001F67F6DFEC0>
+  File "E:\miniforge\Lib\json\encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+             │    │          └ <MainAxisAlignment.CENTER: 'center'>
+             │    └ <function JSONEncoder.iterencode at 0x000001F678E76340>
+             └ <flet.core.embed_json_encoder.EmbedJsonEncoder object at 0x000001F67F6DFEC0>
+  File "E:\miniforge\Lib\json\encoder.py", line 258, in iterencode
+    return _iterencode(o, 0)
+           │           └ <MainAxisAlignment.CENTER: 'center'>
+           └ <_json.Encoder object at 0x000001F67F6AB520>
+  File "E:\miniforge\Lib\site-packages\flet\core\embed_json_encoder.py", line 49, in default
+    obj_as_dict = self._convert_enums(obj.__dict__)
+                  │    │              └ mappingproxy({'_generate_next_value_': <staticmethod(<function Enum._generate_next_value_ at 0x000001F67823EDE0>)>, '__module...
+                  │    └ <function EmbedJsonEncoder._convert_enums at 0x000001F679217240>
+                  └ <flet.core.embed_json_encoder.EmbedJsonEncoder object at 0x000001F67F6DFEC0>
+
+AttributeError: 'mappingproxy' object has no attribute '__dict__'. Did you mean: '__dir__'?
+2025-07-28 00:16:37.720 | ERROR    | components.NavigationBarControl:update_control:75 - Fallback error handling also failed: module 'flet' has no attribute 'colors'
+2025-07-28 00:17:27.501 | INFO     | __main__:main:13 - Starting application
+2025-07-28 00:17:27.502 | INFO     | components.NavigationBarControl:__init__:13 - Initializing NavigationBarC
+2025-07-28 00:17:27.502 | INFO     | utils.ReadDataFromCV:__init__:9 - ReadDataFromCV initialized
+2025-07-28 00:17:27.503 | INFO     | components.Dashboard:__init__:12 - 项目根目录：F:\Control-test\src
+2025-07-28 00:17:27.503 | INFO     | components.Dashboard:__init__:24 - 使用本地默认图片
+2025-07-28 00:17:27.503 | INFO     | components.Dashboard:__init__:52 - DashboardPage init
+2025-07-28 00:17:27.504 | INFO     | components.VideoCard:__init__:15 - Initializing VideoCardControl
+2025-07-28 00:17:27.504 | INFO     | components.VideoCard:__init__:21 - Looking for default image at: F:\Control-test\src\assets\default.jpg
+2025-07-28 00:17:27.504 | INFO     | components.VideoCard:__init__:24 - Default image file found
+2025-07-28 00:17:27.507 | INFO     | components.VideoCard:__init__:28 - Default image loaded successfully
+2025-07-28 00:17:27.540 | INFO     | components.VideoCard:__init__:35 - Default image processed and encoded
+2025-07-28 00:17:27.540 | INFO     | components.VideoCard:__init__:50 - Creating minimal layout
+2025-07-28 00:17:27.540 | INFO     | components.VideoCard:__init__:65 - VideoCardControl initialized successfully with minimal layout
+2025-07-28 00:17:27.541 | INFO     | components.NavigationBarControl:__init__:22 - Creating default video card
+2025-07-28 00:17:27.541 | INFO     | components.VideoCard:VideoCardFactory:92 - Creating simplified VideoCard
+2025-07-28 00:17:27.541 | INFO     | components.VideoCard:VideoCardFactory:115 - Simplified VideoCard created and added
+2025-07-28 00:17:27.541 | INFO     | components.NavigationBarControl:__init__:34 - NavigationBarC initialized successfully
+2025-07-28 00:17:27.542 | INFO     | __main__:main:20 - Application started successfully
+2025-07-28 00:17:28.393 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到1
+2025-07-28 00:17:28.393 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 1
+2025-07-28 00:17:28.393 | INFO     | components.NavigationBarControl:update_control:53 - Switching to video card control
+2025-07-28 00:17:28.393 | INFO     | components.NavigationBarControl:update_control:56 - VideoCardControl added to controls
+2025-07-28 00:17:28.394 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:17:28.394 | ERROR    | components.NavigationBarControl:update_control:67 - Error updating control for index 1: 'mappingproxy' object has no attribute '__dict__'
+2025-07-28 00:17:28.394 | ERROR    | components.NavigationBarControl:update_control:68 - 'mappingproxy' object has no attribute '__dict__'
+Traceback (most recent call last):
+
+  File "E:\miniforge\Lib\threading.py", line 1032, in _bootstrap
+    self._bootstrap_inner()
+    │    └ <function Thread._bootstrap_inner at 0x000001D3ECC43E20>
+    └ <Thread(ThreadPoolExecutor-0_0, started 41500)>
+  File "E:\miniforge\Lib\threading.py", line 1075, in _bootstrap_inner
+    self.run()
+    │    └ <function Thread.run at 0x000001D3ECC43B00>
+    └ <Thread(ThreadPoolExecutor-0_0, started 41500)>
+  File "E:\miniforge\Lib\threading.py", line 1012, in run
+    self._target(*self._args, **self._kwargs)
+    │    │        │    │        │    └ {}
+    │    │        │    │        └ <Thread(ThreadPoolExecutor-0_0, started 41500)>
+    │    │        │    └ (<weakref at 0x000001D397057AB0; to 'ThreadPoolExecutor' at 0x000001D3EF5B8C20>, <_queue.SimpleQueue object at 0x000001D39703...
+    │    │        └ <Thread(ThreadPoolExecutor-0_0, started 41500)>
+    │    └ <function _worker at 0x000001D3ED814CC0>
+    └ <Thread(ThreadPoolExecutor-0_0, started 41500)>
+  File "E:\miniforge\Lib\concurrent\futures\thread.py", line 93, in _worker
+    work_item.run()
+    │         └ <function _WorkItem.run at 0x000001D3ED816340>
+    └ <concurrent.futures.thread._WorkItem object at 0x000001D397052750>
+  File "E:\miniforge\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             │    │   │    │       │    └ {}
+             │    │   │    │       └ <concurrent.futures.thread._WorkItem object at 0x000001D397052750>
+             │    │   │    └ ()
+             │    │   └ <concurrent.futures.thread._WorkItem object at 0x000001D397052750>
+             │    └ functools.partial(<function Page.__context_wrapper.<locals>.wrapper at 0x000001D39705F880>, ControlEvent(target='_2', name='c...
+             └ <concurrent.futures.thread._WorkItem object at 0x000001D397052750>
+  File "E:\miniforge\Lib\site-packages\flet\core\page.py", line 906, in wrapper
+    handler(*args)
+    │        └ (ControlEvent(target='_2', name='change', data='1', control=NavigationBar(selectedindex='1'), page=Page(id='page', route='/',...
+    └ <bound method NavigationBarC.on_nav_change of NavigationBarC()>
+
+  File "F:\Control-test\src\components\NavigationBarControl.py", line 41, in on_nav_change
+    self.update_control(e.control.selected_index)
+    │    │              │ │       └ <property object at 0x000001D3EE7F2340>
+    │    │              │ └ NavigationBar(selectedindex='1')
+    │    │              └ ControlEvent(target='_2', name='change', data='1', control=NavigationBar(selectedindex='1'), page=Page(id='page', route='/', ...
+    │    └ <function NavigationBarC.update_control at 0x000001D39704B060>
+    └ NavigationBarC()
+
+> File "F:\Control-test\src\components\NavigationBarControl.py", line 64, in update_control
+    self.page.update()
+    │    └ <property object at 0x000001D3EDB0DE40>
+    └ NavigationBarC()
+
+  File "E:\miniforge\Lib\site-packages\flet\core\page.py", line 735, in update
+    r = self.__update(self)
+        │             └ Page(id='page', route='/', pwa='false', web='false', debug='false', platform='windows', platformbrightness='light', media='{"...
+        └ Page(id='page', route='/', pwa='false', web='false', debug='false', platform='windows', platformbrightness='light', media='{"...
+  File "E:\miniforge\Lib\site-packages\flet\core\page.py", line 801, in __update
+    commands, added_controls, removed_controls = self.__prepare_update(*controls)
+                                                 │                      └ (Page(id='page', route='/', pwa='false', web='false', debug='false', platform='windows', platformbrightness='light', media='{...
+                                                 └ Page(id='page', route='/', pwa='false', web='false', debug='false', platform='windows', platformbrightness='light', media='{"...
+  File "E:\miniforge\Lib\site-packages\flet\core\page.py", line 817, in __prepare_update
+    control.build_update_commands(
+    │       └ <function Control.build_update_commands at 0x000001D3EDAF91C0>
+    └ Page(id='page', route='/', pwa='false', web='false', debug='false', platform='windows', platformbrightness='light', media='{"...
+  File "E:\miniforge\Lib\site-packages\flet\core\control.py", line 477, in build_update_commands
+    ctrl.build_update_commands(
+    │    └ <function Control.build_update_commands at 0x000001D3EDAF91C0>
+    └ View()
+  File "E:\miniforge\Lib\site-packages\flet\core\control.py", line 477, in build_update_commands
+    ctrl.build_update_commands(
+    │    └ <function Control.build_update_commands at 0x000001D3EDAF91C0>
+    └ NavigationBarC()
+  File "E:\miniforge\Lib\site-packages\flet\core\control.py", line 458, in build_update_commands
+    innerCmds = ctrl._build_add_commands(
+                │    └ <function Control._build_add_commands at 0x000001D3EDAF9300>
+                └ VideoCardControl(expand=1)
+  File "E:\miniforge\Lib\site-packages\flet\core\control.py", line 545, in _build_add_commands
+    childCmd = control._build_add_commands(
+               │       └ <function Control._build_add_commands at 0x000001D3EDAF9300>
+               └ Card()
+  File "E:\miniforge\Lib\site-packages\flet\core\control.py", line 545, in _build_add_commands
+    childCmd = control._build_add_commands(
+               │       └ <function Control._build_add_commands at 0x000001D3EDAF9300>
+               └ Container(n='content')
+  File "E:\miniforge\Lib\site-packages\flet\core\control.py", line 534, in _build_add_commands
+    command = self._build_command(False)
+              │    └ <function Control._build_command at 0x000001D3EDAF93A0>
+              └ Container(n='content')
+  File "E:\miniforge\Lib\site-packages\flet\core\control.py", line 561, in _build_command
+    self.before_update()
+    │    └ <function Container.before_update at 0x000001D3EF392980>
+    └ Container(n='content')
+  File "E:\miniforge\Lib\site-packages\flet\core\container.py", line 226, in before_update
+    self._set_attr_json("alignment", self.__alignment)
+    │    │                           └ Container(n='content')
+    │    └ <function Control._set_attr_json at 0x000001D3EDB1FE20>
+    └ Container(n='content')
+  File "E:\miniforge\Lib\site-packages\flet\core\control.py", line 194, in _set_attr_json
+    nv = self._convert_attr_json(
+         │    └ <function Control._convert_attr_json at 0x000001D3EDB1FEC0>
+         └ Container(n='content')
+  File "E:\miniforge\Lib\site-packages\flet\core\control.py", line 202, in _convert_attr_json
+    json.dumps(value, cls=EmbedJsonEncoder, separators=(",", ":"))
+    │    │     │          └ <class 'flet.core.embed_json_encoder.EmbedJsonEncoder'>
+    │    │     └ <MainAxisAlignment.CENTER: 'center'>
+    │    └ <function dumps at 0x000001D3ED7B5620>
+    └ <module 'json' from 'E:\\miniforge\\Lib\\json\\__init__.py'>
+  File "E:\miniforge\Lib\json\__init__.py", line 238, in dumps
+    **kw).encode(obj)
+      │          └ <MainAxisAlignment.CENTER: 'center'>
+      └ {}
+  File "E:\miniforge\Lib\site-packages\flet\core\embed_json_encoder.py", line 59, in encode
+    return super().encode(self._convert_enums(o))
+                          │    │              └ <MainAxisAlignment.CENTER: 'center'>
+                          │    └ <function EmbedJsonEncoder._convert_enums at 0x000001D3EDB57240>
+                          └ <flet.core.embed_json_encoder.EmbedJsonEncoder object at 0x000001D3970CFF80>
+  File "E:\miniforge\Lib\json\encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+             │    │          └ <MainAxisAlignment.CENTER: 'center'>
+             │    └ <function JSONEncoder.iterencode at 0x000001D3ED7B6340>
+             └ <flet.core.embed_json_encoder.EmbedJsonEncoder object at 0x000001D3970CFF80>
+  File "E:\miniforge\Lib\json\encoder.py", line 258, in iterencode
+    return _iterencode(o, 0)
+           │           └ <MainAxisAlignment.CENTER: 'center'>
+           └ <_json.Encoder object at 0x000001D39709B460>
+  File "E:\miniforge\Lib\site-packages\flet\core\embed_json_encoder.py", line 49, in default
+    obj_as_dict = self._convert_enums(obj.__dict__)
+                  │    │              └ mappingproxy({'_generate_next_value_': <staticmethod(<function Enum._generate_next_value_ at 0x000001D3ECBAEDE0>)>, '__module...
+                  │    └ <function EmbedJsonEncoder._convert_enums at 0x000001D3EDB57240>
+                  └ <flet.core.embed_json_encoder.EmbedJsonEncoder object at 0x000001D3970CFF80>
+
+AttributeError: 'mappingproxy' object has no attribute '__dict__'. Did you mean: '__dir__'?
+2025-07-28 00:17:30.085 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到0
+2025-07-28 00:17:30.085 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 0
+2025-07-28 00:17:30.086 | INFO     | components.NavigationBarControl:update_control:48 - Switching to dashboard
+2025-07-28 00:17:30.086 | INFO     | components.NavigationBarControl:update_control:51 - Dashboard added to controls
+2025-07-28 00:17:30.086 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:17:30.086 | INFO     | components.NavigationBarControl:update_control:65 - Page updated successfully
+2025-07-28 00:17:30.418 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到1
+2025-07-28 00:17:30.418 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 1
+2025-07-28 00:17:30.418 | INFO     | components.NavigationBarControl:update_control:53 - Switching to video card control
+2025-07-28 00:17:30.418 | INFO     | components.NavigationBarControl:update_control:56 - VideoCardControl added to controls
+2025-07-28 00:17:30.418 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:17:30.419 | ERROR    | components.NavigationBarControl:update_control:67 - Error updating control for index 1: 'mappingproxy' object has no attribute '__dict__'
+2025-07-28 00:17:30.419 | ERROR    | components.NavigationBarControl:update_control:68 - 'mappingproxy' object has no attribute '__dict__'
+Traceback (most recent call last):
+
+  File "E:\miniforge\Lib\threading.py", line 1032, in _bootstrap
+    self._bootstrap_inner()
+    │    └ <function Thread._bootstrap_inner at 0x000001D3ECC43E20>
+    └ <Thread(ThreadPoolExecutor-0_0, started 41500)>
+  File "E:\miniforge\Lib\threading.py", line 1075, in _bootstrap_inner
+    self.run()
+    │    └ <function Thread.run at 0x000001D3ECC43B00>
+    └ <Thread(ThreadPoolExecutor-0_0, started 41500)>
+  File "E:\miniforge\Lib\threading.py", line 1012, in run
+    self._target(*self._args, **self._kwargs)
+    │    │        │    │        │    └ {}
+    │    │        │    │        └ <Thread(ThreadPoolExecutor-0_0, started 41500)>
+    │    │        │    └ (<weakref at 0x000001D397057AB0; to 'ThreadPoolExecutor' at 0x000001D3EF5B8C20>, <_queue.SimpleQueue object at 0x000001D39703...
+    │    │        └ <Thread(ThreadPoolExecutor-0_0, started 41500)>
+    │    └ <function _worker at 0x000001D3ED814CC0>
+    └ <Thread(ThreadPoolExecutor-0_0, started 41500)>
+  File "E:\miniforge\Lib\concurrent\futures\thread.py", line 93, in _worker
+    work_item.run()
+    │         └ <function _WorkItem.run at 0x000001D3ED816340>
+    └ <concurrent.futures.thread._WorkItem object at 0x000001D3970537A0>
+  File "E:\miniforge\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             │    │   │    │       │    └ {}
+             │    │   │    │       └ <concurrent.futures.thread._WorkItem object at 0x000001D3970537A0>
+             │    │   │    └ ()
+             │    │   └ <concurrent.futures.thread._WorkItem object at 0x000001D3970537A0>
+             │    └ functools.partial(<function Page.__context_wrapper.<locals>.wrapper at 0x000001D39705F740>, ControlEvent(target='_2', name='c...
+             └ <concurrent.futures.thread._WorkItem object at 0x000001D3970537A0>
+  File "E:\miniforge\Lib\site-packages\flet\core\page.py", line 906, in wrapper
+    handler(*args)
+    │        └ (ControlEvent(target='_2', name='change', data='1', control=NavigationBar(selectedindex='1'), page=Page(id='page', route='/',...
+    └ <bound method NavigationBarC.on_nav_change of NavigationBarC()>
+
+  File "F:\Control-test\src\components\NavigationBarControl.py", line 41, in on_nav_change
+    self.update_control(e.control.selected_index)
+    │    │              │ │       └ <property object at 0x000001D3EE7F2340>
+    │    │              │ └ NavigationBar(selectedindex='1')
+    │    │              └ ControlEvent(target='_2', name='change', data='1', control=NavigationBar(selectedindex='1'), page=Page(id='page', route='/', ...
+    │    └ <function NavigationBarC.update_control at 0x000001D39704B060>
+    └ NavigationBarC()
+
+> File "F:\Control-test\src\components\NavigationBarControl.py", line 64, in update_control
+    self.page.update()
+    │    └ <property object at 0x000001D3EDB0DE40>
+    └ NavigationBarC()
+
+  File "E:\miniforge\Lib\site-packages\flet\core\page.py", line 735, in update
+    r = self.__update(self)
+        │             └ Page(id='page', route='/', pwa='false', web='false', debug='false', platform='windows', platformbrightness='light', media='{"...
+        └ Page(id='page', route='/', pwa='false', web='false', debug='false', platform='windows', platformbrightness='light', media='{"...
+  File "E:\miniforge\Lib\site-packages\flet\core\page.py", line 801, in __update
+    commands, added_controls, removed_controls = self.__prepare_update(*controls)
+                                                 │                      └ (Page(id='page', route='/', pwa='false', web='false', debug='false', platform='windows', platformbrightness='light', media='{...
+                                                 └ Page(id='page', route='/', pwa='false', web='false', debug='false', platform='windows', platformbrightness='light', media='{"...
+  File "E:\miniforge\Lib\site-packages\flet\core\page.py", line 817, in __prepare_update
+    control.build_update_commands(
+    │       └ <function Control.build_update_commands at 0x000001D3EDAF91C0>
+    └ Page(id='page', route='/', pwa='false', web='false', debug='false', platform='windows', platformbrightness='light', media='{"...
+  File "E:\miniforge\Lib\site-packages\flet\core\control.py", line 477, in build_update_commands
+    ctrl.build_update_commands(
+    │    └ <function Control.build_update_commands at 0x000001D3EDAF91C0>
+    └ View()
+  File "E:\miniforge\Lib\site-packages\flet\core\control.py", line 477, in build_update_commands
+    ctrl.build_update_commands(
+    │    └ <function Control.build_update_commands at 0x000001D3EDAF91C0>
+    └ NavigationBarC()
+  File "E:\miniforge\Lib\site-packages\flet\core\control.py", line 458, in build_update_commands
+    innerCmds = ctrl._build_add_commands(
+                │    └ <function Control._build_add_commands at 0x000001D3EDAF9300>
+                └ VideoCardControl(expand=1)
+  File "E:\miniforge\Lib\site-packages\flet\core\control.py", line 545, in _build_add_commands
+    childCmd = control._build_add_commands(
+               │       └ <function Control._build_add_commands at 0x000001D3EDAF9300>
+               └ Card()
+  File "E:\miniforge\Lib\site-packages\flet\core\control.py", line 545, in _build_add_commands
+    childCmd = control._build_add_commands(
+               │       └ <function Control._build_add_commands at 0x000001D3EDAF9300>
+               └ Container(n='content')
+  File "E:\miniforge\Lib\site-packages\flet\core\control.py", line 534, in _build_add_commands
+    command = self._build_command(False)
+              │    └ <function Control._build_command at 0x000001D3EDAF93A0>
+              └ Container(n='content')
+  File "E:\miniforge\Lib\site-packages\flet\core\control.py", line 561, in _build_command
+    self.before_update()
+    │    └ <function Container.before_update at 0x000001D3EF392980>
+    └ Container(n='content')
+  File "E:\miniforge\Lib\site-packages\flet\core\container.py", line 226, in before_update
+    self._set_attr_json("alignment", self.__alignment)
+    │    │                           └ Container(n='content')
+    │    └ <function Control._set_attr_json at 0x000001D3EDB1FE20>
+    └ Container(n='content')
+  File "E:\miniforge\Lib\site-packages\flet\core\control.py", line 194, in _set_attr_json
+    nv = self._convert_attr_json(
+         │    └ <function Control._convert_attr_json at 0x000001D3EDB1FEC0>
+         └ Container(n='content')
+  File "E:\miniforge\Lib\site-packages\flet\core\control.py", line 202, in _convert_attr_json
+    json.dumps(value, cls=EmbedJsonEncoder, separators=(",", ":"))
+    │    │     │          └ <class 'flet.core.embed_json_encoder.EmbedJsonEncoder'>
+    │    │     └ <MainAxisAlignment.CENTER: 'center'>
+    │    └ <function dumps at 0x000001D3ED7B5620>
+    └ <module 'json' from 'E:\\miniforge\\Lib\\json\\__init__.py'>
+  File "E:\miniforge\Lib\json\__init__.py", line 238, in dumps
+    **kw).encode(obj)
+      │          └ <MainAxisAlignment.CENTER: 'center'>
+      └ {}
+  File "E:\miniforge\Lib\site-packages\flet\core\embed_json_encoder.py", line 59, in encode
+    return super().encode(self._convert_enums(o))
+                          │    │              └ <MainAxisAlignment.CENTER: 'center'>
+                          │    └ <function EmbedJsonEncoder._convert_enums at 0x000001D3EDB57240>
+                          └ <flet.core.embed_json_encoder.EmbedJsonEncoder object at 0x000001D3972C4650>
+  File "E:\miniforge\Lib\json\encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+             │    │          └ <MainAxisAlignment.CENTER: 'center'>
+             │    └ <function JSONEncoder.iterencode at 0x000001D3ED7B6340>
+             └ <flet.core.embed_json_encoder.EmbedJsonEncoder object at 0x000001D3972C4650>
+  File "E:\miniforge\Lib\json\encoder.py", line 258, in iterencode
+    return _iterencode(o, 0)
+           │           └ <MainAxisAlignment.CENTER: 'center'>
+           └ <_json.Encoder object at 0x000001D397302D40>
+  File "E:\miniforge\Lib\site-packages\flet\core\embed_json_encoder.py", line 49, in default
+    obj_as_dict = self._convert_enums(obj.__dict__)
+                  │    │              └ mappingproxy({'_generate_next_value_': <staticmethod(<function Enum._generate_next_value_ at 0x000001D3ECBAEDE0>)>, '__module...
+                  │    └ <function EmbedJsonEncoder._convert_enums at 0x000001D3EDB57240>
+                  └ <flet.core.embed_json_encoder.EmbedJsonEncoder object at 0x000001D3972C4650>
+
+AttributeError: 'mappingproxy' object has no attribute '__dict__'. Did you mean: '__dir__'?
+2025-07-28 00:17:47.487 | INFO     | __main__:main:13 - Starting application
+2025-07-28 00:17:47.488 | INFO     | components.NavigationBarControl:__init__:13 - Initializing NavigationBarC
+2025-07-28 00:17:47.488 | INFO     | utils.ReadDataFromCV:__init__:9 - ReadDataFromCV initialized
+2025-07-28 00:17:47.489 | INFO     | components.Dashboard:__init__:12 - 项目根目录：F:\Control-test\src
+2025-07-28 00:17:47.489 | INFO     | components.Dashboard:__init__:24 - 使用本地默认图片
+2025-07-28 00:17:47.491 | INFO     | components.Dashboard:__init__:52 - DashboardPage init
+2025-07-28 00:17:47.491 | INFO     | components.VideoCard:__init__:15 - Initializing VideoCardControl
+2025-07-28 00:17:47.492 | INFO     | components.VideoCard:__init__:21 - Looking for default image at: F:\Control-test\src\assets\default.jpg
+2025-07-28 00:17:47.492 | INFO     | components.VideoCard:__init__:24 - Default image file found
+2025-07-28 00:17:47.494 | INFO     | components.VideoCard:__init__:28 - Default image loaded successfully
+2025-07-28 00:17:47.530 | INFO     | components.VideoCard:__init__:35 - Default image processed and encoded
+2025-07-28 00:17:47.530 | INFO     | components.VideoCard:__init__:50 - Creating minimal layout
+2025-07-28 00:17:47.532 | INFO     | components.VideoCard:__init__:65 - VideoCardControl initialized successfully with minimal layout
+2025-07-28 00:17:47.532 | INFO     | components.NavigationBarControl:__init__:22 - Creating default video card
+2025-07-28 00:17:47.532 | INFO     | components.VideoCard:VideoCardFactory:92 - Creating simplified VideoCard
+2025-07-28 00:17:47.532 | INFO     | components.VideoCard:VideoCardFactory:116 - Simplified VideoCard created and added
+2025-07-28 00:17:47.532 | INFO     | components.NavigationBarControl:__init__:34 - NavigationBarC initialized successfully
+2025-07-28 00:17:47.533 | INFO     | __main__:main:20 - Application started successfully
+2025-07-28 00:17:48.068 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到1
+2025-07-28 00:17:48.068 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 1
+2025-07-28 00:17:48.068 | INFO     | components.NavigationBarControl:update_control:53 - Switching to video card control
+2025-07-28 00:17:48.069 | INFO     | components.NavigationBarControl:update_control:56 - VideoCardControl added to controls
+2025-07-28 00:17:48.069 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:17:48.070 | INFO     | components.NavigationBarControl:update_control:65 - Page updated successfully
+2025-07-28 00:18:49.741 | INFO     | __main__:main:13 - Starting application
+2025-07-28 00:18:49.742 | INFO     | components.NavigationBarControl:__init__:13 - Initializing NavigationBarC
+2025-07-28 00:18:49.743 | INFO     | utils.ReadDataFromCV:__init__:9 - ReadDataFromCV initialized
+2025-07-28 00:18:49.743 | INFO     | components.Dashboard:__init__:12 - 项目根目录：F:\Control-test\src
+2025-07-28 00:18:49.744 | INFO     | components.Dashboard:__init__:24 - 使用本地默认图片
+2025-07-28 00:18:49.744 | INFO     | components.Dashboard:__init__:52 - DashboardPage init
+2025-07-28 00:18:49.745 | INFO     | components.VideoCard:__init__:15 - Initializing VideoCardControl
+2025-07-28 00:18:49.745 | INFO     | components.VideoCard:__init__:21 - Looking for default image at: F:\Control-test\src\assets\default.jpg
+2025-07-28 00:18:49.745 | INFO     | components.VideoCard:__init__:24 - Default image file found
+2025-07-28 00:18:49.748 | INFO     | components.VideoCard:__init__:28 - Default image loaded successfully
+2025-07-28 00:18:49.783 | INFO     | components.VideoCard:__init__:35 - Default image processed and encoded
+2025-07-28 00:18:49.783 | INFO     | components.VideoCard:__init__:50 - Creating minimal layout
+2025-07-28 00:18:49.784 | INFO     | components.VideoCard:__init__:65 - VideoCardControl initialized successfully with minimal layout
+2025-07-28 00:18:49.784 | INFO     | components.NavigationBarControl:__init__:22 - Creating default video card
+2025-07-28 00:18:49.784 | INFO     | components.VideoCard:VideoCardFactory:92 - Creating simplified VideoCard
+2025-07-28 00:18:49.784 | INFO     | components.VideoCard:VideoCardFactory:116 - Simplified VideoCard created and added
+2025-07-28 00:18:49.785 | INFO     | components.NavigationBarControl:__init__:34 - NavigationBarC initialized successfully
+2025-07-28 00:18:49.785 | INFO     | __main__:main:20 - Application started successfully
+2025-07-28 00:18:50.368 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到1
+2025-07-28 00:18:50.368 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 1
+2025-07-28 00:18:50.368 | INFO     | components.NavigationBarControl:update_control:53 - Switching to video card control
+2025-07-28 00:18:50.368 | INFO     | components.NavigationBarControl:update_control:56 - VideoCardControl added to controls
+2025-07-28 00:18:50.368 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:18:50.369 | INFO     | components.NavigationBarControl:update_control:65 - Page updated successfully
+2025-07-28 00:20:26.906 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到0
+2025-07-28 00:20:26.906 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 0
+2025-07-28 00:20:26.906 | INFO     | components.NavigationBarControl:update_control:48 - Switching to dashboard
+2025-07-28 00:20:26.907 | INFO     | components.NavigationBarControl:update_control:51 - Dashboard added to controls
+2025-07-28 00:20:26.907 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:20:26.907 | INFO     | components.NavigationBarControl:update_control:65 - Page updated successfully
+2025-07-28 00:20:29.685 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到1
+2025-07-28 00:20:29.685 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 1
+2025-07-28 00:20:29.685 | INFO     | components.NavigationBarControl:update_control:53 - Switching to video card control
+2025-07-28 00:20:29.685 | INFO     | components.NavigationBarControl:update_control:56 - VideoCardControl added to controls
+2025-07-28 00:20:29.685 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:20:29.686 | INFO     | components.NavigationBarControl:update_control:65 - Page updated successfully
+2025-07-28 00:20:30.352 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到2
+2025-07-28 00:20:30.352 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 2
+2025-07-28 00:20:30.352 | INFO     | components.NavigationBarControl:update_control:58 - Switching to info page
+2025-07-28 00:20:30.353 | INFO     | components.NavigationBarControl:update_control:61 - Info page added to controls
+2025-07-28 00:20:30.353 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:20:30.353 | INFO     | components.NavigationBarControl:update_control:65 - Page updated successfully
+2025-07-28 00:20:31.117 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到1
+2025-07-28 00:20:31.117 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 1
+2025-07-28 00:20:31.117 | INFO     | components.NavigationBarControl:update_control:53 - Switching to video card control
+2025-07-28 00:20:31.117 | INFO     | components.NavigationBarControl:update_control:56 - VideoCardControl added to controls
+2025-07-28 00:20:31.118 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:20:31.118 | INFO     | components.NavigationBarControl:update_control:65 - Page updated successfully
+2025-07-28 00:20:41.515 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到0
+2025-07-28 00:20:41.515 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 0
+2025-07-28 00:20:41.515 | INFO     | components.NavigationBarControl:update_control:48 - Switching to dashboard
+2025-07-28 00:20:41.515 | INFO     | components.NavigationBarControl:update_control:51 - Dashboard added to controls
+2025-07-28 00:20:41.515 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:20:41.516 | INFO     | components.NavigationBarControl:update_control:65 - Page updated successfully
+2025-07-28 00:20:43.380 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到1
+2025-07-28 00:20:43.380 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 1
+2025-07-28 00:20:43.380 | INFO     | components.NavigationBarControl:update_control:53 - Switching to video card control
+2025-07-28 00:20:43.380 | INFO     | components.NavigationBarControl:update_control:56 - VideoCardControl added to controls
+2025-07-28 00:20:43.380 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:20:43.381 | INFO     | components.NavigationBarControl:update_control:65 - Page updated successfully
+2025-07-28 00:25:44.621 | INFO     | __main__:main:13 - Starting application
+2025-07-28 00:25:44.622 | INFO     | components.NavigationBarControl:__init__:13 - Initializing NavigationBarC
+2025-07-28 00:25:44.622 | INFO     | utils.ReadDataFromCV:__init__:9 - ReadDataFromCV initialized
+2025-07-28 00:25:44.622 | INFO     | components.Dashboard:__init__:12 - 项目根目录：F:\Control-test\src
+2025-07-28 00:25:44.622 | INFO     | components.Dashboard:__init__:24 - 使用本地默认图片
+2025-07-28 00:25:44.623 | INFO     | components.Dashboard:__init__:52 - DashboardPage init
+2025-07-28 00:25:44.623 | INFO     | components.VideoCard:__init__:15 - Initializing VideoCardControl
+2025-07-28 00:25:44.623 | INFO     | components.VideoCard:__init__:21 - Looking for default image at: F:\Control-test\src\assets\default.jpg
+2025-07-28 00:25:44.624 | INFO     | components.VideoCard:__init__:24 - Default image file found
+2025-07-28 00:25:44.627 | INFO     | components.VideoCard:__init__:28 - Default image loaded successfully
+2025-07-28 00:25:44.659 | INFO     | components.VideoCard:__init__:35 - Default image processed and encoded
+2025-07-28 00:25:44.660 | INFO     | components.VideoCard:__init__:50 - Creating layout with add button
+2025-07-28 00:25:44.660 | INFO     | components.VideoCard:__init__:75 - VideoCardControl initialized successfully with functional layout
+2025-07-28 00:25:44.660 | INFO     | components.NavigationBarControl:__init__:22 - Creating default video card
+2025-07-28 00:25:44.660 | INFO     | components.VideoCard:VideoCardFactory:329 - Creating VideoCard via factory method
+2025-07-28 00:25:44.660 | INFO     | components.VideoCard:__init__:124 - Initializing VideoCard instance with index 0
+2025-07-28 00:25:44.660 | INFO     | components.VideoCard:_create_dropdown_options:200 - Dropdown options created: 1 options
+2025-07-28 00:25:44.661 | INFO     | components.VideoCard:__init__:180 - VideoCard instance 0 created successfully
+2025-07-28 00:25:44.661 | INFO     | components.VideoCard:VideoCardFactory:338 - VideoCard created via factory method successfully
+2025-07-28 00:25:44.661 | INFO     | components.NavigationBarControl:__init__:34 - NavigationBarC initialized successfully
+2025-07-28 00:25:44.662 | INFO     | __main__:main:20 - Application started successfully
+2025-07-28 00:25:45.693 | INFO     | __main__:main:13 - Starting application
+2025-07-28 00:25:45.694 | INFO     | components.NavigationBarControl:__init__:13 - Initializing NavigationBarC
+2025-07-28 00:25:45.694 | INFO     | utils.ReadDataFromCV:__init__:9 - ReadDataFromCV initialized
+2025-07-28 00:25:45.695 | INFO     | components.Dashboard:__init__:12 - 项目根目录：F:\Control-test\src
+2025-07-28 00:25:45.695 | INFO     | components.Dashboard:__init__:24 - 使用本地默认图片
+2025-07-28 00:25:45.695 | INFO     | components.Dashboard:__init__:52 - DashboardPage init
+2025-07-28 00:25:45.696 | INFO     | components.VideoCard:__init__:15 - Initializing VideoCardControl
+2025-07-28 00:25:45.696 | INFO     | components.VideoCard:__init__:21 - Looking for default image at: F:\Control-test\src\assets\default.jpg
+2025-07-28 00:25:45.696 | INFO     | components.VideoCard:__init__:24 - Default image file found
+2025-07-28 00:25:45.698 | INFO     | components.VideoCard:__init__:28 - Default image loaded successfully
+2025-07-28 00:25:45.728 | INFO     | components.VideoCard:__init__:35 - Default image processed and encoded
+2025-07-28 00:25:45.728 | INFO     | components.VideoCard:__init__:50 - Creating layout with add button
+2025-07-28 00:25:45.728 | INFO     | components.VideoCard:__init__:75 - VideoCardControl initialized successfully with functional layout
+2025-07-28 00:25:45.728 | INFO     | components.NavigationBarControl:__init__:22 - Creating default video card
+2025-07-28 00:25:45.728 | INFO     | components.VideoCard:VideoCardFactory:329 - Creating VideoCard via factory method
+2025-07-28 00:25:45.729 | INFO     | components.VideoCard:__init__:124 - Initializing VideoCard instance with index 0
+2025-07-28 00:25:45.729 | INFO     | components.VideoCard:_create_dropdown_options:200 - Dropdown options created: 1 options
+2025-07-28 00:25:45.729 | INFO     | components.VideoCard:__init__:180 - VideoCard instance 0 created successfully
+2025-07-28 00:25:45.730 | INFO     | components.VideoCard:VideoCardFactory:338 - VideoCard created via factory method successfully
+2025-07-28 00:25:45.730 | INFO     | components.NavigationBarControl:__init__:34 - NavigationBarC initialized successfully
+2025-07-28 00:25:45.730 | INFO     | __main__:main:20 - Application started successfully
+2025-07-28 00:25:46.522 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到1
+2025-07-28 00:25:46.523 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 1
+2025-07-28 00:25:46.523 | INFO     | components.NavigationBarControl:update_control:53 - Switching to video card control
+2025-07-28 00:25:46.523 | INFO     | components.NavigationBarControl:update_control:56 - VideoCardControl added to controls
+2025-07-28 00:25:46.523 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:25:46.524 | INFO     | components.NavigationBarControl:update_control:65 - Page updated successfully
+2025-07-28 00:27:30.989 | INFO     | __main__:main:13 - Starting application
+2025-07-28 00:27:30.989 | INFO     | components.NavigationBarControl:__init__:14 - Initializing NavigationBarC
+2025-07-28 00:27:30.990 | INFO     | utils.ReadDataFromCV:__init__:9 - ReadDataFromCV initialized
+2025-07-28 00:27:30.990 | INFO     | components.Dashboard:__init__:12 - 项目根目录：F:\Control-test\src
+2025-07-28 00:27:30.990 | INFO     | components.Dashboard:__init__:24 - 使用本地默认图片
+2025-07-28 00:27:30.990 | INFO     | components.Dashboard:__init__:52 - DashboardPage init
+2025-07-28 00:27:30.990 | INFO     | components.VideoCard:__init__:15 - Initializing VideoCardControl
+2025-07-28 00:27:30.990 | INFO     | components.VideoCard:__init__:21 - Looking for default image at: F:\Control-test\src\assets\default.jpg
+2025-07-28 00:27:30.991 | INFO     | components.VideoCard:__init__:24 - Default image file found
+2025-07-28 00:27:30.993 | INFO     | components.VideoCard:__init__:28 - Default image loaded successfully
+2025-07-28 00:27:31.025 | INFO     | components.VideoCard:__init__:35 - Default image processed and encoded
+2025-07-28 00:27:31.025 | INFO     | components.VideoCard:__init__:50 - Creating layout with add button
+2025-07-28 00:27:31.025 | INFO     | components.VideoCard:__init__:75 - VideoCardControl initialized successfully with functional layout
+2025-07-28 00:27:31.026 | INFO     | components.NavigationBarControl:add_test_data:47 - Adding test data to DropdownLabel
+2025-07-28 00:27:31.026 | INFO     | components.NavigationBarControl:add_test_data:70 - Added 4 test data items
+2025-07-28 00:27:31.027 | INFO     | components.NavigationBarControl:__init__:37 - Creating default video card
+2025-07-28 00:27:31.027 | INFO     | components.VideoCard:VideoCardFactory:329 - Creating VideoCard via factory method
+2025-07-28 00:27:31.027 | INFO     | components.VideoCard:__init__:124 - Initializing VideoCard instance with index 0
+2025-07-28 00:27:31.027 | INFO     | components.VideoCard:_create_dropdown_options:200 - Dropdown options created: 5 options
+2025-07-28 00:27:31.028 | INFO     | components.VideoCard:__init__:180 - VideoCard instance 0 created successfully
+2025-07-28 00:27:31.028 | INFO     | components.VideoCard:VideoCardFactory:338 - VideoCard created via factory method successfully
+2025-07-28 00:27:31.028 | INFO     | components.NavigationBarControl:__init__:39 - NavigationBarC initialized successfully
+2025-07-28 00:27:31.029 | INFO     | __main__:main:20 - Application started successfully
+2025-07-28 00:27:32.023 | INFO     | __main__:main:13 - Starting application
+2025-07-28 00:27:32.024 | INFO     | components.NavigationBarControl:__init__:14 - Initializing NavigationBarC
+2025-07-28 00:27:32.024 | INFO     | utils.ReadDataFromCV:__init__:9 - ReadDataFromCV initialized
+2025-07-28 00:27:32.024 | INFO     | components.Dashboard:__init__:12 - 项目根目录：F:\Control-test\src
+2025-07-28 00:27:32.025 | INFO     | components.Dashboard:__init__:24 - 使用本地默认图片
+2025-07-28 00:27:32.025 | INFO     | components.Dashboard:__init__:52 - DashboardPage init
+2025-07-28 00:27:32.026 | INFO     | components.VideoCard:__init__:15 - Initializing VideoCardControl
+2025-07-28 00:27:32.026 | INFO     | components.VideoCard:__init__:21 - Looking for default image at: F:\Control-test\src\assets\default.jpg
+2025-07-28 00:27:32.026 | INFO     | components.VideoCard:__init__:24 - Default image file found
+2025-07-28 00:27:32.029 | INFO     | components.VideoCard:__init__:28 - Default image loaded successfully
+2025-07-28 00:27:32.061 | INFO     | components.VideoCard:__init__:35 - Default image processed and encoded
+2025-07-28 00:27:32.062 | INFO     | components.VideoCard:__init__:50 - Creating layout with add button
+2025-07-28 00:27:32.062 | INFO     | components.VideoCard:__init__:75 - VideoCardControl initialized successfully with functional layout
+2025-07-28 00:27:32.062 | INFO     | components.NavigationBarControl:add_test_data:47 - Adding test data to DropdownLabel
+2025-07-28 00:27:32.063 | INFO     | components.NavigationBarControl:add_test_data:70 - Added 4 test data items
+2025-07-28 00:27:32.063 | INFO     | components.NavigationBarControl:__init__:37 - Creating default video card
+2025-07-28 00:27:32.063 | INFO     | components.VideoCard:VideoCardFactory:329 - Creating VideoCard via factory method
+2025-07-28 00:27:32.063 | INFO     | components.VideoCard:__init__:124 - Initializing VideoCard instance with index 0
+2025-07-28 00:27:32.063 | INFO     | components.VideoCard:_create_dropdown_options:200 - Dropdown options created: 5 options
+2025-07-28 00:27:32.064 | INFO     | components.VideoCard:__init__:180 - VideoCard instance 0 created successfully
+2025-07-28 00:27:32.064 | INFO     | components.VideoCard:VideoCardFactory:338 - VideoCard created via factory method successfully
+2025-07-28 00:27:32.064 | INFO     | components.NavigationBarControl:__init__:39 - NavigationBarC initialized successfully
+2025-07-28 00:27:32.065 | INFO     | __main__:main:20 - Application started successfully
+2025-07-28 00:27:32.764 | INFO     | components.NavigationBarControl:on_nav_change:76 - 导航栏切换到1
+2025-07-28 00:27:32.764 | INFO     | components.NavigationBarControl:update_control:81 - Updating control to index: 1
+2025-07-28 00:27:32.765 | INFO     | components.NavigationBarControl:update_control:89 - Switching to video card control
+2025-07-28 00:27:32.765 | INFO     | components.NavigationBarControl:update_control:92 - VideoCardControl added to controls
+2025-07-28 00:27:32.765 | INFO     | components.NavigationBarControl:update_control:99 - Calling page.update()
+2025-07-28 00:27:32.766 | INFO     | components.NavigationBarControl:update_control:101 - Page updated successfully
+2025-07-28 00:37:19.990 | INFO     | __main__:main:13 - Starting application
+2025-07-28 00:37:19.990 | INFO     | components.NavigationBarControl:__init__:13 - Initializing NavigationBarC
+2025-07-28 00:37:19.990 | INFO     | utils.ReadDataFromCV:__init__:9 - ReadDataFromCV initialized
+2025-07-28 00:37:19.992 | INFO     | components.Dashboard:__init__:12 - 项目根目录：F:\Control-test\src
+2025-07-28 00:37:19.992 | INFO     | components.Dashboard:__init__:24 - 使用本地默认图片
+2025-07-28 00:37:19.992 | INFO     | components.Dashboard:__init__:52 - DashboardPage init
+2025-07-28 00:37:20.028 | INFO     | components.NavigationBarControl:__init__:22 - Creating default video card
+2025-07-28 00:37:20.029 | ERROR    | components.NavigationBarControl:__init__:36 - Error initializing NavigationBarC: 'VideoCardControl' object has no attribute 'VideoCardFactory'
+2025-07-28 00:37:20.029 | ERROR    | __main__:main:22 - Error starting application: 'VideoCardControl' object has no attribute 'VideoCardFactory'
+2025-07-28 00:37:20.029 | ERROR    | __main__:main:23 - 'VideoCardControl' object has no attribute 'VideoCardFactory'
+Traceback (most recent call last):
+
+  File "E:\miniforge\Lib\threading.py", line 1032, in _bootstrap
+    self._bootstrap_inner()
+    │    └ <function Thread._bootstrap_inner at 0x000002A03C963E20>
+    └ <Thread(ThreadPoolExecutor-0_0, started 39120)>
+  File "E:\miniforge\Lib\threading.py", line 1075, in _bootstrap_inner
+    self.run()
+    │    └ <function Thread.run at 0x000002A03C963B00>
+    └ <Thread(ThreadPoolExecutor-0_0, started 39120)>
+  File "E:\miniforge\Lib\threading.py", line 1012, in run
+    self._target(*self._args, **self._kwargs)
+    │    │        │    │        │    └ {}
+    │    │        │    │        └ <Thread(ThreadPoolExecutor-0_0, started 39120)>
+    │    │        │    └ (<weakref at 0x000002A066AE7BA0; to 'ThreadPoolExecutor' at 0x000002A03F250980>, <_queue.SimpleQueue object at 0x000002A066AC...
+    │    │        └ <Thread(ThreadPoolExecutor-0_0, started 39120)>
+    │    └ <function _worker at 0x000002A03D384CC0>
+    └ <Thread(ThreadPoolExecutor-0_0, started 39120)>
+  File "E:\miniforge\Lib\concurrent\futures\thread.py", line 93, in _worker
+    work_item.run()
+    │         └ <function _WorkItem.run at 0x000002A03D386340>
+    └ <concurrent.futures.thread._WorkItem object at 0x000002A066AE3680>
+  File "E:\miniforge\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             │    │   │    │       │    └ {}
+             │    │   │    │       └ <concurrent.futures.thread._WorkItem object at 0x000002A066AE3680>
+             │    │   │    └ (Page(id='page', route='/', pwa='false', web='false', debug='false', platform='windows', platformbrightness='light', media='{...
+             │    │   └ <concurrent.futures.thread._WorkItem object at 0x000002A066AE3680>
+             │    └ <function main at 0x000002A03F194360>
+             └ <concurrent.futures.thread._WorkItem object at 0x000002A066AE3680>
+
+> File "F:\Control-test\src\app.py", line 18, in main
+    nav = NavigationBarC(page)
+          │              └ Page(id='page', route='/', pwa='false', web='false', debug='false', platform='windows', platformbrightness='light', media='{"...
+          └ <class 'components.NavigationBarControl.NavigationBarC'>
+
+  File "F:\Control-test\src\components\NavigationBarControl.py", line 23, in __init__
+    self.VideoCardControl.VideoCardFactory()
+    │    └ VideoCardControl()
+    └ NavigationBarC()
+
+AttributeError: 'VideoCardControl' object has no attribute 'VideoCardFactory'
+2025-07-28 00:37:52.003 | INFO     | __main__:main:13 - Starting application
+2025-07-28 00:37:52.005 | INFO     | components.NavigationBarControl:__init__:13 - Initializing NavigationBarC
+2025-07-28 00:37:52.005 | INFO     | utils.ReadDataFromCV:__init__:9 - ReadDataFromCV initialized
+2025-07-28 00:37:52.005 | INFO     | components.Dashboard:__init__:12 - 项目根目录：F:\Control-test\src
+2025-07-28 00:37:52.006 | INFO     | components.Dashboard:__init__:24 - 使用本地默认图片
+2025-07-28 00:37:52.007 | INFO     | components.Dashboard:__init__:52 - DashboardPage init
+2025-07-28 00:37:52.007 | INFO     | components.VideoCard:__init__:15 - Initializing VideoCardControl
+2025-07-28 00:37:52.007 | INFO     | components.VideoCard:__init__:21 - Looking for default image at: F:\Control-test\src\assets\default.jpg
+2025-07-28 00:37:52.008 | INFO     | components.VideoCard:__init__:24 - Default image file found
+2025-07-28 00:37:52.010 | INFO     | components.VideoCard:__init__:28 - Default image loaded successfully
+2025-07-28 00:37:52.039 | INFO     | components.VideoCard:__init__:35 - Default image processed and encoded
+2025-07-28 00:37:52.040 | INFO     | components.VideoCard:__init__:50 - Creating minimal layout
+2025-07-28 00:37:52.040 | INFO     | components.VideoCard:__init__:65 - VideoCardControl initialized successfully with minimal layout
+2025-07-28 00:37:52.040 | INFO     | components.NavigationBarControl:__init__:22 - Creating default video card
+2025-07-28 00:37:52.041 | INFO     | components.VideoCard:VideoCardFactory:92 - Creating simplified VideoCard
+2025-07-28 00:37:52.041 | INFO     | components.VideoCard:VideoCardFactory:115 - Simplified VideoCard created and added
+2025-07-28 00:37:52.041 | INFO     | components.NavigationBarControl:__init__:34 - NavigationBarC initialized successfully
+2025-07-28 00:37:52.042 | INFO     | __main__:main:20 - Application started successfully
+2025-07-28 00:37:52.752 | INFO     | components.NavigationBarControl:on_nav_change:40 - 导航栏切换到1
+2025-07-28 00:37:52.752 | INFO     | components.NavigationBarControl:update_control:45 - Updating control to index: 1
+2025-07-28 00:37:52.753 | INFO     | components.NavigationBarControl:update_control:53 - Switching to video card control
+2025-07-28 00:37:52.753 | INFO     | components.NavigationBarControl:update_control:56 - VideoCardControl added to controls
+2025-07-28 00:37:52.753 | INFO     | components.NavigationBarControl:update_control:63 - Calling page.update()
+2025-07-28 00:37:52.753 | INFO     | components.NavigationBarControl:update_control:65 - Page updated successfully
+2025-07-28 00:41:13.704 | INFO     | __main__:main:13 - Starting application
+2025-07-28 00:41:13.704 | INFO     | components.NavigationBarControl:__init__:13 - Initializing NavigationBarC
+2025-07-28 00:41:13.705 | INFO     | utils.ReadDataFromCV:__init__:9 - ReadDataFromCV initialized
+2025-07-28 00:41:13.705 | INFO     | components.Dashboard:__init__:12 - 项目根目录：F:\Control-test\src
+2025-07-28 00:41:13.706 | INFO     | components.Dashboard:__init__:24 - 使用本地默认图片
+2025-07-28 00:41:13.706 | INFO     | components.Dashboard:__init__:52 - DashboardPage init
+2025-07-28 00:41:13.706 | INFO     | components.VideoCard:__init__:111 - Initializing VideoCardControl
+2025-07-28 00:41:13.707 | INFO     | components.VideoCard:__init__:127 - Looking for default image at: F:\Control-test\src\assets\default.jpg
+2025-07-28 00:41:13.707 | INFO     | components.VideoCard:__init__:129 - Default image file found
+2025-07-28 00:41:13.709 | INFO     | components.VideoCard:__init__:132 - Default image loaded successfully
+2025-07-28 00:41:13.742 | INFO     | components.VideoCard:__init__:161 - VideoCardControl initialized successfully
+2025-07-28 00:41:13.742 | INFO     | components.NavigationBarControl:__init__:22 - Creating default video card
+2025-07-28 00:41:13.742 | ERROR    | components.NavigationBarControl:__init__:36 - Error initializing NavigationBarC: 'VideoCardControl' object has no attribute 'VideoCardFactory'
+2025-07-28 00:41:13.742 | ERROR    | __main__:main:22 - Error starting application: 'VideoCardControl' object has no attribute 'VideoCardFactory'
+2025-07-28 00:41:13.742 | ERROR    | __main__:main:23 - 'VideoCardControl' object has no attribute 'VideoCardFactory'
+Traceback (most recent call last):
+
+  File "E:\miniforge\Lib\threading.py", line 1032, in _bootstrap
+    self._bootstrap_inner()
+    │    └ <function Thread._bootstrap_inner at 0x0000013C73DB3E20>
+    └ <Thread(ThreadPoolExecutor-0_0, started 26368)>
+  File "E:\miniforge\Lib\threading.py", line 1075, in _bootstrap_inner
+    self.run()
+    │    └ <function Thread.run at 0x0000013C73DB3B00>
+    └ <Thread(ThreadPoolExecutor-0_0, started 26368)>
+  File "E:\miniforge\Lib\threading.py", line 1012, in run
+    self._target(*self._args, **self._kwargs)
+    │    │        │    │        │    └ {}
+    │    │        │    │        └ <Thread(ThreadPoolExecutor-0_0, started 26368)>
+    │    │        │    └ (<weakref at 0x0000013C7FD87F10; to 'ThreadPoolExecutor' at 0x0000013C7FD13D40>, <_queue.SimpleQueue object at 0x0000013C7FD6...
+    │    │        └ <Thread(ThreadPoolExecutor-0_0, started 26368)>
+    │    └ <function _worker at 0x0000013C74964CC0>
+    └ <Thread(ThreadPoolExecutor-0_0, started 26368)>
+  File "E:\miniforge\Lib\concurrent\futures\thread.py", line 93, in _worker
+    work_item.run()
+    │         └ <function _WorkItem.run at 0x0000013C74966340>
+    └ <concurrent.futures.thread._WorkItem object at 0x0000013C7FD833B0>
+  File "E:\miniforge\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             │    │   │    │       │    └ {}
+             │    │   │    │       └ <concurrent.futures.thread._WorkItem object at 0x0000013C7FD833B0>
+             │    │   │    └ (Page(id='page', route='/', pwa='false', web='false', debug='false', platform='windows', platformbrightness='light', media='{...
+             │    │   └ <concurrent.futures.thread._WorkItem object at 0x0000013C7FD833B0>
+             │    └ <function main at 0x0000013C76774360>
+             └ <concurrent.futures.thread._WorkItem object at 0x0000013C7FD833B0>
+
+> File "F:\Control-test\src\app.py", line 18, in main
+    nav = NavigationBarC(page)
+          │              └ Page(id='page', route='/', pwa='false', web='false', debug='false', platform='windows', platformbrightness='light', media='{"...
+          └ <class 'components.NavigationBarControl.NavigationBarC'>
+
+  File "F:\Control-test\src\components\NavigationBarControl.py", line 23, in __init__
+    self.VideoCardControl.VideoCardFactory()
+    │    └ VideoCardControl(expand=1)
+    └ NavigationBarC()
+
+AttributeError: 'VideoCardControl' object has no attribute 'VideoCardFactory'
