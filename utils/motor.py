@@ -157,7 +157,7 @@ if __name__ == "__main__":
     # print(f"设备信息: {info}")
     
     # 读取实时数据speed_control
-    realtime = controller.set_encoder_origin(0x01)
+    realtime = controller.position_control(address=0x01,position=0.0,speed=10.0)
     # print(f"当前速度: {realtime['speed']} RPM")
     
     # 位置控制
