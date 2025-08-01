@@ -282,6 +282,8 @@ class VisualServoingNode(Node):
         self.declare_parameter('camera_port', "/dev/video0")
         self.declare_parameter('image_width', 1920)
         self.declare_parameter('image_height', 1080)
+        # 30帧数/秒
+        self.declare_parameter('frame_rate', 30)
         
         # 读取参数  并且转换为 numpy 数组
         # =====================================================================
@@ -321,6 +323,10 @@ class VisualServoingNode(Node):
         # 设置分辨率
         camere.set(cv2.CAP_PROP_FRAME_WIDTH, self.image_width)
         camere.set(cv2.CAP_PROP_FRAME_HEIGHT, self.image_height)
+        camere.set(cv2.CAP_PROP_FOURCC, cv2.VideoWriter_fourcc('M', 'J', 'P', 'G'))
+
+        # 设置帧率为30 fps
+        camere.set(cv2.CAP_PROP_FPS, 30.0)
         
         while rclpy.ok(): # Loop until ROS is shut down
             # 读取图像
@@ -432,7 +438,8 @@ class VisualServoingNode(Node):
                             # cv2.putText(pose_visualization, f"Error: ({error[0]:.4f}, {error[1]:.4f})", 
                             #         (10, 90), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (255, 255, 255), 2)
                             
-                            #cv2.imshow('Pose Visualization', pose_visualization)
+                            cv2.imshow('Pose Visualization', pose_visualization)
+                            cv2.waitKey(1)
                             
                     except Exception as e:
                         self.get_logger().error(f"Pose calculation error: {e}")
@@ -463,9 +470,7 @@ class VisualServoingNode(Node):
                 except Exception as e:  
                     self.get_logger().error(f"Perspective transform error: {e}")
             
-            # 按'q'键退出
-            if cv2.waitKey(1) & 0xFF == ord('q'):
-                break      
+  
         
         # 释放资源
         self.get_logger().info("Shutting down, releasing camera and destroying windows...")

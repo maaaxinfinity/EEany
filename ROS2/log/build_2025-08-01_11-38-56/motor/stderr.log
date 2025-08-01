@@ -1,0 +1,7 @@
+[01m[K/home/wx/Control-test/ROS2/src/motor/src/get_imu.cpp:[m[K In member function ‘[01m[Kvoid MotorController::[01;32m[Ktask[m[K()[m[K’:
+[01m[K/home/wx/Control-test/ROS2/src/motor/src/get_imu.cpp:145:20:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kfiltered_pitch_speed[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  145 |             double [01;35m[Kfiltered_pitch_speed[m[K = pitch_filter.filter(desired_pitch_speed, pitch_alpha_);
+      |                    [01;35m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/wx/Control-test/ROS2/src/motor/src/get_imu.cpp:146:20:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kfiltered_yaw_speed[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  146 |             double [01;35m[Kfiltered_yaw_speed[m[K = yaw_filter.filter(desired_yaw_speed, yaw_alpha_);
+      |                    [01;35m[K^~~~~~~~~~~~~~~~~~[m[K

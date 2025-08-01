@@ -1,0 +1,6 @@
+source;share/carm/hook/pythonpath.ps1
+source;share/carm/hook/pythonpath.dsv
+source;share/carm/hook/pythonpath.sh
+source;share/carm/hook/ament_prefix_path.ps1
+source;share/carm/hook/ament_prefix_path.dsv
+source;share/carm/hook/ament_prefix_path.sh
