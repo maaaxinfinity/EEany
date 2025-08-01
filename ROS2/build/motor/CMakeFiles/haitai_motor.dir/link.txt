@@ -1,0 +1,2 @@
+/usr/bin/ar qc libhaitai_motor.a CMakeFiles/haitai_motor.dir/include/haitai_motor.cpp.o
+/usr/bin/ranlib libhaitai_motor.a

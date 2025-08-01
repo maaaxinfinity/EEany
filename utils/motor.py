@@ -159,11 +159,12 @@ if __name__ == "__main__":
     # 读取实时数据speed_control
     controller.set_encoder_origin(0x01)
     controller.set_encoder_origin(0x02)
-    
+
     # print(f"当前速度: {realtime['speed']} RPM")
     
     # 位置控制
-    # controller.speed_control(address=0x01,rpm=10.0)
+    controller.speed_control(address=0x01,rpm=0.0)
+    controller.speed_control(address=0x02,rpm=0)
     star_time = time.time()
     controller.read_encoder_data(0x01)
     end_time = time.time()

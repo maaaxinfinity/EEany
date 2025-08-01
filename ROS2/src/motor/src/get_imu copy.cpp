@@ -2,233 +2,171 @@
 #include <cmath>
 #include <vector>
 #include <string>
-// 线程头文件
 #include <thread>
-// 共享变量头文件
 #include <mutex>
-// 条件变量头文件
 #include <optional>
-#include <vector>
 #include "rclcpp/rclcpp.hpp"
-#include "sensor_msgs/msg/imu.hpp"
+#include "geometry_msgs/msg/twist.hpp"
 #include "haitai_motor.h"
 #include <iomanip>
-#include <cmath>
 #include <chrono>
-// 四元数头文件
 
+class Filter
+{
+public:
+    Filter() : last_value_(0.0) {}
+
+    double filter(double value, double alpha)
+    {
+        double filtered_value = alpha * value + (1.0 - alpha) * last_value_;
+        last_value_ = filtered_value;
+        return filtered_value;
+    }
+
+private:
+    double last_value_;
+};
 
 class MotorController : public rclcpp::Node
 {
-    public:
-        MotorController()
-        : Node("motor_controller")
+public:
+    MotorController()
+    : Node("motor_controller")
+    {
+        // Parameter declaration...
+
+
+        // // Get all parameters...
+        // yaw_alpha_ = this->get_parameter("alpha_yaw").as_double();
+        // pitch_alpha_ = this->get_parameter("alpha_pitch").as_double();
+        // motor_port_ = this->get_parameter("motor_port").as_string();
+        // yaw_kp = this->get_parameter("Yaw_PID_Kp").as_double();
+        // pitch_kp = this->get_parameter("Pitch_PID_Kp").as_double();
+
+
+        this->declare_parameter<std::string>("motor_port", "/dev/ttyUSB0");
+        this->declare_parameter<double>("Yaw_PID_Kp", 100.0);
+        this->declare_parameter<double>("Pitch_PID_Kp", 100.0);
+        this->declare_parameter<double>("alpha_yaw", 0.5);
+        this->declare_parameter<double>("alpha_pitch", 0.5);
+
+        // Logging...
+        RCLCPP_INFO(this->get_logger(), "motor_port: %s", motor_port_.c_str());
+        RCLCPP_INFO(this->get_logger(), "Yaw PID parameters: Kp=%.2f", yaw_kp);
+        RCLCPP_INFO(this->get_logger(), "Pitch PID parameters: Kp=%.2f", pitch_kp);
+        RCLCPP_INFO(this->get_logger(), "Yaw filter alpha: %.2f", yaw_alpha_);
+        RCLCPP_INFO(this->get_logger(), "Pitch filter alpha: %.2f", pitch_alpha_);
+
+        cmd_vel_subscription_ = this->create_subscription<geometry_msgs::msg::Twist>(
+            "cmd_vel", 10, std::bind(&MotorController::cmd_vel_callback, this, std::placeholders::_1));
+
+        // OPTIMIZATION 4: Manage the thread's lifetime instead of detaching it.
+        // Start the thread and store it in the member variable.
+        control_thread_ = std::thread(&MotorController::task, this);
+    }
+
+    // OPTIMIZATION 4: Add a destructor to safely shut down the thread.
+    ~MotorController()
+    {
+        // When the MotorController object is destroyed, ensure the thread is finished.
+        if (control_thread_.joinable())
         {
+            control_thread_.join();
+        }
+    }
 
-            // 获取参数
-            this->declare_parameter("motor_port", "/dev/ttyUSB0");
+    void cmd_vel_callback(const geometry_msgs::msg::Twist::SharedPtr msg)
+    {
+        std::lock_guard<std::mutex> lock(mutex_);
+        cmd_vel_ = *msg;
+    }
 
-            subscription_ = this->create_subscription<sensor_msgs::msg::Imu>(
-                "imu", 10, std::bind(&MotorController::imu_callback, this, std::placeholders::_1));
-
-            std::thread t(&MotorController::task, this);
-            t.detach();
-
+private:
+    void task()
+    {
+        RCLCPP_INFO(this->get_logger(), "Control task waiting for rclcpp to be ready...");
+        while (!rclcpp::ok()) {
+            if (!rclcpp::ok()) return; // Exit if shutdown is requested during setup
+            std::this_thread::sleep_for(std::chrono::milliseconds(100));
         }
 
-        void imu_callback(const sensor_msgs::msg::Imu::SharedPtr msg)
+        Filter yaw_filter;
+        Filter pitch_filter;
+
+        RCLCPP_INFO(this->get_logger(), "Control task started.");
+        HaitaiMotor motor_pitch(motor_port_, 115200, 0x01, 1.0);
+        HaitaiMotor motor_yaw(motor_port_, 115200, 0x02, 1.0);
+        
+        RCLCPP_INFO(this->get_logger(), "Motors returning to origin...");
+        motor_pitch.returnToOriginShortest();
+        motor_yaw.returnToOriginShortest();
+        std::this_thread::sleep_for(std::chrono::seconds(5));
+        RCLCPP_INFO(this->get_logger(), "Motors homed.");
+        
+        auto pitch_data = motor_pitch.absolutePositionControl(0);
+        auto yaw_data = motor_yaw.absolutePositionControl(0);
+        RCLCPP_INFO(this->get_logger(), "System calibrated. Entering control loop.");
+        
+        // OPTIMIZATION 1: Declare the command variable OUTSIDE the loop.
+        // This makes it "remember" the last command received.
+        geometry_msgs::msg::Twist last_cmd_vel;
+
+        // OPTIMIZATION 3: Use a Rate object for efficient, stable loop timing.
+        rclcpp::Rate loop_rate(100); // 100 Hz
+
+        while (rclcpp::ok()) 
         {
+            // --- Step 1: Get the latest command ---
             {
                 std::lock_guard<std::mutex> lock(mutex_);
-                data = msg;
-            }
-        }
-
-
-        void task()
-        {
-
-            // 创建两个电机对象指针
-            HaitaiMotor motor_pitch(motor_port,115200,0x01,1.0);
-            HaitaiMotor motor_yaw(motor_port,115200,0x02,1.0);
-
-            // motor_yaw.close();
-
-            double pitch = 0;
-            double yaw = 0;
-            double roll = 0;
-
-            sensor_msgs::msg::Imu::SharedPtr data_imu;
-            std::cout << "task" << std::endl;
-            int flag = 0;
-            std::this_thread::sleep_for(std::chrono::milliseconds(100));
-            auto pitch_motor_data = motor_pitch.readEncoderData();
-            auto yaw_motor_data = motor_yaw.readEncoderData();
-
-
-            // 回0
-            motor_pitch.returnToOriginMultiTurn();
-            motor_yaw.returnToOriginMultiTurn();
-
-
-            // 求 pitch_bai, yaw_bais, roll_bai
-            std::vector<sensor_msgs::msg::Imu::SharedPtr > data_vec;
-            while(data_vec.size()<50)
-            {
+                if(cmd_vel_.has_value())
                 {
-                    std::lock_guard<std::mutex> lock(mutex_);
-                // 不为空 data
-                    if (data.has_value())
-                    {
-                        data_imu = data.value();
-                        data_vec.push_back(data_imu);
-                        data.reset();
-                    // std::cout << "Angular velocity: " << data_imu->orientation.x << " " << data_imu->orientation.y << " " << data_imu->orientation.z << std::endl;
-                    }
-                    else 
-                    {
-                        continue;
-                    }
-                }
-                
-            }
-
-            std::cout << "data_vec size: " << data_vec.size() << std::endl;
-            // 计算 pitch_bai, yaw_bais, roll_bai
-            for(int i=0;i<data_vec.size();i++)
-            {
-                double roll_temp, pitch_temp, yaw_temp;
-                quaternionToRPY(data_vec[i]->orientation.x, data_vec[i]->orientation.y, data_vec[i]->orientation.z, data_vec[i]->orientation.w, roll_temp, pitch_temp, yaw_temp,true);
-                roll_bai += roll_temp;
-                pitch_bai += pitch_temp;
-                yaw_bai += yaw_temp;
-            }
-            roll_bai = roll_bai/data_vec.size();
-            pitch_bai = pitch_bai/data_vec.size();
-            yaw_bai = yaw_bai/data_vec.size();
-            std::cout << "roll_bai: " << roll_bai << " pitch_bai: " << pitch_bai << " yaw_bai: " << yaw_bai << std::endl;
-
-
-            pitch_motor_data = motor_pitch.absolutePositionControl(0);
-            yaw_motor_data = motor_yaw.absolutePositionControl(0);
-
-            // 主体
-            while (true)
-            {
-                // 获取数据
-                {
-                    std::lock_guard<std::mutex> lock(mutex_);
-                    // 不为空 data
-                    if (data.has_value())
-                    {
-                        data_imu = data.value();
-                        flag = 1;
-                        data.reset();
-                        // std::cout << "Angular velocity: " << data_imu->orientation.x << " " << data_imu->orientation.y << " " << data_imu->orientation.z << std::endl;
-                    }
-                    else 
-                    {
-                        continue;
-                    }
-                }
-
-                // 四元数转欧拉角
-                quaternionToRPY(data_imu->orientation.x, data_imu->orientation.y, data_imu->orientation.z, data_imu->orientation.w, roll, pitch, yaw,true);
-
-
-                // 计算输出
-                //  auto pitch_u = PD_control(pitch_motor_data, pich,0,0.2,0.08);
-                // double yaw_u = PD_control(data2, yaw);
-
-
-                // 输出
-                try
-                {
-                    pitch_motor_data = motor_pitch.absolutePositionControl(-pitch-pitch_bai);
-                    yaw_motor_data = motor_yaw.absolutePositionControl(0);
-                    std::cout<< pitch_motor_data["single_turn_angle"]<< " " << -pitch-pitch_bai <<roll-roll_bai<< " " << yaw-yaw_bai << std::endl;
-                    yaw_motor_data = motor_yaw.absolutePositionControl(0);
-                //     std::cout<< roll << " " << pich << " " << yaw << std::endl;
-                //     flag = 0;
-                //     std::this_thread::sleep_for(std::chrono::milliseconds(50));
-                }
-                catch (std::exception& e) {
-                    std::cerr << "Error: " << e.what() << std::endl;
-                    continue;
+                    // A new command has arrived, update our persistent variable
+                    last_cmd_vel = cmd_vel_.value();
+                    cmd_vel_.reset(); // Clear the optional
                 }
             }
+
+            // --- Step 2: Calculate motor speeds from the last command ---
+            double desired_pitch_speed = last_cmd_vel.angular.y * pitch_kp+(0-pitch_data["speed"])*kd_yaw;
+            double desired_yaw_speed = last_cmd_vel.angular.z * yaw_kp+(0-yaw_data["speed"])*kd_pitch;
+
+            std::cout << std::fixed << std::setprecision(2)
+            << "Pitch (cmd | filtered): " << desired_pitch_speed << ", Yaw (cmd | filtered): " << desired_yaw_speed <<  std::endl;
+
+
+            // OPTIMIZATION 2: Apply the filter and USE the result.
+            // The filtered value is assigned back to the variable.
+            double filtered_pitch_speed = pitch_filter.filter(desired_pitch_speed, pitch_alpha_);
+            double filtered_yaw_speed = yaw_filter.filter(desired_yaw_speed, yaw_alpha_);
+
+            // --- Step 3: Send commands to motors ---
+            pitch_data = motor_pitch.speedClosedLoop(filtered_pitch_speed);
+            yaw_data = motor_yaw.speedClosedLoop(filtered_yaw_speed);
+
+            // Optional: A cleaner way to print debug info
+
+            // OPTIMIZATION 3: Sleep to maintain the loop rate.
+            loop_rate.sleep();
         }
+        RCLCPP_INFO(this->get_logger(), "Control task finished.");
+    }
 
+private:
+    double yaw_alpha_{0.5};
+    double pitch_alpha_{0.5};
+    double yaw_kp{150.0};
+    double pitch_kp{150.0};
+    double kd_yaw{0.4};
+    double kd_pitch{0.4};
 
-
-        double PD_control(std::map<std::string, float> result,double postion, double velocity=0, double kp=3, double kd=0)
-        {
-            double error = postion - result["single_turn_angle"];
-            double u = kp * error + kd * (velocity - result["speed"]);
-            return u;
-        }
-
-
-
-        // 新增：四元数转欧拉角 (RPY) 函数
-        // 输入：四元数 x, y, z, w
-        // 输出：欧拉角 roll, pitch, yaw (弧度)
-        // 修改：四元数转欧拉角 (RPY) 函数，支持可选转换为度数
-        void quaternionToRPY(double x, double y, double z, double w, double& roll, double& pitch, double& yaw, bool is_degree = false) 
-        {
-            // 定义 PI 常量（替换 M_PI 以提高兼容性）
-            const double PI = 3.141592653589793;
-
-            // 计算 roll (X 轴旋转)
-            double sinr_cosp = 2 * (w * x + y * z);
-            double cosr_cosp = 1 - 2 * (x * x + y * y);
-            roll = std::atan2(sinr_cosp, cosr_cosp);
-
-            // 计算 pitch (Y 轴旋转)
-            double sinp = 2 * (w * y - z * x);
-            if (std::abs(sinp) >= 1) {
-                pitch = std::copysign(PI / 2, sinp);  // 处理 gimbal lock (±90°)
-            } else {
-                pitch = std::asin(sinp);
-            }
-
-            // 计算 yaw (Z 轴旋转)
-            double siny_cosp = 2 * (w * z + x * y);
-            double cosy_cosp = 1 - 2 * (y * y + z * z);
-            yaw = std::atan2(siny_cosp, cosy_cosp);
-
-            // 可选：转换为度数
-            if (is_degree) {
-                roll = roll * 180.0 / PI;
-                pitch = pitch * 180.0 / PI;
-                yaw = yaw * 180.0 / PI;
-            }
-        }
-
-        // 新增：欧拉角转四元数 函数
-        void rpyToQuaternion(double roll, double pitch, double yaw, double& x, double& y, double& z, double& w) {
-            double cy = std::cos(yaw * 0.5);
-            double sy = std::sin(yaw * 0.5);
-            double cp = std::cos(pitch * 0.5);
-            double sp = std::sin(pitch * 0.5);
-            double cr = std::cos(roll * 0.5);
-            double sr = std::sin(roll * 0.5);
-
-            w = cr * cp * cy + sr * sp * sy;
-            x = sr * cp * cy - cr * sp * sy;
-            y = cr * sp * cy + sr * cp * sy;
-            z = cr * cp * sy - sr * sp * cy;
-        }
-
-
-    private:
-        rclcpp::Subscription<sensor_msgs::msg::Imu>::SharedPtr subscription_;
-        std::optional<sensor_msgs::msg::Imu::SharedPtr> data;
-        std::mutex mutex_; 
-        double roll_bai = 0;
-        double pitch_bai = 0;
-        double yaw_bai = 0;
-        const std::string motor_port = "/dev/ttyUSB0";
+    std::mutex mutex_;
+    std::string motor_port_="/dev/ttyUSB0";
+    rclcpp::Subscription<geometry_msgs::msg::Twist>::SharedPtr cmd_vel_subscription_;
+    std::optional<geometry_msgs::msg::Twist> cmd_vel_;
+    
+    // OPTIMIZATION 4: Member variable for the thread
+    std::thread control_thread_;
 };
 
 int main(int argc, char * argv[])

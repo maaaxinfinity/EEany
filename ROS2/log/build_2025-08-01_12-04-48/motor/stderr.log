@@ -1,0 +1,23 @@
+[01m[K/home/wx/Control-test/ROS2/src/motor/src/get_imu.cpp:[m[K In member function ‘[01m[Kvoid MotorController::[01;32m[Kcmd_vel_callback[m[K(geometry_msgs::msg::Twist_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/wx/Control-test/ROS2/src/motor/src/get_imu.cpp:96:16:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kdouble filtered_pitch_speed[m[K’
+   96 |         double [01;31m[Kfiltered_pitch_speed[m[K = pitch_filter.filter(desired_pitch_speed, pitch_alpha_);
+      |                [01;31m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/wx/Control-test/ROS2/src/motor/src/get_imu.cpp:94:16:[m[K [01;36m[Knote: [m[K‘[01m[Kdouble filtered_pitch_speed[m[K’ previously declared here
+   94 |         double [01;36m[Kfiltered_pitch_speed[m[K = pitch_filter.filter(desired_pitch_speed, pitch_alpha_);
+      |                [01;36m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/wx/Control-test/ROS2/src/motor/src/get_imu.cpp:97:16:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kdouble filtered_yaw_speed[m[K’
+   97 |         double [01;31m[Kfiltered_yaw_speed[m[K = yaw_filter.filter(desired_yaw_speed, yaw_alpha_);
+      |                [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/wx/Control-test/ROS2/src/motor/src/get_imu.cpp:95:16:[m[K [01;36m[Knote: [m[K‘[01m[Kdouble filtered_yaw_speed[m[K’ previously declared here
+   95 |         double [01;36m[Kfiltered_yaw_speed[m[K = yaw_filter.filter(desired_yaw_speed, yaw_alpha_);
+      |                [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/wx/Control-test/ROS2/src/motor/src/get_imu.cpp:[m[K In member function ‘[01m[Kvoid MotorController::[01;32m[Ktask[m[K()[m[K’:
+[01m[K/home/wx/Control-test/ROS2/src/motor/src/get_imu.cpp:161:20:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kfiltered_pitch_speed[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  161 |             double [01;35m[Kfiltered_pitch_speed[m[K = pitch_filter.filter(desired_pitch_speed, pitch_alpha_);
+      |                    [01;35m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/wx/Control-test/ROS2/src/motor/src/get_imu.cpp:162:20:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kfiltered_yaw_speed[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  162 |             double [01;35m[Kfiltered_yaw_speed[m[K = yaw_filter.filter(desired_yaw_speed, yaw_alpha_);
+      |                    [01;35m[K^~~~~~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/imu_get.dir/build.make:76：CMakeFiles/imu_get.dir/src/get_imu.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:165：CMakeFiles/imu_get.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

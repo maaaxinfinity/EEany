@@ -1,0 +1,16 @@
+[01m[K/home/wx/Control-test/ROS2/src/motor/src/get_imu.cpp:[m[K In member function ‘[01m[Kvoid MotorController::[01;32m[Kcmd_vel_callback[m[K(geometry_msgs::msg::Twist_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/wx/Control-test/ROS2/src/motor/src/get_imu.cpp:96:14:[m[K [01;31m[Kerror: [m[Kconflicting declaration ‘[01m[Kauto filtered_pitch_speed[m[K’
+   96 |         auto [01;31m[Kfiltered_pitch_speed[m[K = pitch_filter.filter(desired_pitch_speed, pitch_alpha_);
+      |              [01;31m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/wx/Control-test/ROS2/src/motor/src/get_imu.cpp:94:15:[m[K [01;36m[Knote: [m[Kprevious declaration as ‘[01m[Kdouble filtered_pitch_speed[m[K’
+   94 |         auto  [01;36m[Kfiltered_pitch_speed[m[K = pitch_filter.filter(desired_pitch_speed, pitch_alpha_);
+      |               [01;36m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/wx/Control-test/ROS2/src/motor/src/get_imu.cpp:97:14:[m[K [01;31m[Kerror: [m[Kconflicting declaration ‘[01m[Kauto filtered_yaw_speed[m[K’
+   97 |         auto [01;31m[Kfiltered_yaw_speed[m[K = yaw_filter.filter(desired_yaw_speed, yaw_alpha_);
+      |              [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/wx/Control-test/ROS2/src/motor/src/get_imu.cpp:95:14:[m[K [01;36m[Knote: [m[Kprevious declaration as ‘[01m[Kdouble filtered_yaw_speed[m[K’
+   95 |         auto [01;36m[Kfiltered_yaw_speed[m[K = yaw_filter.filter(desired_yaw_speed, yaw_alpha_);
+      |              [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/imu_get.dir/build.make:76：CMakeFiles/imu_get.dir/src/get_imu.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:165：CMakeFiles/imu_get.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

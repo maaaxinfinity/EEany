@@ -1,0 +1,26 @@
+[0.256s] Invoking command in '/home/wx/Control-test/ROS2/build/motor': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wx/Control-test/ROS2/install/imu:/home/wx/Control-test/ROS2/install/carm:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/wx/Control-test/ROS2/build/motor -- -j32 -l32
+[0.306s] [ 50%] Built target haitai_motor
+[0.335s] [ 75%] [32mBuilding CXX object CMakeFiles/imu_get.dir/src/get_imu.cpp.o[0m
+[5.447s] [100%] [32m[1mLinking CXX executable imu_get[0m
+[5.652s] [100%] Built target imu_get
+[5.665s] Invoked command in '/home/wx/Control-test/ROS2/build/motor' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wx/Control-test/ROS2/install/imu:/home/wx/Control-test/ROS2/install/carm:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/wx/Control-test/ROS2/build/motor -- -j32 -l32
+[5.674s] Invoking command in '/home/wx/Control-test/ROS2/build/motor': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wx/Control-test/ROS2/install/imu:/home/wx/Control-test/ROS2/install/carm:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/wx/Control-test/ROS2/build/motor
+[5.681s] -- Install configuration: ""
+[5.681s] -- Installing: /home/wx/Control-test/ROS2/install/motor/lib/motor/imu_get
+[5.686s] -- Set non-toolchain portion of runtime path of "/home/wx/Control-test/ROS2/install/motor/lib/motor/imu_get" to ""
+[5.686s] -- Up-to-date: /home/wx/Control-test/ROS2/install/motor/share/ament_index/resource_index/package_run_dependencies/motor
+[5.686s] -- Up-to-date: /home/wx/Control-test/ROS2/install/motor/share/ament_index/resource_index/parent_prefix_path/motor
+[5.686s] -- Up-to-date: /home/wx/Control-test/ROS2/install/motor/share/motor/environment/ament_prefix_path.sh
+[5.686s] -- Up-to-date: /home/wx/Control-test/ROS2/install/motor/share/motor/environment/ament_prefix_path.dsv
+[5.686s] -- Up-to-date: /home/wx/Control-test/ROS2/install/motor/share/motor/environment/path.sh
+[5.686s] -- Up-to-date: /home/wx/Control-test/ROS2/install/motor/share/motor/environment/path.dsv
+[5.686s] -- Up-to-date: /home/wx/Control-test/ROS2/install/motor/share/motor/local_setup.bash
+[5.686s] -- Up-to-date: /home/wx/Control-test/ROS2/install/motor/share/motor/local_setup.sh
+[5.686s] -- Up-to-date: /home/wx/Control-test/ROS2/install/motor/share/motor/local_setup.zsh
+[5.686s] -- Up-to-date: /home/wx/Control-test/ROS2/install/motor/share/motor/local_setup.dsv
+[5.687s] -- Installing: /home/wx/Control-test/ROS2/install/motor/share/motor/package.dsv
+[5.687s] -- Up-to-date: /home/wx/Control-test/ROS2/install/motor/share/ament_index/resource_index/packages/motor
+[5.687s] -- Up-to-date: /home/wx/Control-test/ROS2/install/motor/share/motor/cmake/motorConfig.cmake
+[5.687s] -- Up-to-date: /home/wx/Control-test/ROS2/install/motor/share/motor/cmake/motorConfig-version.cmake
+[5.687s] -- Up-to-date: /home/wx/Control-test/ROS2/install/motor/share/motor/package.xml
+[5.688s] Invoked command in '/home/wx/Control-test/ROS2/build/motor' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wx/Control-test/ROS2/install/imu:/home/wx/Control-test/ROS2/install/carm:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/wx/Control-test/ROS2/build/motor
