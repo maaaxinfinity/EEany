@@ -159,7 +159,7 @@ if __name__ == "__main__":
     # 读取实时数据speed_control
     # controller.set_encoder_origin(0x01)
     # controller.set_encoder_origin(0x02)
-    
+
     # print(f"当前速度: {realtime['speed']} RPM")
     
     # 位置控制
