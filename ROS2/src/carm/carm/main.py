@@ -194,7 +194,7 @@ class VisualServoingNode(Node):
                            cv2.FONT_HERSHEY_SIMPLEX, 0.6, (255, 255, 0), 2)
                 
                 # 将中心点转换到世界坐标系
-                feature_3d_world = np.array([270, 180, 0])
+                feature_3d_world = np.array([135, 90, 0])
                 
                 # 计算位姿和平移向量
                 try:
