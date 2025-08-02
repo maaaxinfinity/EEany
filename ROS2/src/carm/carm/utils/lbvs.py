@@ -3,7 +3,6 @@ import numpy as np
 from loguru import logger
 import math
 
-# RealSense Color 内参矩阵 (1920x1080)
 intrinsics_matrix = np.array([[1.02270237e+03, 0.00000000e+00, 9.98744363e+02],
                              [0.00000000e+00, 1.02660068e+03, 5.39934150e+02],
                              [0.00000000e+00, 0.00000000e+00, 1.00000000e+00]], dtype=np.float32)
@@ -35,6 +34,9 @@ def rotation_matrix_to_euler_angles(R):
 def epnp_calculate_pose(corners):
     """EPNP 计算位姿和平移向量"""
     corners = np.array(corners, dtype=np.float32)
+    
+    # 位姿计算开始
+    
     success, rvec, tvec = cv2.solvePnP(world_corners, corners, intrinsics_matrix, distortion_coeffs)
     if success:
         rotation_matrix, _ = cv2.Rodrigues(rvec)
@@ -45,13 +47,9 @@ def epnp_calculate_pose(corners):
         rotation_matrix_opt, _ = cv2.Rodrigues(rvec_optimized)
         euler_angles_opt = rotation_matrix_to_euler_angles(rotation_matrix_opt)
         
-        # logger.info(f"优化后旋转向量: {rvec_optimized}")
-        # logger.info(f"优化后旋转矩阵: {rotation_matrix_opt}")
-        # logger.info(f"优化后欧拉角 (ZYX, 度): {euler_angles_opt}")
-        # logger.info(f"优化后平移向量: {tvec_optimized}")
-        # logger.info(f"最终重投影误差: {final_cost:.6f}")
+        # 位姿优化完成
         
-        return rvec_optimized, tvec_optimized
+        return rvec_optimized, tvec_optimized, rotation_matrix_opt
     else:
         logger.error("位姿计算失败")
         return None, None
@@ -243,7 +241,7 @@ def levenberg_marquardt_optimization(corners, rvec, tvec, max_iterations=100):
     final_error, final_reprojection = compute_reprojection_error(corners, rvec_optimized, tvec_optimized)
     final_cost = np.sum(final_error**2) / len(final_error)
     
-    logger.info(f"改进LM优化完成，最终MSE: {final_cost:.6f}")
+            # LM优化完成
     
     return rvec_optimized, tvec_optimized, final_cost
 
@@ -305,7 +303,7 @@ def draw_simple_coordinate_axes(image, rvec, tvec, axis_length=270, intrinsics_m
                 cv2.putText(image, 'Z', (z_pt[0] + 5, z_pt[1] - 5),
                             cv2.FONT_HERSHEY_SIMPLEX, 0.6, (255, 0, 0), 2)
 
-       # logger.info(f"Axes2D - Origin: {origin_pt}, X: {x_pt}, Y: {y_pt}, Z: {z_pt}")
+        # 坐标轴绘制完成
 
     except Exception as e:
         logger.error(f"draw_simple_coordinate_axes error: {e}")
@@ -362,7 +360,7 @@ def ibvs_control_law(current_features, L, desired_features, intrinsics_matrix, g
     
     # logger.info(f"Pixel coordinates - Current: {current_features}, Desired: {desired_features}")
     # logger.info(f"Normalized coordinates - Current: {current_normalized}, Desired: {desired_normalized}")
-    logger.info(f"Normalized error: {error}")
+    # logger.info(f"Normalized error: {error}")
     
     v_c = -gain * np.linalg.pinv(L) @ error
     return v_c, error
@@ -399,6 +397,7 @@ def pixel_to_normalized_coordinates(pixel_points, intrinsics_matrix, distortion_
     result = normalized_points.reshape(-1, 2)
     
     if len(result) == 1:
-        logger.info(f"Pixel to normalized conversion: {pixel_points.reshape(-1, 2)[0]} -> {result[0]}")
+        # 像素坐标转换完成
+        pass
     
     return result
