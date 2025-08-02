@@ -11,9 +11,9 @@ intrinsics_matrix = np.array([[1.02270237e+03, 0.00000000e+00, 9.98744363e+02],
 distortion_coeffs = np.array([[0.15463824, -0.39018244, 0.00528446, 0.00863767, 0.38494542]], dtype=np.float32)
 
 world_corners = np.array([[0,0,0],
-                              [540,0,0],
-                              [540,360,0],
-                              [0,360,0]], dtype=np.float32)
+                              [260,0,0],
+                              [260,170,0],
+                              [0,170,0]], dtype=np.float32)
 
 def rotation_matrix_to_euler_angles(R):
     """将旋转矩阵转换为欧拉角 (ZYX顺序)"""
