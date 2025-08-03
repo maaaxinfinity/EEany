@@ -1,52 +1,61 @@
-# Prerequisites
-*.d
+# ROS 2 workspaces
+build/
+install/
+log/
 
-# Object files
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# C++ build artifacts
 *.o
-*.ko
-*.obj
-*.elf
-
-# Linker output
+*.so
+*.a
+*.dll
+*.exe
+*.out
 *.ilk
 *.map
 *.exp
-
-# Precompiled Headers
+*.pdb
 *.gch
 *.pch
+*.obj
+*.elf
+*.ko
+*.su
 
-# Libraries
-*.lib
-*.a
-*.la
-*.lo
+# CMake files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+CTestTestfile.cmake
+Makefile
 
-# Shared objects (inc. Windows DLLs)
-*.dll
-*.so
-*.so.*
-*.dylib
-
-# Executables
-*.exe
-*.out
-*.app
-*.i*86
-*.x86_64
-*.hex
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
 
 # Debug files
 *.dSYM/
-*.su
-*.idb
-*.pdb
+*.d
 
-# Kernel Module Compile Results
-*.mod*
-*.cmd
-.tmp_versions/
-modules.order
-Module.symvers
-Mkfile.old
-dkms.conf
+# Log files
+*.log
+texput.log
+
+# Other
+model.zip

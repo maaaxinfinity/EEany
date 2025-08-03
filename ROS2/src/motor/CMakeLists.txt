@@ -15,13 +15,13 @@ find_package(sensor_msgs REQUIRED)
 
 
 
-add_executable(imu_get src/get_imu.cpp)
-target_link_libraries(imu_get haitai_motor)
-ament_target_dependencies(imu_get rclcpp sensor_msgs)
+add_executable(motor_controller src/get_imu.cpp)
+target_link_libraries(motor_controller haitai_motor)
+ament_target_dependencies(motor_controller rclcpp sensor_msgs)
 
 install(
   TARGETS 
-  imu_get
+  motor_controller
   DESTINATION lib/${PROJECT_NAME}
 )
 
@@ -38,4 +38,3 @@ if(BUILD_TESTING)
 endif()
 
 ament_package()
-

@@ -1,1 +1,0 @@
-/usr/bin/c++ -fPIC -shared -Wl,-soname,libhaitai_motor.so -o lib/libhaitai_motor.so CMakeFiles/haitai_motor.dir/include/haitai_motor.cpp.o  -lpthread 
