@@ -269,7 +269,7 @@ def get_most_rectangular_contour(contours, image_shape=None,
                                  min_area_ratio=0.005, # 最小面积占图像总面积的比例，可以设小一点以捕获所有潜在目标
                                  max_area_ratio=0.9,   # 最大面积占图像总面积的比例
                                  aspect_ratio_range=(0.3, 3.0), # 允许更宽泛的长宽比，以适应各种矩形和透视
-                                 min_rectangularity=0.5, # 矩形度，可以相对放宽，因为我们是“找最接近”
+                                 min_rectangularity=0.7, # 矩形度，可以相对放宽，因为我们是“找最接近”
                                  min_convexity=0.95    # 凸度，保持较高要求
                                 ):
     """

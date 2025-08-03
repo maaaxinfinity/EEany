@@ -1,0 +1,5 @@
+  File "/home/swpu/Desktop/workspace/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/main.py", line 176
+    except Exception as e:
+    ^^^^^^
+SyntaxError: invalid syntax
+

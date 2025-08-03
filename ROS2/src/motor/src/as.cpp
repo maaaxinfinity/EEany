@@ -25,7 +25,7 @@ public:
     MotorController()
     : Node("motor_controller")
     {
-        this->declare_parameter("motor_port", "/dev/ttyUSB0");
+        this->declare_parameter("motor_port", "/dev/ttyUS0");
         motor_port_ = this->get_parameter("motor_port").as_string();
 
         subscription_ = this->create_subscription<sensor_msgs::msg::Imu>(

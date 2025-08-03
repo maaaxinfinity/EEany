@@ -1,0 +1,2 @@
+Invoking command in '/home/swpu/Desktop/workspace/Control-test/ROS2/build/motor': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/swpu/Desktop/workspace/Control-test/ROS2/build/motor -- -j4 -l4
+Invoked command in '/home/swpu/Desktop/workspace/Control-test/ROS2/build/motor' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/swpu/Desktop/workspace/Control-test/ROS2/build/motor -- -j4 -l4

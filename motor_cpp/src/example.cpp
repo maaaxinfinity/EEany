@@ -23,7 +23,7 @@ constexpr float FREQUENCY = 0.5;   // 频率（Hz）
 // 控制参数
 constexpr int CONTROL_FREQUENCY = 100;  // 控制频率（Hz）
 constexpr float DURATION = 30.0;        // 运行持续时间（秒）
-constexpr const char* PORT = "/dev/ttyUSB0";  // 串口设备
+constexpr const char* PORT = "/dev/ttyS0";  // 串口设备
 
 // PD控制函数
 int pd_control(float target_position, float current_position, float current_speed) {

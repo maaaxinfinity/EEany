@@ -1,0 +1,119 @@
+[0.000000] (-) TimerEvent: {}
+[0.002016] (carm) JobQueued: {'identifier': 'carm', 'dependencies': OrderedDict()}
+[0.002183] (imu) JobQueued: {'identifier': 'imu', 'dependencies': OrderedDict()}
+[0.002262] (motor) JobQueued: {'identifier': 'motor', 'dependencies': OrderedDict()}
+[0.002331] (carm) JobStarted: {'identifier': 'carm'}
+[0.072794] (imu) JobStarted: {'identifier': 'imu'}
+[0.100623] (-) TimerEvent: {}
+[0.114192] (motor) JobStarted: {'identifier': 'motor'}
+[0.200811] (-) TimerEvent: {}
+[0.302944] (-) TimerEvent: {}
+[0.403650] (-) TimerEvent: {}
+[0.504993] (-) TimerEvent: {}
+[0.605763] (-) TimerEvent: {}
+[0.706467] (-) TimerEvent: {}
+[0.807249] (-) TimerEvent: {}
+[0.907934] (-) TimerEvent: {}
+[1.008829] (-) TimerEvent: {}
+[1.109481] (-) TimerEvent: {}
+[1.210218] (-) TimerEvent: {}
+[1.310932] (-) TimerEvent: {}
+[1.411815] (-) TimerEvent: {}
+[1.512918] (-) TimerEvent: {}
+[1.613944] (-) TimerEvent: {}
+[1.714749] (-) TimerEvent: {}
+[1.815429] (-) TimerEvent: {}
+[1.916148] (-) TimerEvent: {}
+[2.016833] (-) TimerEvent: {}
+[2.117525] (-) TimerEvent: {}
+[2.218297] (-) TimerEvent: {}
+[2.319054] (-) TimerEvent: {}
+[2.419768] (-) TimerEvent: {}
+[2.522037] (-) TimerEvent: {}
+[2.610423] (motor) JobProgress: {'identifier': 'motor', 'progress': 'cmake'}
+[2.619005] (motor) JobProgress: {'identifier': 'motor', 'progress': 'build'}
+[2.621750] (motor) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/swpu/Desktop/workspace/Control-test/ROS2/build/motor', '--', '-j4', '-l4'], 'cwd': '/home/swpu/Desktop/workspace/Control-test/ROS2/build/motor', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'swpu', 'SSH_CLIENT': '192.168.130.254 57264 22', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/swpu/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/home/swpu/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/bin/helpers/browser.sh', 'HOME': '/home/swpu', 'OLDPWD': '/home/swpu/Desktop/workspace/Control-test/ROS2/build', 'TERM_PROGRAM_VERSION': '1.102.2', 'VSCODE_IPC_HOOK_CLI': '/run/user/1002/vscode-ipc-ccebdba1-826d-4cbc-a8b4-7ff33da2d0fd.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/swpu/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/swpu/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/node', 'SSL_CERT_FILE': '/usr/lib/ssl/cert.pem', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1002/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'swpu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '13', 'PATH': '/opt/ros/jazzy/bin:/home/swpu/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/bin/remote-cli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/swpu/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand', 'XDG_RUNTIME_DIR': '/run/user/1002', 'SSL_CERT_DIR': '/usr/lib/ssl/certs', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1002/vscode-git-44d42aa847.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/home/swpu/Desktop/workspace/Control-test/ROS2/build/motor', 'SSH_CONNECTION': '192.168.130.254 57264 192.168.130.31 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[2.625670] (-) TimerEvent: {}
+[2.732297] (-) TimerEvent: {}
+[2.833326] (-) TimerEvent: {}
+[2.935097] (-) TimerEvent: {}
+[3.039910] (-) TimerEvent: {}
+[3.140963] (-) TimerEvent: {}
+[3.182883] (motor) StderrLine: {'line': b'\x1b[0mCMake Error: The current CMakeCache.txt directory /home/swpu/Desktop/workspace/Control-test/ROS2/build/motor/CMakeCache.txt is different than the directory /home/swpu/Desktop/Control-test/ROS2/build/motor where CMakeCache.txt was created. This may result in binaries being created in the wrong place. If you are not sure, reedit the CMakeCache.txt\x1b[0m\n'}
+[3.241168] (-) TimerEvent: {}
+[3.343043] (-) TimerEvent: {}
+[3.376009] (motor) StderrLine: {'line': b'\x1b[0mCMake Error: The source directory "/home/swpu/Desktop/Control-test/ROS2/src/motor" does not exist.\n'}
+[3.379636] (motor) StderrLine: {'line': b'Specify --help for usage, or press the help button on the CMake GUI.\x1b[0m\n'}
+[3.418836] (motor) StderrLine: {'line': b'gmake: *** [Makefile:308: cmake_check_build_system] Error 1\n'}
+[3.430077] (motor) CommandEnded: {'returncode': 2}
+[3.444024] (-) TimerEvent: {}
+[3.545758] (-) TimerEvent: {}
+[3.587961] (motor) JobEnded: {'identifier': 'motor', 'rc': 2}
+[3.646497] (-) TimerEvent: {}
+[3.747304] (-) TimerEvent: {}
+[3.848108] (-) TimerEvent: {}
+[3.948828] (-) TimerEvent: {}
+[4.049669] (-) TimerEvent: {}
+[4.150382] (-) TimerEvent: {}
+[4.251058] (-) TimerEvent: {}
+[4.351903] (-) TimerEvent: {}
+[4.452874] (-) TimerEvent: {}
+[4.553892] (-) TimerEvent: {}
+[4.654803] (-) TimerEvent: {}
+[4.755966] (-) TimerEvent: {}
+[4.857178] (-) TimerEvent: {}
+[4.957869] (-) TimerEvent: {}
+[5.058617] (-) TimerEvent: {}
+[5.159918] (-) TimerEvent: {}
+[5.261025] (-) TimerEvent: {}
+[5.361895] (-) TimerEvent: {}
+[5.462613] (-) TimerEvent: {}
+[5.563534] (-) TimerEvent: {}
+[5.664456] (-) TimerEvent: {}
+[5.765372] (-) TimerEvent: {}
+[5.866524] (-) TimerEvent: {}
+[5.967342] (-) TimerEvent: {}
+[6.068273] (-) TimerEvent: {}
+[6.169309] (-) TimerEvent: {}
+[6.270131] (-) TimerEvent: {}
+[6.370893] (-) TimerEvent: {}
+[6.471642] (-) TimerEvent: {}
+[6.572280] (-) TimerEvent: {}
+[6.673040] (-) TimerEvent: {}
+[6.774031] (-) TimerEvent: {}
+[6.874808] (-) TimerEvent: {}
+[6.975532] (-) TimerEvent: {}
+[7.076354] (-) TimerEvent: {}
+[7.177184] (-) TimerEvent: {}
+[7.278012] (-) TimerEvent: {}
+[7.378878] (-) TimerEvent: {}
+[7.480868] (-) TimerEvent: {}
+[7.581757] (-) TimerEvent: {}
+[7.682820] (-) TimerEvent: {}
+[7.784870] (-) TimerEvent: {}
+[7.885810] (-) TimerEvent: {}
+[7.988410] (-) TimerEvent: {}
+[8.091303] (-) TimerEvent: {}
+[8.192839] (-) TimerEvent: {}
+[8.293573] (-) TimerEvent: {}
+[8.394424] (-) TimerEvent: {}
+[8.498090] (-) TimerEvent: {}
+[8.599055] (-) TimerEvent: {}
+[8.700699] (-) TimerEvent: {}
+[8.801568] (-) TimerEvent: {}
+[8.904523] (-) TimerEvent: {}
+[9.005369] (-) TimerEvent: {}
+[9.107861] (-) TimerEvent: {}
+[9.208505] (-) TimerEvent: {}
+[9.309245] (-) TimerEvent: {}
+[9.411857] (-) TimerEvent: {}
+[9.513878] (-) TimerEvent: {}
+[9.614564] (-) TimerEvent: {}
+[9.715624] (-) TimerEvent: {}
+[9.816432] (-) TimerEvent: {}
+[9.917297] (-) TimerEvent: {}
+[10.018925] (-) TimerEvent: {}
+[10.123207] (-) TimerEvent: {}
+[10.136069] (carm) JobEnded: {'identifier': 'carm', 'rc': 'SIGINT'}
+[10.157088] (imu) JobEnded: {'identifier': 'imu', 'rc': 'SIGINT'}
+[10.160614] (-) EventReactorShutdown: {}

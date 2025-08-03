@@ -1,0 +1,347 @@
+[0.000000] (-) TimerEvent: {}
+[0.002065] (carm) JobQueued: {'identifier': 'carm', 'dependencies': OrderedDict()}
+[0.002219] (imu) JobQueued: {'identifier': 'imu', 'dependencies': OrderedDict()}
+[0.002300] (motor) JobQueued: {'identifier': 'motor', 'dependencies': OrderedDict()}
+[0.002365] (carm) JobStarted: {'identifier': 'carm'}
+[0.076726] (imu) JobStarted: {'identifier': 'imu'}
+[0.100093] (-) TimerEvent: {}
+[0.112140] (motor) JobStarted: {'identifier': 'motor'}
+[0.200278] (-) TimerEvent: {}
+[0.300979] (-) TimerEvent: {}
+[0.401772] (-) TimerEvent: {}
+[0.502363] (-) TimerEvent: {}
+[0.602987] (-) TimerEvent: {}
+[0.703755] (-) TimerEvent: {}
+[0.804718] (-) TimerEvent: {}
+[0.905559] (-) TimerEvent: {}
+[1.006276] (-) TimerEvent: {}
+[1.107175] (-) TimerEvent: {}
+[1.207959] (-) TimerEvent: {}
+[1.308783] (-) TimerEvent: {}
+[1.409496] (-) TimerEvent: {}
+[1.510601] (-) TimerEvent: {}
+[1.611452] (-) TimerEvent: {}
+[1.712186] (-) TimerEvent: {}
+[1.813187] (-) TimerEvent: {}
+[1.913994] (-) TimerEvent: {}
+[2.014663] (-) TimerEvent: {}
+[2.115387] (-) TimerEvent: {}
+[2.216144] (-) TimerEvent: {}
+[2.316848] (-) TimerEvent: {}
+[2.417548] (-) TimerEvent: {}
+[2.518195] (-) TimerEvent: {}
+[2.618960] (-) TimerEvent: {}
+[2.719818] (-) TimerEvent: {}
+[2.802150] (motor) JobProgress: {'identifier': 'motor', 'progress': 'cmake'}
+[2.804276] (motor) Command: {'cmd': ['/usr/bin/cmake', '/home/swpu/Desktop/workspace/Control-test/ROS2/src/motor', '-DCMAKE_INSTALL_PREFIX=/home/swpu/Desktop/workspace/Control-test/ROS2/install/motor'], 'cwd': '/home/swpu/Desktop/workspace/Control-test/ROS2/build/motor', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'swpu', 'SSH_CLIENT': '192.168.130.254 57264 22', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/swpu/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/home/swpu/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/bin/helpers/browser.sh', 'HOME': '/home/swpu', 'OLDPWD': '/home/swpu/Desktop/workspace/Control-test/ROS2/build', 'TERM_PROGRAM_VERSION': '1.102.2', 'VSCODE_IPC_HOOK_CLI': '/run/user/1002/vscode-ipc-ccebdba1-826d-4cbc-a8b4-7ff33da2d0fd.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/swpu/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/extensions/git/dist/askpass-main.js', 'PS1': '\\[\x1b]633;A\x07\\](.venv) \\[\x1b]633;A\x07\\]\\[\\e]0;\\u@\\h: \\w\\a\\]${debian_chroot:+($debian_chroot)}\\[\\033[01;32m\\]\\u@\\h\\[\\033[00m\\]:\\[\\033[01;34m\\]\\w\\[\\033[00m\\]\\$ \\[\x1b]633;B\x07\\]\\[\x1b]633;B\x07\\]', 'VSCODE_GIT_ASKPASS_NODE': '/home/swpu/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/node', 'SSL_CERT_FILE': '/usr/lib/ssl/cert.pem', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1002/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'swpu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '13', 'PATH': '/home/swpu/Desktop/workspace/.venv/bin:/opt/ros/jazzy/bin:/home/swpu/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/bin/remote-cli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/swpu/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand', 'XDG_RUNTIME_DIR': '/run/user/1002', 'SSL_CERT_DIR': '/usr/lib/ssl/certs', 'LANG': 'C.UTF-8', 'VIRTUAL_ENV_PROMPT': '(.venv)', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1002/vscode-git-44d42aa847.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'VIRTUAL_ENV': '/home/swpu/Desktop/workspace/.venv', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/home/swpu/Desktop/workspace/Control-test/ROS2/build/motor', 'SSH_CONNECTION': '192.168.130.254 57264 192.168.130.31 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[2.823730] (-) TimerEvent: {}
+[2.926770] (-) TimerEvent: {}
+[3.027652] (-) TimerEvent: {}
+[3.129767] (-) TimerEvent: {}
+[3.231640] (-) TimerEvent: {}
+[3.332373] (-) TimerEvent: {}
+[3.439214] (-) TimerEvent: {}
+[3.540126] (-) TimerEvent: {}
+[3.640849] (-) TimerEvent: {}
+[3.742029] (-) TimerEvent: {}
+[3.843070] (-) TimerEvent: {}
+[3.943741] (-) TimerEvent: {}
+[4.044352] (-) TimerEvent: {}
+[4.146352] (-) TimerEvent: {}
+[4.247294] (-) TimerEvent: {}
+[4.349119] (-) TimerEvent: {}
+[4.449973] (-) TimerEvent: {}
+[4.550953] (-) TimerEvent: {}
+[4.652155] (-) TimerEvent: {}
+[4.753053] (-) TimerEvent: {}
+[4.854288] (-) TimerEvent: {}
+[4.955122] (-) TimerEvent: {}
+[5.055986] (-) TimerEvent: {}
+[5.156894] (-) TimerEvent: {}
+[5.257645] (-) TimerEvent: {}
+[5.358387] (-) TimerEvent: {}
+[5.459270] (-) TimerEvent: {}
+[5.560277] (-) TimerEvent: {}
+[5.661660] (-) TimerEvent: {}
+[5.762642] (-) TimerEvent: {}
+[5.863729] (-) TimerEvent: {}
+[5.964957] (-) TimerEvent: {}
+[6.019276] (motor) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[6.065441] (-) TimerEvent: {}
+[6.166172] (-) TimerEvent: {}
+[6.266857] (-) TimerEvent: {}
+[6.367678] (-) TimerEvent: {}
+[6.468504] (-) TimerEvent: {}
+[6.569229] (-) TimerEvent: {}
+[6.670131] (-) TimerEvent: {}
+[6.771289] (-) TimerEvent: {}
+[6.872499] (-) TimerEvent: {}
+[6.973491] (-) TimerEvent: {}
+[7.074709] (-) TimerEvent: {}
+[7.175599] (-) TimerEvent: {}
+[7.276373] (-) TimerEvent: {}
+[7.377294] (-) TimerEvent: {}
+[7.478279] (-) TimerEvent: {}
+[7.579612] (-) TimerEvent: {}
+[7.680682] (-) TimerEvent: {}
+[7.781622] (-) TimerEvent: {}
+[7.961879] (-) TimerEvent: {}
+[8.062596] (-) TimerEvent: {}
+[8.163283] (-) TimerEvent: {}
+[8.264203] (-) TimerEvent: {}
+[8.368728] (-) TimerEvent: {}
+[8.469729] (-) TimerEvent: {}
+[8.570835] (-) TimerEvent: {}
+[8.593465] (motor) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[8.671121] (-) TimerEvent: {}
+[8.772652] (-) TimerEvent: {}
+[8.873639] (-) TimerEvent: {}
+[8.882913] (motor) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[8.973847] (-) TimerEvent: {}
+[9.077932] (-) TimerEvent: {}
+[9.178648] (-) TimerEvent: {}
+[9.279366] (-) TimerEvent: {}
+[9.380081] (-) TimerEvent: {}
+[9.480832] (-) TimerEvent: {}
+[9.489852] (motor) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[9.525651] (motor) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[9.581124] (-) TimerEvent: {}
+[9.597836] (motor) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[9.681444] (-) TimerEvent: {}
+[9.782603] (-) TimerEvent: {}
+[9.883658] (-) TimerEvent: {}
+[9.904863] (motor) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[9.984107] (-) TimerEvent: {}
+[10.015268] (motor) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[10.084416] (-) TimerEvent: {}
+[10.185296] (-) TimerEvent: {}
+[10.286099] (-) TimerEvent: {}
+[10.387109] (-) TimerEvent: {}
+[10.491195] (-) TimerEvent: {}
+[10.595679] (-) TimerEvent: {}
+[10.696717] (-) TimerEvent: {}
+[10.798050] (-) TimerEvent: {}
+[10.898926] (-) TimerEvent: {}
+[11.000116] (-) TimerEvent: {}
+[11.010576] (motor) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[11.049755] (motor) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[11.100390] (-) TimerEvent: {}
+[11.103368] (motor) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[11.200610] (-) TimerEvent: {}
+[11.283776] (motor) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[11.300852] (-) TimerEvent: {}
+[11.401804] (-) TimerEvent: {}
+[11.503066] (-) TimerEvent: {}
+[11.605401] (-) TimerEvent: {}
+[11.638550] (motor) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[11.706082] (-) TimerEvent: {}
+[11.808697] (-) TimerEvent: {}
+[11.909555] (-) TimerEvent: {}
+[12.012012] (-) TimerEvent: {}
+[12.116048] (-) TimerEvent: {}
+[12.216945] (-) TimerEvent: {}
+[12.319975] (-) TimerEvent: {}
+[12.423554] (-) TimerEvent: {}
+[12.509158] (motor) StdoutLine: {'line': b'-- Found Python3: /home/swpu/Desktop/workspace/.venv/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[12.523694] (-) TimerEvent: {}
+[12.624592] (-) TimerEvent: {}
+[12.725742] (-) TimerEvent: {}
+[12.826680] (-) TimerEvent: {}
+[12.986706] (-) TimerEvent: {}
+[13.087496] (-) TimerEvent: {}
+[13.190042] (-) TimerEvent: {}
+[13.293792] (-) TimerEvent: {}
+[13.395248] (-) TimerEvent: {}
+[13.496927] (-) TimerEvent: {}
+[13.598026] (-) TimerEvent: {}
+[13.699277] (-) TimerEvent: {}
+[13.800477] (-) TimerEvent: {}
+[13.903805] (-) TimerEvent: {}
+[14.008676] (-) TimerEvent: {}
+[14.109696] (-) TimerEvent: {}
+[14.211488] (-) TimerEvent: {}
+[14.314409] (-) TimerEvent: {}
+[14.418252] (-) TimerEvent: {}
+[14.426778] (carm) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/carm', 'build', '--build-base', '/home/swpu/Desktop/workspace/Control-test/ROS2/build/carm/build', 'install', '--record', '/home/swpu/Desktop/workspace/Control-test/ROS2/build/carm/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/swpu/Desktop/workspace/Control-test/ROS2/src/carm', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'swpu', 'SSH_CLIENT': '192.168.130.254 57264 22', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/swpu/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/home/swpu/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/bin/helpers/browser.sh', 'HOME': '/home/swpu', 'OLDPWD': '/home/swpu/Desktop/workspace/Control-test/ROS2/build', 'TERM_PROGRAM_VERSION': '1.102.2', 'VSCODE_IPC_HOOK_CLI': '/run/user/1002/vscode-ipc-ccebdba1-826d-4cbc-a8b4-7ff33da2d0fd.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/swpu/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/extensions/git/dist/askpass-main.js', 'PS1': '\\[\x1b]633;A\x07\\](.venv) \\[\x1b]633;A\x07\\]\\[\\e]0;\\u@\\h: \\w\\a\\]${debian_chroot:+($debian_chroot)}\\[\\033[01;32m\\]\\u@\\h\\[\\033[00m\\]:\\[\\033[01;34m\\]\\w\\[\\033[00m\\]\\$ \\[\x1b]633;B\x07\\]\\[\x1b]633;B\x07\\]', 'VSCODE_GIT_ASKPASS_NODE': '/home/swpu/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/node', 'SSL_CERT_FILE': '/usr/lib/ssl/cert.pem', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1002/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'swpu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '13', 'PATH': '/home/swpu/Desktop/workspace/.venv/bin:/opt/ros/jazzy/bin:/home/swpu/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/bin/remote-cli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/swpu/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand', 'XDG_RUNTIME_DIR': '/run/user/1002', 'SSL_CERT_DIR': '/usr/lib/ssl/certs', 'LANG': 'C.UTF-8', 'VIRTUAL_ENV_PROMPT': '(.venv)', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1002/vscode-git-44d42aa847.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'VIRTUAL_ENV': '/home/swpu/Desktop/workspace/.venv', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/home/swpu/Desktop/workspace/Control-test/ROS2/build/carm', 'SSH_CONNECTION': '192.168.130.254 57264 192.168.130.31 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/swpu/Desktop/workspace/Control-test/ROS2/build/carm/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/swpu/Desktop/workspace/Control-test/ROS2/install/carm/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[14.456824] (imu) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/imu', 'build', '--build-base', '/home/swpu/Desktop/workspace/Control-test/ROS2/build/imu/build', 'install', '--record', '/home/swpu/Desktop/workspace/Control-test/ROS2/build/imu/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/swpu/Desktop/workspace/Control-test/ROS2/src/imu', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'swpu', 'SSH_CLIENT': '192.168.130.254 57264 22', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/swpu/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/home/swpu/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/bin/helpers/browser.sh', 'HOME': '/home/swpu', 'OLDPWD': '/home/swpu/Desktop/workspace/Control-test/ROS2/build', 'TERM_PROGRAM_VERSION': '1.102.2', 'VSCODE_IPC_HOOK_CLI': '/run/user/1002/vscode-ipc-ccebdba1-826d-4cbc-a8b4-7ff33da2d0fd.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/swpu/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/extensions/git/dist/askpass-main.js', 'PS1': '\\[\x1b]633;A\x07\\](.venv) \\[\x1b]633;A\x07\\]\\[\\e]0;\\u@\\h: \\w\\a\\]${debian_chroot:+($debian_chroot)}\\[\\033[01;32m\\]\\u@\\h\\[\\033[00m\\]:\\[\\033[01;34m\\]\\w\\[\\033[00m\\]\\$ \\[\x1b]633;B\x07\\]\\[\x1b]633;B\x07\\]', 'VSCODE_GIT_ASKPASS_NODE': '/home/swpu/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/node', 'SSL_CERT_FILE': '/usr/lib/ssl/cert.pem', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1002/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'swpu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '13', 'PATH': '/home/swpu/Desktop/workspace/.venv/bin:/opt/ros/jazzy/bin:/home/swpu/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/bin/remote-cli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/swpu/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand', 'XDG_RUNTIME_DIR': '/run/user/1002', 'SSL_CERT_DIR': '/usr/lib/ssl/certs', 'LANG': 'C.UTF-8', 'VIRTUAL_ENV_PROMPT': '(.venv)', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1002/vscode-git-44d42aa847.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'VIRTUAL_ENV': '/home/swpu/Desktop/workspace/.venv', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/home/swpu/Desktop/workspace/Control-test/ROS2/build/imu', 'SSH_CONNECTION': '192.168.130.254 57264 192.168.130.31 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/swpu/Desktop/workspace/Control-test/ROS2/build/imu/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/swpu/Desktop/workspace/Control-test/ROS2/install/imu/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[14.518433] (-) TimerEvent: {}
+[14.596369] (motor) StdoutLine: {'line': b'-- Found rclcpp: 28.1.10 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[14.620682] (-) TimerEvent: {}
+[14.721729] (-) TimerEvent: {}
+[14.822727] (-) TimerEvent: {}
+[14.925635] (-) TimerEvent: {}
+[15.027948] (-) TimerEvent: {}
+[15.131013] (-) TimerEvent: {}
+[15.221594] (motor) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[15.232672] (-) TimerEvent: {}
+[15.333568] (-) TimerEvent: {}
+[15.375816] (motor) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[15.433668] (-) TimerEvent: {}
+[15.535993] (-) TimerEvent: {}
+[15.590343] (motor) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[15.637704] (-) TimerEvent: {}
+[15.740717] (-) TimerEvent: {}
+[15.803783] (motor) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[15.840928] (-) TimerEvent: {}
+[15.941664] (-) TimerEvent: {}
+[16.046679] (-) TimerEvent: {}
+[16.147618] (-) TimerEvent: {}
+[16.248460] (-) TimerEvent: {}
+[16.351725] (-) TimerEvent: {}
+[16.397282] (carm) StdoutLine: {'line': b'running egg_info\n'}
+[16.400685] (carm) StdoutLine: {'line': b'creating ../../build/carm/carm.egg-info\n'}
+[16.435490] (imu) StdoutLine: {'line': b'running egg_info\n'}
+[16.437574] (imu) StdoutLine: {'line': b'creating ../../build/imu/imu.egg-info\n'}
+[16.451898] (-) TimerEvent: {}
+[16.553693] (-) TimerEvent: {}
+[16.561657] (carm) StdoutLine: {'line': b'writing ../../build/carm/carm.egg-info/PKG-INFO\n'}
+[16.564312] (carm) StdoutLine: {'line': b'writing dependency_links to ../../build/carm/carm.egg-info/dependency_links.txt\n'}
+[16.565045] (carm) StdoutLine: {'line': b'writing entry points to ../../build/carm/carm.egg-info/entry_points.txt\n'}
+[16.566924] (carm) StdoutLine: {'line': b'writing requirements to ../../build/carm/carm.egg-info/requires.txt\n'}
+[16.568991] (carm) StdoutLine: {'line': b'writing top-level names to ../../build/carm/carm.egg-info/top_level.txt\n'}
+[16.571068] (carm) StdoutLine: {'line': b"writing manifest file '../../build/carm/carm.egg-info/SOURCES.txt'\n"}
+[16.600890] (imu) StdoutLine: {'line': b'writing ../../build/imu/imu.egg-info/PKG-INFO\n'}
+[16.603839] (imu) StdoutLine: {'line': b'writing dependency_links to ../../build/imu/imu.egg-info/dependency_links.txt\n'}
+[16.604591] (imu) StdoutLine: {'line': b'writing entry points to ../../build/imu/imu.egg-info/entry_points.txt\n'}
+[16.608576] (imu) StdoutLine: {'line': b'writing requirements to ../../build/imu/imu.egg-info/requires.txt\n'}
+[16.609302] (imu) StdoutLine: {'line': b'writing top-level names to ../../build/imu/imu.egg-info/top_level.txt\n'}
+[16.609955] (imu) StdoutLine: {'line': b"writing manifest file '../../build/imu/imu.egg-info/SOURCES.txt'\n"}
+[16.657093] (-) TimerEvent: {}
+[16.673056] (motor) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[16.716802] (motor) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.2 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[16.757449] (-) TimerEvent: {}
+[16.860285] (-) TimerEvent: {}
+[16.893741] (carm) StdoutLine: {'line': b"reading manifest file '../../build/carm/carm.egg-info/SOURCES.txt'\n"}
+[16.894465] (carm) StdoutLine: {'line': b"adding license file 'LICENSE'\n"}
+[16.897952] (carm) StdoutLine: {'line': b"writing manifest file '../../build/carm/carm.egg-info/SOURCES.txt'\n"}
+[16.898876] (carm) StdoutLine: {'line': b'running build\n'}
+[16.899823] (carm) StdoutLine: {'line': b'running build_py\n'}
+[16.900327] (carm) StdoutLine: {'line': b'creating /home/swpu/Desktop/workspace/Control-test/ROS2/build/carm/build\n'}
+[16.901055] (carm) StdoutLine: {'line': b'creating /home/swpu/Desktop/workspace/Control-test/ROS2/build/carm/build/lib\n'}
+[16.901539] (carm) StdoutLine: {'line': b'creating /home/swpu/Desktop/workspace/Control-test/ROS2/build/carm/build/lib/carm\n'}
+[16.901926] (carm) StdoutLine: {'line': b'copying carm/create_template.py -> /home/swpu/Desktop/workspace/Control-test/ROS2/build/carm/build/lib/carm\n'}
+[16.908052] (carm) StdoutLine: {'line': b'copying carm/simple_test.py -> /home/swpu/Desktop/workspace/Control-test/ROS2/build/carm/build/lib/carm\n'}
+[16.911248] (carm) StdoutLine: {'line': b'copying carm/main.py -> /home/swpu/Desktop/workspace/Control-test/ROS2/build/carm/build/lib/carm\n'}
+[16.914108] (carm) StdoutLine: {'line': b'copying carm/setup.py -> /home/swpu/Desktop/workspace/Control-test/ROS2/build/carm/build/lib/carm\n'}
+[16.917306] (carm) StdoutLine: {'line': b'copying carm/test_contour_debug.py -> /home/swpu/Desktop/workspace/Control-test/ROS2/build/carm/build/lib/carm\n'}
+[16.919651] (imu) StdoutLine: {'line': b"reading manifest file '../../build/imu/imu.egg-info/SOURCES.txt'\n"}
+[16.920637] (carm) StdoutLine: {'line': b'copying carm/test_polygon.py -> /home/swpu/Desktop/workspace/Control-test/ROS2/build/carm/build/lib/carm\n'}
+[16.922004] (imu) StdoutLine: {'line': b"writing manifest file '../../build/imu/imu.egg-info/SOURCES.txt'\n"}
+[16.922963] (carm) StdoutLine: {'line': b'copying carm/__init__.py -> /home/swpu/Desktop/workspace/Control-test/ROS2/build/carm/build/lib/carm\n'}
+[16.923994] (imu) StdoutLine: {'line': b'running build\n'}
+[16.924902] (imu) StdoutLine: {'line': b'running build_py\n'}
+[16.925956] (imu) StdoutLine: {'line': b'creating /home/swpu/Desktop/workspace/Control-test/ROS2/build/imu/build\n'}
+[16.926558] (carm) StdoutLine: {'line': b'copying carm/main copy.py -> /home/swpu/Desktop/workspace/Control-test/ROS2/build/carm/build/lib/carm\n'}
+[16.927152] (imu) StdoutLine: {'line': b'creating /home/swpu/Desktop/workspace/Control-test/ROS2/build/imu/build/lib\n'}
+[16.927671] (imu) StdoutLine: {'line': b'creating /home/swpu/Desktop/workspace/Control-test/ROS2/build/imu/build/lib/imu\n'}
+[16.928107] (imu) StdoutLine: {'line': b'copying imu/JY901S.py -> /home/swpu/Desktop/workspace/Control-test/ROS2/build/imu/build/lib/imu\n'}
+[16.932390] (carm) StdoutLine: {'line': b'creating /home/swpu/Desktop/workspace/Control-test/ROS2/build/carm/build/lib/carm/utils\n'}
+[16.933106] (carm) StdoutLine: {'line': b'copying carm/utils/warp.py -> /home/swpu/Desktop/workspace/Control-test/ROS2/build/carm/build/lib/carm/utils\n'}
+[16.933690] (imu) StdoutLine: {'line': b'copying imu/odem.py -> /home/swpu/Desktop/workspace/Control-test/ROS2/build/imu/build/lib/imu\n'}
+[16.934734] (imu) StdoutLine: {'line': b'copying imu/__init__.py -> /home/swpu/Desktop/workspace/Control-test/ROS2/build/imu/build/lib/imu\n'}
+[16.938251] (imu) StdoutLine: {'line': b'running install\n'}
+[16.939233] (carm) StdoutLine: {'line': b'copying carm/utils/maxAera_select.py -> /home/swpu/Desktop/workspace/Control-test/ROS2/build/carm/build/lib/carm/utils\n'}
+[16.940194] (carm) StdoutLine: {'line': b'copying carm/utils/Polygon.py -> /home/swpu/Desktop/workspace/Control-test/ROS2/build/carm/build/lib/carm/utils\n'}
+[16.942902] (carm) StdoutLine: {'line': b'copying carm/utils/Black_dected.py -> /home/swpu/Desktop/workspace/Control-test/ROS2/build/carm/build/lib/carm/utils\n'}
+[16.946984] (carm) StdoutLine: {'line': b'copying carm/utils/minAera_filter.py -> /home/swpu/Desktop/workspace/Control-test/ROS2/build/carm/build/lib/carm/utils\n'}
+[16.949426] (carm) StdoutLine: {'line': b'copying carm/utils/matrixTools.py -> /home/swpu/Desktop/workspace/Control-test/ROS2/build/carm/build/lib/carm/utils\n'}
+[16.952689] (carm) StdoutLine: {'line': b'copying carm/utils/motor.py -> /home/swpu/Desktop/workspace/Control-test/ROS2/build/carm/build/lib/carm/utils\n'}
+[16.955578] (carm) StdoutLine: {'line': b'copying carm/utils/complexity.py -> /home/swpu/Desktop/workspace/Control-test/ROS2/build/carm/build/lib/carm/utils\n'}
+[16.960580] (carm) StdoutLine: {'line': b'copying carm/utils/lbvs.py -> /home/swpu/Desktop/workspace/Control-test/ROS2/build/carm/build/lib/carm/utils\n'}
+[16.961245] (-) TimerEvent: {}
+[16.963401] (carm) StdoutLine: {'line': b'copying carm/utils/pt_reader.py -> /home/swpu/Desktop/workspace/Control-test/ROS2/build/carm/build/lib/carm/utils\n'}
+[16.968237] (carm) StdoutLine: {'line': b'copying carm/utils/__init__.py -> /home/swpu/Desktop/workspace/Control-test/ROS2/build/carm/build/lib/carm/utils\n'}
+[16.970181] (carm) StdoutLine: {'line': b'copying carm/utils/kalman_filter.py -> /home/swpu/Desktop/workspace/Control-test/ROS2/build/carm/build/lib/carm/utils\n'}
+[16.971081] (imu) StdoutLine: {'line': b'running install_lib\n'}
+[16.973761] (carm) StdoutLine: {'line': b'creating /home/swpu/Desktop/workspace/Control-test/ROS2/build/carm/build/lib/carm/srcipts\n'}
+[16.976457] (carm) StdoutLine: {'line': b'copying carm/srcipts/realsense_test.py -> /home/swpu/Desktop/workspace/Control-test/ROS2/build/carm/build/lib/carm/srcipts\n'}
+[16.978662] (carm) StdoutLine: {'line': b'copying carm/srcipts/__init__.py -> /home/swpu/Desktop/workspace/Control-test/ROS2/build/carm/build/lib/carm/srcipts\n'}
+[16.982137] (carm) StdoutLine: {'line': b'copying carm/srcipts/test_matrix_tools.py -> /home/swpu/Desktop/workspace/Control-test/ROS2/build/carm/build/lib/carm/srcipts\n'}
+[16.983804] (carm) StdoutLine: {'line': b'copying carm/srcipts/chep.py -> /home/swpu/Desktop/workspace/Control-test/ROS2/build/carm/build/lib/carm/srcipts\n'}
+[16.991988] (carm) StdoutLine: {'line': b'running install\n'}
+[17.024679] (carm) StdoutLine: {'line': b'running install_lib\n'}
+[17.061439] (-) TimerEvent: {}
+[17.142488] (imu) StdoutLine: {'line': b'running install_data\n'}
+[17.143749] (imu) StdoutLine: {'line': b'running install_egg_info\n'}
+[17.164431] (-) TimerEvent: {}
+[17.185824] (carm) StdoutLine: {'line': b'copying /home/swpu/Desktop/workspace/Control-test/ROS2/build/carm/build/lib/carm/main.py -> /home/swpu/Desktop/workspace/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm\n'}
+[17.193758] (carm) StdoutLine: {'line': b'copying /home/swpu/Desktop/workspace/Control-test/ROS2/build/carm/build/lib/carm/utils/Polygon.py -> /home/swpu/Desktop/workspace/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/utils\n'}
+[17.197699] (carm) StdoutLine: {'line': b'copying /home/swpu/Desktop/workspace/Control-test/ROS2/build/carm/build/lib/carm/utils/Black_dected.py -> /home/swpu/Desktop/workspace/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/utils\n'}
+[17.199662] (carm) StdoutLine: {'line': b'copying /home/swpu/Desktop/workspace/Control-test/ROS2/build/carm/build/lib/carm/utils/lbvs.py -> /home/swpu/Desktop/workspace/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/utils\n'}
+[17.203129] (carm) StdoutLine: {'line': b'copying /home/swpu/Desktop/workspace/Control-test/ROS2/build/carm/build/lib/carm/utils/pt_reader.py -> /home/swpu/Desktop/workspace/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/utils\n'}
+[17.208153] (carm) StdoutLine: {'line': b'byte-compiling /home/swpu/Desktop/workspace/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/main.py to main.cpython-312.pyc\n'}
+[17.225589] (carm) StderrLine: {'line': b'  File "/home/swpu/Desktop/workspace/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/main.py", line 176\n'}
+[17.226406] (carm) StderrLine: {'line': b'    except Exception as e:\n'}
+[17.227003] (carm) StderrLine: {'line': b'    ^^^^^^\n'}
+[17.227500] (carm) StderrLine: {'line': b'SyntaxError: invalid syntax\n'}
+[17.228269] (carm) StderrLine: {'line': b'\n'}
+[17.232180] (carm) StdoutLine: {'line': b'byte-compiling /home/swpu/Desktop/workspace/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/utils/Polygon.py to Polygon.cpython-312.pyc\n'}
+[17.237570] (carm) StdoutLine: {'line': b'byte-compiling /home/swpu/Desktop/workspace/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/utils/Black_dected.py to Black_dected.cpython-312.pyc\n'}
+[17.253933] (carm) StdoutLine: {'line': b'byte-compiling /home/swpu/Desktop/workspace/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/utils/lbvs.py to lbvs.cpython-312.pyc\n'}
+[17.266462] (-) TimerEvent: {}
+[17.275737] (carm) StdoutLine: {'line': b'byte-compiling /home/swpu/Desktop/workspace/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/utils/pt_reader.py to pt_reader.cpython-312.pyc\n'}
+[17.285058] (carm) StdoutLine: {'line': b'running install_data\n'}
+[17.290045] (carm) StdoutLine: {'line': b'running install_egg_info\n'}
+[17.340760] (imu) StdoutLine: {'line': b"removing '/home/swpu/Desktop/workspace/Control-test/ROS2/install/imu/lib/python3.12/site-packages/imu-0.0.0-py3.12.egg-info' (and everything under it)\n"}
+[17.345896] (imu) StdoutLine: {'line': b'Copying ../../build/imu/imu.egg-info to /home/swpu/Desktop/workspace/Control-test/ROS2/install/imu/lib/python3.12/site-packages/imu-0.0.0-py3.12.egg-info\n'}
+[17.353682] (imu) StdoutLine: {'line': b'running install_scripts\n'}
+[17.366738] (-) TimerEvent: {}
+[17.472173] (-) TimerEvent: {}
+[17.565734] (carm) StdoutLine: {'line': b"removing '/home/swpu/Desktop/workspace/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm-0.0.0-py3.12.egg-info' (and everything under it)\n"}
+[17.575959] (carm) StdoutLine: {'line': b'Copying ../../build/carm/carm.egg-info to /home/swpu/Desktop/workspace/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm-0.0.0-py3.12.egg-info\n'}
+[17.576738] (-) TimerEvent: {}
+[17.594180] (carm) StdoutLine: {'line': b'running install_scripts\n'}
+[17.656345] (motor) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[17.679405] (-) TimerEvent: {}
+[17.780373] (-) TimerEvent: {}
+[17.839799] (motor) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") \n'}
+[17.881790] (-) TimerEvent: {}
+[17.970865] (motor) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[17.982205] (-) TimerEvent: {}
+[18.084707] (-) TimerEvent: {}
+[18.187005] (-) TimerEvent: {}
+[18.289240] (-) TimerEvent: {}
+[18.393122] (-) TimerEvent: {}
+[18.495004] (-) TimerEvent: {}
+[18.595868] (-) TimerEvent: {}
+[18.649580] (motor) StdoutLine: {'line': b'-- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)\n'}
+[18.656720] (imu) StdoutLine: {'line': b'Installing imu_node script to /home/swpu/Desktop/workspace/Control-test/ROS2/install/imu/lib/imu\n'}
+[18.657792] (imu) StdoutLine: {'line': b'Installing odem_node script to /home/swpu/Desktop/workspace/Control-test/ROS2/install/imu/lib/imu\n'}
+[18.661377] (imu) StdoutLine: {'line': b"writing list of installed files to '/home/swpu/Desktop/workspace/Control-test/ROS2/build/imu/install.log'\n"}
+[18.696420] (-) TimerEvent: {}
+[18.799868] (-) TimerEvent: {}
+[18.810440] (carm) StdoutLine: {'line': b'Installing carm_node script to /home/swpu/Desktop/workspace/Control-test/ROS2/install/carm/lib/carm\n'}
+[18.821857] (carm) StdoutLine: {'line': b"writing list of installed files to '/home/swpu/Desktop/workspace/Control-test/ROS2/build/carm/install.log'\n"}
+[18.882921] (imu) CommandEnded: {'returncode': 0}
+[18.900976] (-) TimerEvent: {}
+[19.003317] (-) TimerEvent: {}
+[19.051341] (imu) JobEnded: {'identifier': 'imu', 'rc': 0}
+[19.056333] (carm) CommandEnded: {'returncode': 0}
+[19.103489] (-) TimerEvent: {}
+[19.106281] (carm) JobEnded: {'identifier': 'carm', 'rc': 0}
+[19.203707] (-) TimerEvent: {}
+[19.269840] (motor) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.2 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[19.303996] (-) TimerEvent: {}
+[19.391769] (motor) StderrLine: {'line': b'Traceback (most recent call last):\n'}
+[19.393174] (motor) StderrLine: {'line': b'  File "/opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 22, in <module>\n'}
+[19.394213] (motor) StderrLine: {'line': b'    from catkin_pkg.package import parse_package_string\n'}
+[19.398481] (motor) StderrLine: {'line': b"ModuleNotFoundError: No module named 'catkin_pkg'\n"}
+[19.404229] (-) TimerEvent: {}
+[19.410862] (motor) StderrLine: {'line': b'\x1b[31mCMake Error at /opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:95 (message):\n'}
+[19.411748] (motor) StderrLine: {'line': b'  execute_process(/home/swpu/Desktop/workspace/.venv/bin/python3\n'}
+[19.413335] (motor) StderrLine: {'line': b'  /opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py\n'}
+[19.414046] (motor) StderrLine: {'line': b'  /home/swpu/Desktop/workspace/Control-test/ROS2/src/motor/package.xml\n'}
+[19.414548] (motor) StderrLine: {'line': b'  /home/swpu/Desktop/workspace/Control-test/ROS2/build/motor/ament_cmake_core/package.cmake)\n'}
+[19.415048] (motor) StderrLine: {'line': b'  returned error code 1\n'}
+[19.415619] (motor) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[19.416450] (motor) StderrLine: {'line': b'  /opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:49 (_ament_package_xml)\n'}
+[19.417837] (motor) StderrLine: {'line': b'  /opt/ros/jazzy/share/ament_lint_auto/cmake/ament_lint_auto_find_test_dependencies.cmake:31 (ament_package_xml)\n'}
+[19.418544] (motor) StderrLine: {'line': b'  CMakeLists.txt:37 (ament_lint_auto_find_test_dependencies)\n'}
+[19.419673] (motor) StderrLine: {'line': b'\n'}
+[19.420429] (motor) StderrLine: {'line': b'\x1b[0m\n'}
+[19.421229] (motor) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[19.464100] (motor) CommandEnded: {'returncode': 1}
+[19.504442] (-) TimerEvent: {}
+[19.605137] (-) TimerEvent: {}
+[19.612893] (motor) JobEnded: {'identifier': 'motor', 'rc': 1}
+[19.625483] (-) EventReactorShutdown: {}
