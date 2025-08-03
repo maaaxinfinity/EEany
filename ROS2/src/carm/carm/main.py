@@ -25,7 +25,7 @@ class VisualServoingNode(Node):
         self.declare_parameter('distortion_coeffs', [0.15463824, -0.39018244, 0.00528446, 0.00863767, 0.38494542])
         
         # 定义相机端口 "/dev/video0"
-        self.declare_parameter('camera_port', "/dev/video0")
+        self.declare_parameter('camera_port', "/dev/video2")
         self.declare_parameter('image_width', 1920)
         self.declare_parameter('image_height', 1080)
         # 30帧数/秒
@@ -105,11 +105,12 @@ class VisualServoingNode(Node):
                 contours, _ = cv2.findContours(binary_mask, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
                 rectangle_contours, rectangle_corners = get_most_rectangular_contour(contours, gray.shape)
                 
-                # 绘制角点
-                if rectangle_corners is not None:
-                    contour_image, rectangle_corners, center_point = draw_corners(contour_image, rectangle_corners)
-                    # 将中心点转换到世界坐标系
-                    feature_3d_world = np.array([135, 85, 0])
+                if rectangle_contours is not None:
+                    # 显示追踪时的矩形轮廓（蓝色）
+                    cv2.drawContours(contour_image, [rectangle_contours], -1, (255, 0, 0), 2)
+                    # 2. 使用粗略检测的角点进行精确缩放检测
+                    rectangle_corners = approximate_contour_to_rectangle(rectangle_contours)
+                    zoomed_region, smoothed_region, original_corners, new_refined_corners, pixel_diff = zoom_and_smooth_region(binary_mask, rectangle_corners)
                     
                     if new_refined_corners is not None:
                         # 追踪成功，更新refined_corners
@@ -123,59 +124,27 @@ class VisualServoingNode(Node):
                             corner_diff = np.linalg.norm(rectangle_corners - self.refined_corners, axis=1)
                             avg_diff = np.mean(corner_diff)
                             
-                            # 计算v_c - 使用棋盘中心的像素坐标作为当前特征
-                            feature_3d_world_reshaped = feature_3d_world.reshape(1, 1, 3).astype(np.float32)
-                            current_pixel, _ = cv2.projectPoints(feature_3d_world_reshaped, pose, translation, self.intrinsics_matrix, self.distortion_coeffs)
-                            current_pixel = current_pixel.reshape(2)
-                        
-                            desired_pixel = np.array([960, 540])
-                            v_c, error = ibvs_control_law(current_pixel, L, desired_pixel, self.intrinsics_matrix, gain=0.2)
-
-                            # 速度限制
-                            max_linear_velocity = 0.1
-                            max_angular_velocity = 0.1
-                            
-                            linear_velocity = v_c[:3]
-                            linear_velocity_norm = np.linalg.norm(linear_velocity)
-                            if linear_velocity_norm > max_linear_velocity:
-                                linear_velocity = linear_velocity * max_linear_velocity / linear_velocity_norm
-                            
-                            angular_velocity = v_c[3:]
-                            angular_velocity_norm = np.linalg.norm(angular_velocity)
-                            if angular_velocity_norm > max_angular_velocity:
-                                angular_velocity = angular_velocity * max_angular_velocity / angular_velocity_norm
-                            
-                            v_c_limited = np.concatenate([linear_velocity, angular_velocity])
-                            self.get_logger().info(f"Original v_c: {v_c}")                            
-                            self.get_logger().info(f"Limited v_c: {v_c_limited}")
-                            self.get_logger().info(f"Error: {error}")
-                            
-                            # 发布控制指令
-                            cmd_vel_msg = Twist()
-                            cmd_vel_msg.linear.x = v_c_limited[0]
-                            cmd_vel_msg.linear.y = v_c_limited[1]
-                            cmd_vel_msg.linear.z = v_c_limited[2]
-                            cmd_vel_msg.angular.x = 0.0 # Should be float
-                            cmd_vel_msg.angular.y = v_c_limited[3]  # pitch
-                            cmd_vel_msg.angular.z = v_c_limited[4]  # yaw
-                            self.cmd_vel_pub.publish(cmd_vel_msg)
-                            
-                            # 在图像上绘制当前特征点和期望特征点
-                            cv2.circle(pose_visualization, (int(current_pixel[0]), int(current_pixel[1])), 8, (0, 255, 255), -1)
-                            cv2.circle(pose_visualization, (int(desired_pixel[0]), int(desired_pixel[1])), 8, (0, 0, 255), -1)
-                            # cv2.putText(pose_visualization, f"Current: ({current_pixel[0]:.1f}, {current_pixel[1]:.1f})", 
-                            #         (10, 30), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (0, 255, 255), 2)
-                            # cv2.putText(pose_visualization, f"Desired: ({desired_pixel[0]}, {desired_pixel[1]})", 
-                            #         (10, 60), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (0, 0, 255), 2)
-                            # cv2.putText(pose_visualization, f"Error: ({error[0]:.4f}, {error[1]:.4f})", 
-                            #         (10, 90), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (255, 255, 255), 2)
-                            
-                          #  cv2.imshow('Pose Visualization', pose_visualization)
-                            cv2.waitKey(1)
-                            
-                    except Exception as e:
-                        self.get_logger().error(f"Pose calculation error: {e}")
-                        self.get_logger().error(f"Traceback: {traceback.format_exc()}")
+                            if avg_diff > 50:  # 如果平均差异超过50像素，说明目标移动太大
+                                # 退出追踪模式，重新进行初始检测
+                                self.tracking_mode = False
+                                self.refined_corners = None
+                                final_corners = None
+                                self.get_logger().info(f"追踪模式：角点差异过大({avg_diff:.2f}px)，退出追踪模式")
+                            else:
+                                # 使用上一次的精确角点
+                                final_corners = self.refined_corners
+                                self.get_logger().info(f"追踪模式：缩放检测失败，使用上一次的精确角点，角点差异: {avg_diff:.2f}px")
+                        else:
+                            # 没有上一次的精确角点，使用粗略角点
+                            self.refined_corners = rectangle_corners
+                            final_corners = rectangle_corners
+                            self.get_logger().info("追踪模式：缩放检测失败，使用粗略角点")
+                else:
+                    # 粗略检测也失败，退出追踪模式
+                    self.tracking_mode = False
+                    self.refined_corners = None
+                    final_corners = None
+                    self.get_logger().info("追踪失败，退出追踪模式")
             else:
                 # 初始检测模式：进行完整的轮廓检测
                 contours, _ = cv2.findContours(binary_mask, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
@@ -225,7 +194,7 @@ class VisualServoingNode(Node):
                            cv2.FONT_HERSHEY_SIMPLEX, 0.6, (255, 255, 0), 2)
                 
                 # 将中心点转换到世界坐标系
-                feature_3d_world = np.array([135, 90, 0])
+                feature_3d_world = np.array([135, 85, 0])
                 
                 # 计算位姿和平移向量
                 try:
@@ -248,8 +217,11 @@ class VisualServoingNode(Node):
                         # 角点排序完成
                         
                         pose, translation, rotation_matrix = epnp_calculate_pose(ordered_corners)
+                        # 计算相机在世界坐标系中的位置
+                        camera_world_position = -np.dot(rotation_matrix.T, translation.flatten())
+                        self.get_logger().info(f"相机在世界坐标系中的位置: {camera_world_position}")
                         
-                                                # 位姿估计完成
+                        # 位姿估计完成
                     else:
                         pose, translation, rotation_matrix = None, None, None
                     
@@ -259,71 +231,76 @@ class VisualServoingNode(Node):
                             frame_copy, pose, translation, axis_length=200, intrinsics_matrix=self.intrinsics_matrix
                         )
 
+                        # 交互矩阵 - 使用棋盘中心点作为特征点
                         L = calculate_interaction_matrix(feature_3d_world, pose, translation)
                         
                         # 计算v_c - 使用棋盘中心的像素坐标作为当前特征
                         feature_3d_world_reshaped = feature_3d_world.reshape(1, 1, 3).astype(np.float32)
                         current_pixel, _ = cv2.projectPoints(feature_3d_world_reshaped, pose, translation, self.intrinsics_matrix, self.distortion_coeffs)
                         current_pixel = current_pixel.reshape(2)
-                    
-                        desired_pixel = np.array([960, 540])
+                       
+                        desired_pixel = np.array([960, 540])  # 期望的像素位置，这里目的是将靶子的中心移动到图像中心
                         v_c, error = ibvs_control_law(current_pixel, L, desired_pixel, self.intrinsics_matrix, gain=0.2)
-
-                        # 速度限制
-                        max_linear_velocity = 0.1
-                        max_angular_velocity = 0.1
                         
+                        # 速度限制
+                        max_linear_velocity = 0.1  # 最大线速度
+                        max_angular_velocity = 0.1  # 最大角速度
+                        
+                        # 限制平移速度
                         linear_velocity = v_c[:3]
                         linear_velocity_norm = np.linalg.norm(linear_velocity)
                         if linear_velocity_norm > max_linear_velocity:
                             linear_velocity = linear_velocity * max_linear_velocity / linear_velocity_norm
                         
+                        # 限制旋转速度
                         angular_velocity = v_c[3:]
                         angular_velocity_norm = np.linalg.norm(angular_velocity)
                         if angular_velocity_norm > max_angular_velocity:
                             angular_velocity = angular_velocity * max_angular_velocity / angular_velocity_norm
                         
-                        v_c_limited = np.concatenate([linear_velocity, angular_velocity])
-                        self.get_logger().info(f"Original v_c: {v_c}")                            
-                        self.get_logger().info(f"Limited v_c: {v_c_limited}")
-                        self.get_logger().info(f"Error: {error}")
+                        # 速度计算完成
                         
                         # 发布控制指令
                         cmd_vel_msg = Twist()
-                        cmd_vel_msg.linear.x = v_c_limited[0]
-                        cmd_vel_msg.linear.y = v_c_limited[1]
-                        cmd_vel_msg.linear.z = v_c_limited[2]
-                        cmd_vel_msg.angular.x = 0.0 # Should be float
-                        cmd_vel_msg.angular.y = v_c_limited[3]  # pitch
-                        cmd_vel_msg.angular.z = v_c_limited[4]  # yaw
+                        cmd_vel_msg.linear.x = linear_velocity[0]
+                        cmd_vel_msg.linear.y = linear_velocity[1]
+                        cmd_vel_msg.linear.z = linear_velocity[2]
+                        cmd_vel_msg.angular.x = 0.0  # Should be float
+                        cmd_vel_msg.angular.y = angular_velocity[0]  # pitch
+                        cmd_vel_msg.angular.z = angular_velocity[1]  # yaw
                         self.cmd_vel_pub.publish(cmd_vel_msg)
                         
-                        # 在图像上绘制当前特征点和期望特征点
-                        cv2.circle(pose_visualization, (int(current_pixel[0]), int(current_pixel[1])), 8, (0, 255, 255), -1)
-                        cv2.circle(pose_visualization, (int(desired_pixel[0]), int(desired_pixel[1])), 8, (0, 0, 255), -1)
-                        # cv2.putText(pose_visualization, f"Current: ({current_pixel[0]:.1f}, {current_pixel[1]:.1f})", 
-                        #         (10, 30), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (0, 255, 255), 2)
-                        # cv2.putText(pose_visualization, f"Desired: ({desired_pixel[0]}, {desired_pixel[1]})", 
-                        #         (10, 60), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (0, 0, 255), 2)
-                        # cv2.putText(pose_visualization, f"Error: ({error[0]:.4f}, {error[1]:.4f})", 
-                        #         (10, 90), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (255, 255, 255), 2)
+                        self.get_logger().info(f"Original v_c: {v_c}")                            
+                        self.get_logger().info(f"Limited linear: {linear_velocity}")
+                        self.get_logger().info(f"Limited angular: {angular_velocity}")
+                        self.get_logger().info(f"Error: {error}")
                         
-                        cv2.imshow('Pose Visualization', pose_visualization)
+                        # 在图像上绘制当前特征点和期望特征点
+                        cv2.circle(pose_visualization, (int(current_pixel[0]), int(current_pixel[1])), 8, (0, 255, 255), -1)  # 黄色：当前位置
+                        cv2.circle(pose_visualization, (int(desired_pixel[0]), int(desired_pixel[1])), 8, (0, 0, 255), -1)  # 红色：期望位置
+                        cv2.putText(pose_visualization, f"Current: ({current_pixel[0]:.1f}, {current_pixel[1]:.1f})", 
+                                   (10, 30), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (0, 255, 255), 2)
+                        cv2.putText(pose_visualization, f"Desired: ({desired_pixel[0]}, {desired_pixel[1]})", 
+                                   (10, 60), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (0, 0, 255), 2)
+                        cv2.putText(pose_visualization, f"Error: ({error[0]:.4f}, {error[1]:.4f})", 
+                                   (10, 90), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (255, 255, 255), 2)
+                        
+                        #cv2.imshow('Pose Visualization', pose_visualization)
                         cv2.waitKey(1)
                         
                 except Exception as e:
                     self.get_logger().error(f"Pose calculation error: {e}")
                     self.get_logger().error(f"Traceback: {traceback.format_exc()}")
-        else:
-            # 没有检测到目标，发送零速度命令
-            cmd_vel_msg = Twist()
-            cmd_vel_msg.linear.x = 0.0
-            cmd_vel_msg.linear.y = 0.0
-            cmd_vel_msg.linear.z = 0.0
-            cmd_vel_msg.angular.x = 0.0 # Should be float
-            cmd_vel_msg.angular.y = 0.0
-            cmd_vel_msg.angular.z = 0.0
-            self.cmd_vel_pub.publish(cmd_vel_msg)
+            else:
+                # 没有检测到目标，发送零速度命令
+                cmd_vel_msg = Twist()
+                cmd_vel_msg.linear.x = 0.0
+                cmd_vel_msg.linear.y = 0.0
+                cmd_vel_msg.linear.z = 0.0
+                cmd_vel_msg.angular.x = 0.0  # Should be float
+                cmd_vel_msg.angular.y = 0.0
+                cmd_vel_msg.angular.z = 0.0
+                self.cmd_vel_pub.publish(cmd_vel_msg)
                 
             # cv2.imshow('corners_img', contour_image)
   

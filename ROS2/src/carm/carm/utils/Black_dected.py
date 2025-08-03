@@ -212,15 +212,15 @@ def zoom_and_smooth_region(binary_image, corners, zoom_factor=3, kernel_size=9, 
         
         # 显示结果
         if show_result:
-            # 显示裁切缩放后的图像
-            cv2.namedWindow('Cropped and Zoomed', cv2.WINDOW_NORMAL)
-            #cv2.imshow('Cropped and Zoomed', zoomed_image)
-            cv2.resizeWindow('Cropped and Zoomed', 960, 540)
+        #     # 显示裁切缩放后的图像
+        #     cv2.namedWindow('Cropped and Zoomed', cv2.WINDOW_NORMAL)
+        #     #cv2.imshow('Cropped and Zoomed', zoomed_image)
+        #     cv2.resizeWindow('Cropped and Zoomed', 960, 540)
             
-            # 显示平滑后的图像
-            cv2.namedWindow('Smoothed Image', cv2.WINDOW_NORMAL)
-            #cv2.imshow('Smoothed Image', smoothed_image)
-            cv2.resizeWindow('Smoothed Image', 960, 540)
+        #     # 显示平滑后的图像
+        #     cv2.namedWindow('Smoothed Image', cv2.WINDOW_NORMAL)
+        #    # cv2.imshow('Smoothed Image', smoothed_image)
+        #     cv2.resizeWindow('Smoothed Image', 960, 540)
             
             # 显示参数信息
             info_image = np.zeros((300, 500, 3), dtype=np.uint8)
@@ -241,8 +241,9 @@ def zoom_and_smooth_region(binary_image, corners, zoom_factor=3, kernel_size=9, 
                 cv2.putText(info_image, f"Min Pixel Diff: {np.min(pixel_diff):.2f}", (10, 270), 
                            cv2.FONT_HERSHEY_SIMPLEX, 0.7, (0, 255, 0), 2)
             
-            #cv2.imshow('Parameters Info', info_image)
-            cv2.resizeWindow('Parameters Info', 500, 300)
+        #     cv2.namedWindow('Parameters Info', cv2.WINDOW_NORMAL)
+        #    # cv2.imshow('Parameters Info', info_image)
+        #     cv2.resizeWindow('Parameters Info', 500, 300)
             
             # 等待按键
             cv2.waitKey(1)
