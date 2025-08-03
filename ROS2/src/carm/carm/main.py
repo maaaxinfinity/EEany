@@ -25,7 +25,7 @@ class VisualServoingNode(Node):
         self.declare_parameter('distortion_coeffs', [0.15463824, -0.39018244, 0.00528446, 0.00863767, 0.38494542])
         
         # 定义相机端口 "/dev/video0"
-        self.declare_parameter('camera_port', "/dev/video0")
+        self.declare_parameter('camera_port', "/dev/video2")
         self.declare_parameter('image_width', 1920)
         self.declare_parameter('image_height', 1080)
         # 30帧数/秒
@@ -285,7 +285,7 @@ class VisualServoingNode(Node):
                         cv2.putText(pose_visualization, f"Error: ({error[0]:.4f}, {error[1]:.4f})", 
                                    (10, 90), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (255, 255, 255), 2)
                         
-                       # cv2.imshow('Pose Visualization', pose_visualization)
+                        #cv2.imshow('Pose Visualization', pose_visualization)
                         cv2.waitKey(1)
                         
                 except Exception as e:
