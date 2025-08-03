@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = 
 
-CXX_INCLUDES = -I/home/wx/Control-test/ROS2/src/motor/include
+CXX_INCLUDES = -I/home/swpu/Desktop/Control-test/ROS2/src/motor/include
 
 CXX_FLAGS = -Wall -Wextra -Wpedantic
 

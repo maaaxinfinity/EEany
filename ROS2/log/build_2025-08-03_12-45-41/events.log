@@ -1,0 +1,622 @@
+[0.000000] (-) TimerEvent: {}
+[0.001651] (carm) JobQueued: {'identifier': 'carm', 'dependencies': OrderedDict()}
+[0.002212] (imu) JobQueued: {'identifier': 'imu', 'dependencies': OrderedDict()}
+[0.002339] (motor) JobQueued: {'identifier': 'motor', 'dependencies': OrderedDict()}
+[0.002413] (carm) JobStarted: {'identifier': 'carm'}
+[0.062361] (imu) JobStarted: {'identifier': 'imu'}
+[0.092966] (motor) JobStarted: {'identifier': 'motor'}
+[0.099278] (-) TimerEvent: {}
+[0.200399] (-) TimerEvent: {}
+[0.301211] (-) TimerEvent: {}
+[0.402013] (-) TimerEvent: {}
+[0.502748] (-) TimerEvent: {}
+[0.603521] (-) TimerEvent: {}
+[0.704586] (-) TimerEvent: {}
+[0.806771] (-) TimerEvent: {}
+[0.907983] (-) TimerEvent: {}
+[1.008672] (-) TimerEvent: {}
+[1.109326] (-) TimerEvent: {}
+[1.210096] (-) TimerEvent: {}
+[1.311311] (-) TimerEvent: {}
+[1.412063] (-) TimerEvent: {}
+[1.512790] (-) TimerEvent: {}
+[1.613560] (-) TimerEvent: {}
+[1.714223] (-) TimerEvent: {}
+[1.814957] (-) TimerEvent: {}
+[1.916326] (-) TimerEvent: {}
+[2.017456] (-) TimerEvent: {}
+[2.118181] (-) TimerEvent: {}
+[2.218874] (-) TimerEvent: {}
+[2.319816] (-) TimerEvent: {}
+[2.420758] (-) TimerEvent: {}
+[2.483459] (motor) JobProgress: {'identifier': 'motor', 'progress': 'cmake'}
+[2.491338] (motor) JobProgress: {'identifier': 'motor', 'progress': 'build'}
+[2.493947] (motor) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/swpu/Desktop/Control-test/ROS2/build/motor', '--', '-j4', '-l4'], 'cwd': '/home/swpu/Desktop/Control-test/ROS2/build/motor', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'swpu', 'SSH_CLIENT': '192.168.130.152 3618 22', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/swpu/.vscode-server/cli/servers/Stable-488a1f239235055e34e673291fb8d8c810886f81/server/extensions/git/dist/askpass.sh', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/home/swpu/.vscode-server/cli/servers/Stable-488a1f239235055e34e673291fb8d8c810886f81/server/bin/helpers/browser.sh', 'HOME': '/home/swpu', 'TERM_PROGRAM_VERSION': '1.102.3', 'VSCODE_IPC_HOOK_CLI': '/run/user/1002/vscode-ipc-7b4bbdd6-4924-475e-a729-2db34ebb18af.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/swpu/.vscode-server/cli/servers/Stable-488a1f239235055e34e673291fb8d8c810886f81/server/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/swpu/.vscode-server/cli/servers/Stable-488a1f239235055e34e673291fb8d8c810886f81/server/node', 'SSL_CERT_FILE': '/usr/lib/ssl/cert.pem', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1002/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/swpu/Desktop/Control-test/ROS2/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'swpu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '6', 'PATH': '/home/swpu/.vscode-server/cli/servers/Stable-488a1f239235055e34e673291fb8d8c810886f81/server/bin/remote-cli:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/swpu/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand', 'XDG_RUNTIME_DIR': '/run/user/1002', 'SSL_CERT_DIR': '/usr/lib/ssl/certs', 'VSCODE_INJECTION': '1', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1002/vscode-git-73ce82fb39.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/home/swpu/Desktop/Control-test/ROS2/install/motor:/home/swpu/Desktop/Control-test/ROS2/install/imu:/home/swpu/Desktop/Control-test/ROS2/install/carm:/opt/ros/jazzy', 'VSCODE_STABLE': '1', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'VSCODE_NONCE': '2aa69210-d0d0-482e-90ce-2badd555d14f', 'PWD': '/home/swpu/Desktop/Control-test/ROS2/build/motor', 'SSH_CONNECTION': '192.168.130.152 3618 192.168.130.31 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/swpu/Desktop/Control-test/ROS2/install/imu/lib/python3.12/site-packages:/home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/swpu/Desktop/Control-test/ROS2/install/motor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/swpu/Desktop/Control-test/ROS2/install/imu:/home/swpu/Desktop/Control-test/ROS2/install/carm:/opt/ros/jazzy'}), 'shell': False}
+[2.521900] (-) TimerEvent: {}
+[2.623470] (-) TimerEvent: {}
+[2.726869] (-) TimerEvent: {}
+[2.827952] (-) TimerEvent: {}
+[2.928905] (-) TimerEvent: {}
+[3.031416] (-) TimerEvent: {}
+[3.107669] (motor) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/haitai_motor.dir/include/haitai_motor.cpp.o\x1b[0m\n'}
+[3.131641] (-) TimerEvent: {}
+[3.232786] (-) TimerEvent: {}
+[3.334620] (-) TimerEvent: {}
+[3.438164] (-) TimerEvent: {}
+[3.538926] (-) TimerEvent: {}
+[3.639716] (-) TimerEvent: {}
+[3.741059] (-) TimerEvent: {}
+[3.842741] (-) TimerEvent: {}
+[3.943701] (-) TimerEvent: {}
+[4.044718] (-) TimerEvent: {}
+[4.146621] (-) TimerEvent: {}
+[4.247582] (-) TimerEvent: {}
+[4.348673] (-) TimerEvent: {}
+[4.450185] (-) TimerEvent: {}
+[4.551460] (-) TimerEvent: {}
+[4.654678] (-) TimerEvent: {}
+[4.756476] (-) TimerEvent: {}
+[4.857363] (-) TimerEvent: {}
+[4.958495] (-) TimerEvent: {}
+[5.060611] (-) TimerEvent: {}
+[5.164985] (-) TimerEvent: {}
+[5.268669] (-) TimerEvent: {}
+[5.369674] (-) TimerEvent: {}
+[5.470633] (-) TimerEvent: {}
+[5.571405] (-) TimerEvent: {}
+[5.673014] (-) TimerEvent: {}
+[5.774645] (-) TimerEvent: {}
+[5.877538] (-) TimerEvent: {}
+[5.980876] (-) TimerEvent: {}
+[6.085448] (-) TimerEvent: {}
+[6.190662] (-) TimerEvent: {}
+[6.291649] (-) TimerEvent: {}
+[6.394030] (-) TimerEvent: {}
+[6.498406] (-) TimerEvent: {}
+[6.599318] (-) TimerEvent: {}
+[6.703414] (-) TimerEvent: {}
+[6.804444] (-) TimerEvent: {}
+[6.905446] (-) TimerEvent: {}
+[7.009008] (-) TimerEvent: {}
+[7.114397] (-) TimerEvent: {}
+[7.149401] (motor) StderrLine: {'line': b'\x1b[01m\x1b[K/home/swpu/Desktop/Control-test/ROS2/src/motor/include/haitai_motor.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<unsigned char> HaitaiMotor::\x1b[01;32m\x1b[KsendAndReceive\x1b[m\x1b[K(uint8_t, const std::vector<unsigned char>&, int)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[7.150382] (motor) StderrLine: {'line': b'\x1b[01m\x1b[K/home/swpu/Desktop/Control-test/ROS2/src/motor/include/haitai_motor.cpp:277:13:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kseq\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[7.151054] (motor) StderrLine: {'line': b'  277 |     uint8_t \x1b[01;35m\x1b[Kseq\x1b[m\x1b[K = response[1];\n'}
+[7.151647] (motor) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K^~~\x1b[m\x1b[K\n'}
+[7.152168] (motor) StderrLine: {'line': b'\x1b[01m\x1b[K/home/swpu/Desktop/Control-test/ROS2/src/motor/include/haitai_motor.cpp:293:14:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kcrc_received\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[7.158063] (motor) StderrLine: {'line': b'  293 |     uint16_t \x1b[01;35m\x1b[Kcrc_received\x1b[m\x1b[K = response[data_end] | (response[data_end + 1] << 8);\n'}
+[7.158818] (motor) StderrLine: {'line': b'      |              \x1b[01;35m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[7.159494] (motor) StderrLine: {'line': b'\x1b[01m\x1b[K/home/swpu/Desktop/Control-test/ROS2/src/motor/include/haitai_motor.cpp:294:14:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kcrc_calculated\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[7.162440] (motor) StderrLine: {'line': b'  294 |     uint16_t \x1b[01;35m\x1b[Kcrc_calculated\x1b[m\x1b[K = calculateCRC16(std::vector<uint8_t>(response.begin(), response.begin() + data_end));\n'}
+[7.163181] (motor) StderrLine: {'line': b'      |              \x1b[01;35m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[7.219416] (-) TimerEvent: {}
+[7.320378] (-) TimerEvent: {}
+[7.421779] (-) TimerEvent: {}
+[7.526400] (-) TimerEvent: {}
+[7.628780] (-) TimerEvent: {}
+[7.734092] (-) TimerEvent: {}
+[7.840393] (-) TimerEvent: {}
+[7.942470] (-) TimerEvent: {}
+[8.044137] (-) TimerEvent: {}
+[8.147421] (-) TimerEvent: {}
+[8.252526] (-) TimerEvent: {}
+[8.310736] (carm) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/carm', 'build', '--build-base', '/home/swpu/Desktop/Control-test/ROS2/build/carm/build', 'install', '--record', '/home/swpu/Desktop/Control-test/ROS2/build/carm/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/swpu/Desktop/Control-test/ROS2/src/carm', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'swpu', 'SSH_CLIENT': '192.168.130.152 3618 22', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/swpu/.vscode-server/cli/servers/Stable-488a1f239235055e34e673291fb8d8c810886f81/server/extensions/git/dist/askpass.sh', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/home/swpu/.vscode-server/cli/servers/Stable-488a1f239235055e34e673291fb8d8c810886f81/server/bin/helpers/browser.sh', 'HOME': '/home/swpu', 'TERM_PROGRAM_VERSION': '1.102.3', 'VSCODE_IPC_HOOK_CLI': '/run/user/1002/vscode-ipc-7b4bbdd6-4924-475e-a729-2db34ebb18af.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/swpu/.vscode-server/cli/servers/Stable-488a1f239235055e34e673291fb8d8c810886f81/server/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/swpu/.vscode-server/cli/servers/Stable-488a1f239235055e34e673291fb8d8c810886f81/server/node', 'SSL_CERT_FILE': '/usr/lib/ssl/cert.pem', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1002/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/swpu/Desktop/Control-test/ROS2/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'swpu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '6', 'PATH': '/home/swpu/.vscode-server/cli/servers/Stable-488a1f239235055e34e673291fb8d8c810886f81/server/bin/remote-cli:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/swpu/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand', 'XDG_RUNTIME_DIR': '/run/user/1002', 'SSL_CERT_DIR': '/usr/lib/ssl/certs', 'VSCODE_INJECTION': '1', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1002/vscode-git-73ce82fb39.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/home/swpu/Desktop/Control-test/ROS2/install/motor:/home/swpu/Desktop/Control-test/ROS2/install/imu:/home/swpu/Desktop/Control-test/ROS2/install/carm:/opt/ros/jazzy', 'VSCODE_STABLE': '1', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'VSCODE_NONCE': '2aa69210-d0d0-482e-90ce-2badd555d14f', 'PWD': '/home/swpu/Desktop/Control-test/ROS2/build/carm', 'SSH_CONNECTION': '192.168.130.152 3618 192.168.130.31 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/swpu/Desktop/Control-test/ROS2/build/carm/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages:/home/swpu/Desktop/Control-test/ROS2/install/imu/lib/python3.12/site-packages:/home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/swpu/Desktop/Control-test/ROS2/install/motor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[8.334120] (imu) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/imu', 'build', '--build-base', '/home/swpu/Desktop/Control-test/ROS2/build/imu/build', 'install', '--record', '/home/swpu/Desktop/Control-test/ROS2/build/imu/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/swpu/Desktop/Control-test/ROS2/src/imu', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'swpu', 'SSH_CLIENT': '192.168.130.152 3618 22', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/swpu/.vscode-server/cli/servers/Stable-488a1f239235055e34e673291fb8d8c810886f81/server/extensions/git/dist/askpass.sh', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/home/swpu/.vscode-server/cli/servers/Stable-488a1f239235055e34e673291fb8d8c810886f81/server/bin/helpers/browser.sh', 'HOME': '/home/swpu', 'TERM_PROGRAM_VERSION': '1.102.3', 'VSCODE_IPC_HOOK_CLI': '/run/user/1002/vscode-ipc-7b4bbdd6-4924-475e-a729-2db34ebb18af.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/swpu/.vscode-server/cli/servers/Stable-488a1f239235055e34e673291fb8d8c810886f81/server/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/swpu/.vscode-server/cli/servers/Stable-488a1f239235055e34e673291fb8d8c810886f81/server/node', 'SSL_CERT_FILE': '/usr/lib/ssl/cert.pem', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1002/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/swpu/Desktop/Control-test/ROS2/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'swpu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '6', 'PATH': '/home/swpu/.vscode-server/cli/servers/Stable-488a1f239235055e34e673291fb8d8c810886f81/server/bin/remote-cli:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/swpu/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand', 'XDG_RUNTIME_DIR': '/run/user/1002', 'SSL_CERT_DIR': '/usr/lib/ssl/certs', 'VSCODE_INJECTION': '1', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1002/vscode-git-73ce82fb39.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/home/swpu/Desktop/Control-test/ROS2/install/motor:/home/swpu/Desktop/Control-test/ROS2/install/imu:/home/swpu/Desktop/Control-test/ROS2/install/carm:/opt/ros/jazzy', 'VSCODE_STABLE': '1', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'VSCODE_NONCE': '2aa69210-d0d0-482e-90ce-2badd555d14f', 'PWD': '/home/swpu/Desktop/Control-test/ROS2/build/imu', 'SSH_CONNECTION': '192.168.130.152 3618 192.168.130.31 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/swpu/Desktop/Control-test/ROS2/build/imu/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/swpu/Desktop/Control-test/ROS2/install/imu/lib/python3.12/site-packages:/home/swpu/Desktop/Control-test/ROS2/install/imu/lib/python3.12/site-packages:/home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/swpu/Desktop/Control-test/ROS2/install/motor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[8.353656] (-) TimerEvent: {}
+[8.457161] (-) TimerEvent: {}
+[8.560548] (-) TimerEvent: {}
+[8.664454] (-) TimerEvent: {}
+[8.767416] (-) TimerEvent: {}
+[8.868412] (-) TimerEvent: {}
+[8.973417] (-) TimerEvent: {}
+[9.074385] (-) TimerEvent: {}
+[9.175526] (-) TimerEvent: {}
+[9.277866] (-) TimerEvent: {}
+[9.380335] (-) TimerEvent: {}
+[9.484155] (-) TimerEvent: {}
+[9.586075] (-) TimerEvent: {}
+[9.687809] (-) TimerEvent: {}
+[9.789645] (-) TimerEvent: {}
+[9.890866] (-) TimerEvent: {}
+[9.992772] (-) TimerEvent: {}
+[10.094530] (-) TimerEvent: {}
+[10.196193] (-) TimerEvent: {}
+[10.264325] (motor) StdoutLine: {'line': b'[ 50%] \x1b[32m\x1b[1mLinking CXX static library libhaitai_motor.a\x1b[0m\n'}
+[10.297850] (-) TimerEvent: {}
+[10.368811] (carm) StdoutLine: {'line': b'running egg_info\n'}
+[10.398036] (-) TimerEvent: {}
+[10.438817] (imu) StdoutLine: {'line': b'running egg_info\n'}
+[10.486203] (carm) StdoutLine: {'line': b'writing ../../build/carm/carm.egg-info/PKG-INFO\n'}
+[10.489941] (carm) StdoutLine: {'line': b'writing dependency_links to ../../build/carm/carm.egg-info/dependency_links.txt\n'}
+[10.493072] (carm) StdoutLine: {'line': b'writing entry points to ../../build/carm/carm.egg-info/entry_points.txt\n'}
+[10.499828] (carm) StdoutLine: {'line': b'writing requirements to ../../build/carm/carm.egg-info/requires.txt\n'}
+[10.500565] (-) TimerEvent: {}
+[10.500950] (carm) StdoutLine: {'line': b'writing top-level names to ../../build/carm/carm.egg-info/top_level.txt\n'}
+[10.558615] (motor) StdoutLine: {'line': b'[ 50%] Built target haitai_motor\n'}
+[10.562364] (imu) StdoutLine: {'line': b'writing ../../build/imu/imu.egg-info/PKG-INFO\n'}
+[10.564268] (imu) StdoutLine: {'line': b'writing dependency_links to ../../build/imu/imu.egg-info/dependency_links.txt\n'}
+[10.574388] (imu) StdoutLine: {'line': b'writing entry points to ../../build/imu/imu.egg-info/entry_points.txt\n'}
+[10.575271] (imu) StdoutLine: {'line': b'writing requirements to ../../build/imu/imu.egg-info/requires.txt\n'}
+[10.577027] (imu) StdoutLine: {'line': b'writing top-level names to ../../build/imu/imu.egg-info/top_level.txt\n'}
+[10.600768] (-) TimerEvent: {}
+[10.703720] (-) TimerEvent: {}
+[10.774399] (motor) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/imu_get.dir/src/get_imu.cpp.o\x1b[0m\n'}
+[10.805798] (-) TimerEvent: {}
+[10.847278] (carm) StdoutLine: {'line': b"reading manifest file '../../build/carm/carm.egg-info/SOURCES.txt'\n"}
+[10.848135] (carm) StdoutLine: {'line': b"adding license file 'LICENSE'\n"}
+[10.851290] (carm) StdoutLine: {'line': b"writing manifest file '../../build/carm/carm.egg-info/SOURCES.txt'\n"}
+[10.852325] (carm) StdoutLine: {'line': b'running build\n'}
+[10.855958] (carm) StdoutLine: {'line': b'running build_py\n'}
+[10.864771] (carm) StdoutLine: {'line': b'running install\n'}
+[10.892902] (carm) StdoutLine: {'line': b'running install_lib\n'}
+[10.900631] (imu) StdoutLine: {'line': b"reading manifest file '../../build/imu/imu.egg-info/SOURCES.txt'\n"}
+[10.905656] (imu) StdoutLine: {'line': b"writing manifest file '../../build/imu/imu.egg-info/SOURCES.txt'\n"}
+[10.906284] (-) TimerEvent: {}
+[10.907361] (imu) StdoutLine: {'line': b'running build\n'}
+[10.908001] (imu) StdoutLine: {'line': b'running build_py\n'}
+[10.908950] (imu) StdoutLine: {'line': b'running install\n'}
+[10.944805] (imu) StdoutLine: {'line': b'running install_lib\n'}
+[11.006473] (-) TimerEvent: {}
+[11.107391] (-) TimerEvent: {}
+[11.113573] (carm) StdoutLine: {'line': b'running install_data\n'}
+[11.118674] (carm) StdoutLine: {'line': b'running install_egg_info\n'}
+[11.153340] (imu) StdoutLine: {'line': b'running install_data\n'}
+[11.154397] (imu) StdoutLine: {'line': b'running install_egg_info\n'}
+[11.207553] (-) TimerEvent: {}
+[11.235007] (carm) StdoutLine: {'line': b"removing '/home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm-0.0.0-py3.12.egg-info' (and everything under it)\n"}
+[11.240776] (carm) StdoutLine: {'line': b'Copying ../../build/carm/carm.egg-info to /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm-0.0.0-py3.12.egg-info\n'}
+[11.248721] (carm) StdoutLine: {'line': b'running install_scripts\n'}
+[11.273664] (imu) StdoutLine: {'line': b"removing '/home/swpu/Desktop/Control-test/ROS2/install/imu/lib/python3.12/site-packages/imu-0.0.0-py3.12.egg-info' (and everything under it)\n"}
+[11.279135] (imu) StdoutLine: {'line': b'Copying ../../build/imu/imu.egg-info to /home/swpu/Desktop/Control-test/ROS2/install/imu/lib/python3.12/site-packages/imu-0.0.0-py3.12.egg-info\n'}
+[11.288383] (imu) StdoutLine: {'line': b'running install_scripts\n'}
+[11.308448] (-) TimerEvent: {}
+[11.409588] (-) TimerEvent: {}
+[11.512435] (-) TimerEvent: {}
+[11.613309] (-) TimerEvent: {}
+[11.715394] (-) TimerEvent: {}
+[11.836493] (-) TimerEvent: {}
+[11.938353] (-) TimerEvent: {}
+[12.046407] (-) TimerEvent: {}
+[12.147303] (-) TimerEvent: {}
+[12.250154] (-) TimerEvent: {}
+[12.352836] (-) TimerEvent: {}
+[12.394497] (carm) StdoutLine: {'line': b'Installing carm_node script to /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/carm\n'}
+[12.402518] (carm) StdoutLine: {'line': b"writing list of installed files to '/home/swpu/Desktop/Control-test/ROS2/build/carm/install.log'\n"}
+[12.456685] (-) TimerEvent: {}
+[12.549429] (imu) StdoutLine: {'line': b'Installing imu_node script to /home/swpu/Desktop/Control-test/ROS2/install/imu/lib/imu\n'}
+[12.552570] (imu) StdoutLine: {'line': b'Installing odem_node script to /home/swpu/Desktop/Control-test/ROS2/install/imu/lib/imu\n'}
+[12.553947] (-) TimerEvent: {}
+[12.556699] (imu) StdoutLine: {'line': b"writing list of installed files to '/home/swpu/Desktop/Control-test/ROS2/build/imu/install.log'\n"}
+[12.634724] (carm) CommandEnded: {'returncode': 0}
+[12.654169] (-) TimerEvent: {}
+[12.757452] (-) TimerEvent: {}
+[12.769288] (carm) JobEnded: {'identifier': 'carm', 'rc': 0}
+[12.788405] (imu) CommandEnded: {'returncode': 0}
+[12.835178] (imu) JobEnded: {'identifier': 'imu', 'rc': 0}
+[12.857613] (-) TimerEvent: {}
+[12.958905] (-) TimerEvent: {}
+[13.059799] (-) TimerEvent: {}
+[13.160996] (-) TimerEvent: {}
+[13.262481] (-) TimerEvent: {}
+[13.364661] (-) TimerEvent: {}
+[13.465604] (-) TimerEvent: {}
+[13.566366] (-) TimerEvent: {}
+[13.667113] (-) TimerEvent: {}
+[13.767977] (-) TimerEvent: {}
+[13.868807] (-) TimerEvent: {}
+[13.969595] (-) TimerEvent: {}
+[14.070369] (-) TimerEvent: {}
+[14.171207] (-) TimerEvent: {}
+[14.272051] (-) TimerEvent: {}
+[14.372909] (-) TimerEvent: {}
+[14.473838] (-) TimerEvent: {}
+[14.574672] (-) TimerEvent: {}
+[14.675595] (-) TimerEvent: {}
+[14.776401] (-) TimerEvent: {}
+[14.877312] (-) TimerEvent: {}
+[14.978134] (-) TimerEvent: {}
+[15.079098] (-) TimerEvent: {}
+[15.179935] (-) TimerEvent: {}
+[15.280827] (-) TimerEvent: {}
+[15.381820] (-) TimerEvent: {}
+[15.482730] (-) TimerEvent: {}
+[15.583519] (-) TimerEvent: {}
+[15.684309] (-) TimerEvent: {}
+[15.785004] (-) TimerEvent: {}
+[15.885832] (-) TimerEvent: {}
+[15.986684] (-) TimerEvent: {}
+[16.087423] (-) TimerEvent: {}
+[16.188158] (-) TimerEvent: {}
+[16.288978] (-) TimerEvent: {}
+[16.389776] (-) TimerEvent: {}
+[16.490554] (-) TimerEvent: {}
+[16.591417] (-) TimerEvent: {}
+[16.692143] (-) TimerEvent: {}
+[16.792948] (-) TimerEvent: {}
+[16.893741] (-) TimerEvent: {}
+[16.994712] (-) TimerEvent: {}
+[17.095632] (-) TimerEvent: {}
+[17.196393] (-) TimerEvent: {}
+[17.297106] (-) TimerEvent: {}
+[17.397828] (-) TimerEvent: {}
+[17.498532] (-) TimerEvent: {}
+[17.599311] (-) TimerEvent: {}
+[17.700084] (-) TimerEvent: {}
+[17.800868] (-) TimerEvent: {}
+[17.901695] (-) TimerEvent: {}
+[18.002449] (-) TimerEvent: {}
+[18.103341] (-) TimerEvent: {}
+[18.204083] (-) TimerEvent: {}
+[18.304889] (-) TimerEvent: {}
+[18.406537] (-) TimerEvent: {}
+[18.507353] (-) TimerEvent: {}
+[18.608100] (-) TimerEvent: {}
+[18.708958] (-) TimerEvent: {}
+[18.809742] (-) TimerEvent: {}
+[18.910522] (-) TimerEvent: {}
+[19.011316] (-) TimerEvent: {}
+[19.113009] (-) TimerEvent: {}
+[19.213985] (-) TimerEvent: {}
+[19.315180] (-) TimerEvent: {}
+[19.415985] (-) TimerEvent: {}
+[19.516766] (-) TimerEvent: {}
+[19.617592] (-) TimerEvent: {}
+[19.718379] (-) TimerEvent: {}
+[19.819144] (-) TimerEvent: {}
+[19.919908] (-) TimerEvent: {}
+[20.020716] (-) TimerEvent: {}
+[20.121575] (-) TimerEvent: {}
+[20.222422] (-) TimerEvent: {}
+[20.323285] (-) TimerEvent: {}
+[20.607158] (-) TimerEvent: {}
+[20.708076] (-) TimerEvent: {}
+[20.808907] (-) TimerEvent: {}
+[20.909755] (-) TimerEvent: {}
+[21.010567] (-) TimerEvent: {}
+[21.111339] (-) TimerEvent: {}
+[21.212104] (-) TimerEvent: {}
+[21.312916] (-) TimerEvent: {}
+[21.413785] (-) TimerEvent: {}
+[21.514628] (-) TimerEvent: {}
+[21.615393] (-) TimerEvent: {}
+[21.716144] (-) TimerEvent: {}
+[21.816955] (-) TimerEvent: {}
+[21.917880] (-) TimerEvent: {}
+[22.018676] (-) TimerEvent: {}
+[22.119432] (-) TimerEvent: {}
+[22.220158] (-) TimerEvent: {}
+[22.320934] (-) TimerEvent: {}
+[22.421801] (-) TimerEvent: {}
+[22.522617] (-) TimerEvent: {}
+[22.623508] (-) TimerEvent: {}
+[22.724341] (-) TimerEvent: {}
+[22.825070] (-) TimerEvent: {}
+[22.925942] (-) TimerEvent: {}
+[23.026762] (-) TimerEvent: {}
+[23.127819] (-) TimerEvent: {}
+[23.229062] (-) TimerEvent: {}
+[23.330107] (-) TimerEvent: {}
+[23.430918] (-) TimerEvent: {}
+[23.531722] (-) TimerEvent: {}
+[23.632440] (-) TimerEvent: {}
+[23.733210] (-) TimerEvent: {}
+[23.834006] (-) TimerEvent: {}
+[23.934854] (-) TimerEvent: {}
+[24.035654] (-) TimerEvent: {}
+[24.136406] (-) TimerEvent: {}
+[24.237187] (-) TimerEvent: {}
+[24.337972] (-) TimerEvent: {}
+[24.438754] (-) TimerEvent: {}
+[24.539608] (-) TimerEvent: {}
+[24.640373] (-) TimerEvent: {}
+[24.741149] (-) TimerEvent: {}
+[24.841918] (-) TimerEvent: {}
+[24.942746] (-) TimerEvent: {}
+[25.043553] (-) TimerEvent: {}
+[25.144397] (-) TimerEvent: {}
+[25.245211] (-) TimerEvent: {}
+[25.346029] (-) TimerEvent: {}
+[25.450983] (-) TimerEvent: {}
+[25.552395] (-) TimerEvent: {}
+[25.653381] (-) TimerEvent: {}
+[25.754201] (-) TimerEvent: {}
+[25.855025] (-) TimerEvent: {}
+[25.955773] (-) TimerEvent: {}
+[26.056565] (-) TimerEvent: {}
+[26.157374] (-) TimerEvent: {}
+[26.258138] (-) TimerEvent: {}
+[26.358919] (-) TimerEvent: {}
+[26.459707] (-) TimerEvent: {}
+[26.560418] (-) TimerEvent: {}
+[26.661158] (-) TimerEvent: {}
+[26.761985] (-) TimerEvent: {}
+[26.862836] (-) TimerEvent: {}
+[26.963785] (-) TimerEvent: {}
+[27.064560] (-) TimerEvent: {}
+[27.165473] (-) TimerEvent: {}
+[27.266711] (-) TimerEvent: {}
+[27.367433] (-) TimerEvent: {}
+[27.468225] (-) TimerEvent: {}
+[27.569077] (-) TimerEvent: {}
+[27.670014] (-) TimerEvent: {}
+[27.770917] (-) TimerEvent: {}
+[27.871748] (-) TimerEvent: {}
+[27.972596] (-) TimerEvent: {}
+[28.073441] (-) TimerEvent: {}
+[28.174360] (-) TimerEvent: {}
+[28.275409] (-) TimerEvent: {}
+[28.376139] (-) TimerEvent: {}
+[28.477109] (-) TimerEvent: {}
+[28.579001] (-) TimerEvent: {}
+[28.680179] (-) TimerEvent: {}
+[28.780950] (-) TimerEvent: {}
+[28.881739] (-) TimerEvent: {}
+[28.982513] (-) TimerEvent: {}
+[29.083524] (-) TimerEvent: {}
+[29.184520] (-) TimerEvent: {}
+[29.285377] (-) TimerEvent: {}
+[29.386117] (-) TimerEvent: {}
+[29.486904] (-) TimerEvent: {}
+[29.587694] (-) TimerEvent: {}
+[29.688503] (-) TimerEvent: {}
+[29.789313] (-) TimerEvent: {}
+[29.890061] (-) TimerEvent: {}
+[29.990866] (-) TimerEvent: {}
+[30.091597] (-) TimerEvent: {}
+[30.192343] (-) TimerEvent: {}
+[30.293004] (-) TimerEvent: {}
+[30.393977] (-) TimerEvent: {}
+[30.495171] (-) TimerEvent: {}
+[30.596067] (-) TimerEvent: {}
+[30.696895] (-) TimerEvent: {}
+[30.797720] (-) TimerEvent: {}
+[30.898565] (-) TimerEvent: {}
+[30.999408] (-) TimerEvent: {}
+[31.100171] (-) TimerEvent: {}
+[31.201109] (-) TimerEvent: {}
+[31.302305] (-) TimerEvent: {}
+[31.403513] (-) TimerEvent: {}
+[31.504534] (-) TimerEvent: {}
+[31.605204] (-) TimerEvent: {}
+[31.706036] (-) TimerEvent: {}
+[31.806903] (-) TimerEvent: {}
+[31.907824] (-) TimerEvent: {}
+[32.008693] (-) TimerEvent: {}
+[32.109629] (-) TimerEvent: {}
+[32.210891] (-) TimerEvent: {}
+[32.311688] (-) TimerEvent: {}
+[32.412451] (-) TimerEvent: {}
+[32.513291] (-) TimerEvent: {}
+[32.614193] (-) TimerEvent: {}
+[32.714975] (-) TimerEvent: {}
+[32.815793] (-) TimerEvent: {}
+[32.916600] (-) TimerEvent: {}
+[33.018449] (-) TimerEvent: {}
+[33.119548] (-) TimerEvent: {}
+[33.220632] (-) TimerEvent: {}
+[33.322036] (-) TimerEvent: {}
+[33.423363] (-) TimerEvent: {}
+[33.525724] (-) TimerEvent: {}
+[33.627206] (-) TimerEvent: {}
+[33.728011] (-) TimerEvent: {}
+[33.829021] (-) TimerEvent: {}
+[33.930128] (-) TimerEvent: {}
+[34.031139] (-) TimerEvent: {}
+[34.132082] (-) TimerEvent: {}
+[34.232916] (-) TimerEvent: {}
+[34.334018] (-) TimerEvent: {}
+[34.434963] (-) TimerEvent: {}
+[34.535910] (-) TimerEvent: {}
+[34.637002] (-) TimerEvent: {}
+[34.738317] (-) TimerEvent: {}
+[34.839420] (-) TimerEvent: {}
+[34.940192] (-) TimerEvent: {}
+[35.040997] (-) TimerEvent: {}
+[35.141910] (-) TimerEvent: {}
+[35.242723] (-) TimerEvent: {}
+[35.343568] (-) TimerEvent: {}
+[35.448656] (-) TimerEvent: {}
+[35.549510] (-) TimerEvent: {}
+[35.650418] (-) TimerEvent: {}
+[35.751297] (-) TimerEvent: {}
+[35.852026] (-) TimerEvent: {}
+[35.952846] (-) TimerEvent: {}
+[36.053652] (-) TimerEvent: {}
+[36.154428] (-) TimerEvent: {}
+[36.255219] (-) TimerEvent: {}
+[36.356001] (-) TimerEvent: {}
+[36.456825] (-) TimerEvent: {}
+[36.557854] (-) TimerEvent: {}
+[36.658893] (-) TimerEvent: {}
+[36.759835] (-) TimerEvent: {}
+[36.862428] (-) TimerEvent: {}
+[36.963341] (-) TimerEvent: {}
+[37.064219] (-) TimerEvent: {}
+[37.165384] (-) TimerEvent: {}
+[37.266706] (-) TimerEvent: {}
+[37.368547] (-) TimerEvent: {}
+[37.469401] (-) TimerEvent: {}
+[37.570140] (-) TimerEvent: {}
+[37.670887] (-) TimerEvent: {}
+[37.771721] (-) TimerEvent: {}
+[37.872611] (-) TimerEvent: {}
+[37.973414] (-) TimerEvent: {}
+[38.074101] (-) TimerEvent: {}
+[38.174922] (-) TimerEvent: {}
+[38.275755] (-) TimerEvent: {}
+[38.376558] (-) TimerEvent: {}
+[38.477358] (-) TimerEvent: {}
+[38.578090] (-) TimerEvent: {}
+[38.678894] (-) TimerEvent: {}
+[38.779754] (-) TimerEvent: {}
+[38.880540] (-) TimerEvent: {}
+[38.981323] (-) TimerEvent: {}
+[39.082080] (-) TimerEvent: {}
+[39.182931] (-) TimerEvent: {}
+[39.283833] (-) TimerEvent: {}
+[39.384823] (-) TimerEvent: {}
+[39.485573] (-) TimerEvent: {}
+[39.586376] (-) TimerEvent: {}
+[39.687103] (-) TimerEvent: {}
+[39.787957] (-) TimerEvent: {}
+[39.888776] (-) TimerEvent: {}
+[39.989569] (-) TimerEvent: {}
+[40.090318] (-) TimerEvent: {}
+[40.191056] (-) TimerEvent: {}
+[40.291966] (-) TimerEvent: {}
+[40.393035] (-) TimerEvent: {}
+[40.687579] (-) TimerEvent: {}
+[40.788859] (-) TimerEvent: {}
+[40.889660] (-) TimerEvent: {}
+[40.990396] (-) TimerEvent: {}
+[41.091114] (-) TimerEvent: {}
+[41.191895] (-) TimerEvent: {}
+[41.292752] (-) TimerEvent: {}
+[41.393556] (-) TimerEvent: {}
+[41.494331] (-) TimerEvent: {}
+[41.595068] (-) TimerEvent: {}
+[41.695962] (-) TimerEvent: {}
+[41.796790] (-) TimerEvent: {}
+[41.897616] (-) TimerEvent: {}
+[41.998384] (-) TimerEvent: {}
+[42.099192] (-) TimerEvent: {}
+[42.200049] (-) TimerEvent: {}
+[42.300860] (-) TimerEvent: {}
+[42.401634] (-) TimerEvent: {}
+[42.502403] (-) TimerEvent: {}
+[42.603181] (-) TimerEvent: {}
+[42.703963] (-) TimerEvent: {}
+[42.804847] (-) TimerEvent: {}
+[43.180185] (-) TimerEvent: {}
+[43.291913] (-) TimerEvent: {}
+[43.392694] (-) TimerEvent: {}
+[43.501398] (-) TimerEvent: {}
+[43.602226] (-) TimerEvent: {}
+[43.703088] (-) TimerEvent: {}
+[43.804091] (-) TimerEvent: {}
+[43.904979] (-) TimerEvent: {}
+[44.005752] (-) TimerEvent: {}
+[44.106567] (-) TimerEvent: {}
+[44.207389] (-) TimerEvent: {}
+[44.308171] (-) TimerEvent: {}
+[44.409224] (-) TimerEvent: {}
+[44.510387] (-) TimerEvent: {}
+[44.611603] (-) TimerEvent: {}
+[44.712394] (-) TimerEvent: {}
+[44.813088] (-) TimerEvent: {}
+[44.913940] (-) TimerEvent: {}
+[45.014766] (-) TimerEvent: {}
+[45.115669] (-) TimerEvent: {}
+[45.216521] (-) TimerEvent: {}
+[45.317322] (-) TimerEvent: {}
+[45.745696] (-) TimerEvent: {}
+[45.846508] (-) TimerEvent: {}
+[45.947338] (-) TimerEvent: {}
+[46.048088] (-) TimerEvent: {}
+[46.148876] (-) TimerEvent: {}
+[46.249730] (-) TimerEvent: {}
+[46.350640] (-) TimerEvent: {}
+[46.451410] (-) TimerEvent: {}
+[46.552677] (-) TimerEvent: {}
+[46.653784] (-) TimerEvent: {}
+[46.755031] (-) TimerEvent: {}
+[46.856321] (-) TimerEvent: {}
+[46.957376] (-) TimerEvent: {}
+[47.058353] (-) TimerEvent: {}
+[47.159372] (-) TimerEvent: {}
+[47.260456] (-) TimerEvent: {}
+[47.362164] (-) TimerEvent: {}
+[47.463826] (-) TimerEvent: {}
+[47.565065] (-) TimerEvent: {}
+[47.666047] (-) TimerEvent: {}
+[47.767365] (-) TimerEvent: {}
+[47.868427] (-) TimerEvent: {}
+[47.969187] (-) TimerEvent: {}
+[48.070056] (-) TimerEvent: {}
+[48.170856] (-) TimerEvent: {}
+[48.271693] (-) TimerEvent: {}
+[48.372427] (-) TimerEvent: {}
+[48.473195] (-) TimerEvent: {}
+[48.574048] (-) TimerEvent: {}
+[48.674832] (-) TimerEvent: {}
+[48.775660] (-) TimerEvent: {}
+[48.876513] (-) TimerEvent: {}
+[48.977947] (-) TimerEvent: {}
+[49.079093] (-) TimerEvent: {}
+[49.180157] (-) TimerEvent: {}
+[49.281423] (-) TimerEvent: {}
+[49.382313] (-) TimerEvent: {}
+[49.483086] (-) TimerEvent: {}
+[49.584341] (-) TimerEvent: {}
+[49.685355] (-) TimerEvent: {}
+[49.786147] (-) TimerEvent: {}
+[49.887062] (-) TimerEvent: {}
+[49.988025] (-) TimerEvent: {}
+[50.089460] (-) TimerEvent: {}
+[50.196427] (motor) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable imu_get\x1b[0m\n'}
+[50.252556] (-) TimerEvent: {}
+[50.353456] (-) TimerEvent: {}
+[50.454220] (-) TimerEvent: {}
+[50.555320] (-) TimerEvent: {}
+[50.656377] (-) TimerEvent: {}
+[50.757123] (-) TimerEvent: {}
+[50.857927] (-) TimerEvent: {}
+[50.958980] (-) TimerEvent: {}
+[51.059895] (-) TimerEvent: {}
+[51.161181] (-) TimerEvent: {}
+[51.262177] (-) TimerEvent: {}
+[51.363475] (-) TimerEvent: {}
+[51.464537] (-) TimerEvent: {}
+[51.565412] (-) TimerEvent: {}
+[51.666288] (-) TimerEvent: {}
+[51.767182] (-) TimerEvent: {}
+[51.868177] (-) TimerEvent: {}
+[51.969220] (-) TimerEvent: {}
+[52.069891] (-) TimerEvent: {}
+[52.170854] (-) TimerEvent: {}
+[52.272553] (-) TimerEvent: {}
+[52.373427] (-) TimerEvent: {}
+[52.474291] (-) TimerEvent: {}
+[52.575039] (-) TimerEvent: {}
+[52.675841] (-) TimerEvent: {}
+[52.776622] (-) TimerEvent: {}
+[52.877421] (-) TimerEvent: {}
+[52.978356] (-) TimerEvent: {}
+[53.080897] (-) TimerEvent: {}
+[53.182463] (-) TimerEvent: {}
+[53.283315] (-) TimerEvent: {}
+[53.384038] (-) TimerEvent: {}
+[53.485000] (-) TimerEvent: {}
+[53.585959] (-) TimerEvent: {}
+[53.686825] (-) TimerEvent: {}
+[53.788073] (-) TimerEvent: {}
+[53.807117] (motor) StdoutLine: {'line': b'[100%] Built target imu_get\n'}
+[53.888411] (-) TimerEvent: {}
+[53.910662] (motor) CommandEnded: {'returncode': 0}
+[53.922292] (motor) JobProgress: {'identifier': 'motor', 'progress': 'install'}
+[53.990687] (motor) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/swpu/Desktop/Control-test/ROS2/build/motor'], 'cwd': '/home/swpu/Desktop/Control-test/ROS2/build/motor', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'swpu', 'SSH_CLIENT': '192.168.130.152 3618 22', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/swpu/.vscode-server/cli/servers/Stable-488a1f239235055e34e673291fb8d8c810886f81/server/extensions/git/dist/askpass.sh', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/home/swpu/.vscode-server/cli/servers/Stable-488a1f239235055e34e673291fb8d8c810886f81/server/bin/helpers/browser.sh', 'HOME': '/home/swpu', 'TERM_PROGRAM_VERSION': '1.102.3', 'VSCODE_IPC_HOOK_CLI': '/run/user/1002/vscode-ipc-7b4bbdd6-4924-475e-a729-2db34ebb18af.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/swpu/.vscode-server/cli/servers/Stable-488a1f239235055e34e673291fb8d8c810886f81/server/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/swpu/.vscode-server/cli/servers/Stable-488a1f239235055e34e673291fb8d8c810886f81/server/node', 'SSL_CERT_FILE': '/usr/lib/ssl/cert.pem', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1002/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/swpu/Desktop/Control-test/ROS2/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'swpu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '6', 'PATH': '/home/swpu/.vscode-server/cli/servers/Stable-488a1f239235055e34e673291fb8d8c810886f81/server/bin/remote-cli:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/swpu/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand', 'XDG_RUNTIME_DIR': '/run/user/1002', 'SSL_CERT_DIR': '/usr/lib/ssl/certs', 'VSCODE_INJECTION': '1', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1002/vscode-git-73ce82fb39.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/home/swpu/Desktop/Control-test/ROS2/install/motor:/home/swpu/Desktop/Control-test/ROS2/install/imu:/home/swpu/Desktop/Control-test/ROS2/install/carm:/opt/ros/jazzy', 'VSCODE_STABLE': '1', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'VSCODE_NONCE': '2aa69210-d0d0-482e-90ce-2badd555d14f', 'PWD': '/home/swpu/Desktop/Control-test/ROS2/build/motor', 'SSH_CONNECTION': '192.168.130.152 3618 192.168.130.31 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/swpu/Desktop/Control-test/ROS2/install/imu/lib/python3.12/site-packages:/home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/swpu/Desktop/Control-test/ROS2/install/motor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/swpu/Desktop/Control-test/ROS2/install/imu:/home/swpu/Desktop/Control-test/ROS2/install/carm:/opt/ros/jazzy'}), 'shell': False}
+[53.992264] (-) TimerEvent: {}
+[54.041400] (motor) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[54.050734] (motor) StdoutLine: {'line': b'-- Installing: /home/swpu/Desktop/Control-test/ROS2/install/motor/lib/motor/imu_get\n'}
+[54.090198] (motor) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/swpu/Desktop/Control-test/ROS2/install/motor/lib/motor/imu_get" to ""\n'}
+[54.092348] (-) TimerEvent: {}
+[54.097032] (motor) StdoutLine: {'line': b'-- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/ament_index/resource_index/package_run_dependencies/motor\n'}
+[54.099057] (motor) StdoutLine: {'line': b'-- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/ament_index/resource_index/parent_prefix_path/motor\n'}
+[54.111708] (motor) StdoutLine: {'line': b'-- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/environment/ament_prefix_path.sh\n'}
+[54.114066] (motor) StdoutLine: {'line': b'-- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/environment/ament_prefix_path.dsv\n'}
+[54.115318] (motor) StdoutLine: {'line': b'-- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/environment/path.sh\n'}
+[54.116444] (motor) StdoutLine: {'line': b'-- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/environment/path.dsv\n'}
+[54.117663] (motor) StdoutLine: {'line': b'-- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/local_setup.bash\n'}
+[54.118787] (motor) StdoutLine: {'line': b'-- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/local_setup.sh\n'}
+[54.119944] (motor) StdoutLine: {'line': b'-- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/local_setup.zsh\n'}
+[54.120914] (motor) StdoutLine: {'line': b'-- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/local_setup.dsv\n'}
+[54.121809] (motor) StdoutLine: {'line': b'-- Installing: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/package.dsv\n'}
+[54.125588] (motor) StdoutLine: {'line': b'-- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/ament_index/resource_index/packages/motor\n'}
+[54.127619] (motor) StdoutLine: {'line': b'-- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/cmake/motorConfig.cmake\n'}
+[54.128409] (motor) StdoutLine: {'line': b'-- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/cmake/motorConfig-version.cmake\n'}
+[54.133097] (motor) StdoutLine: {'line': b'-- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/package.xml\n'}
+[54.141593] (motor) CommandEnded: {'returncode': 0}
+[54.192858] (-) TimerEvent: {}
+[54.284719] (motor) JobEnded: {'identifier': 'motor', 'rc': 0}
+[54.296582] (-) TimerEvent: {}
+[54.298958] (-) EventReactorShutdown: {}

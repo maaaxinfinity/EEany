@@ -4,12 +4,12 @@ from loguru import logger
 import math
 
 # RealSense Color 内参矩阵 (1920x1080)
-intrinsics_matrix = np.array([[1.26717269e+03, 0.00000000e+00, 9.56173679e+02],
-                             [0.00000000e+00, 1.21763217e+03, 5.95422063e+02],
+intrinsics_matrix = np.array([[1.02270237e+03, 0.00000000e+00, 9.98744363e+02],
+                             [0.00000000e+00, 1.02660068e+03, 5.39934150e+02],
                              [0.00000000e+00, 0.00000000e+00, 1.00000000e+00]], dtype=np.float32)
 
 # 畸变系数
-distortion_coeffs = np.array([[0.27145625, -0.45892921, 0.02925994, -0.00150121, 0.57255435]], dtype=np.float32)
+distortion_coeffs = np.array([[0.15463824, -0.39018244, 0.00528446, 0.00863767, 0.38494542]], dtype=np.float32)
 
 world_corners = np.array([[0,0,0],
                               [540,0,0],

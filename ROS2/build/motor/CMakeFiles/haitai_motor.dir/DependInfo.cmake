@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/wx/Control-test/ROS2/src/motor/include/haitai_motor.cpp" "CMakeFiles/haitai_motor.dir/include/haitai_motor.cpp.o" "gcc" "CMakeFiles/haitai_motor.dir/include/haitai_motor.cpp.o.d"
+  "/home/swpu/Desktop/Control-test/ROS2/src/motor/include/haitai_motor.cpp" "CMakeFiles/haitai_motor.dir/include/haitai_motor.cpp.o" "gcc" "CMakeFiles/haitai_motor.dir/include/haitai_motor.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

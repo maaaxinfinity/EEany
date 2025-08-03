@@ -1,0 +1,22 @@
+[7.580s] Invoking command in '/home/swpu/Desktop/Control-test/ROS2/src/carm': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/swpu/Desktop/Control-test/ROS2/build/carm/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/carm build --build-base /home/swpu/Desktop/Control-test/ROS2/build/carm/build install --record /home/swpu/Desktop/Control-test/ROS2/build/carm/install.log --single-version-externally-managed install_data
+[9.505s] running egg_info
+[9.646s] writing ../../build/carm/carm.egg-info/PKG-INFO
+[9.649s] writing dependency_links to ../../build/carm/carm.egg-info/dependency_links.txt
+[9.652s] writing entry points to ../../build/carm/carm.egg-info/entry_points.txt
+[9.656s] writing requirements to ../../build/carm/carm.egg-info/requires.txt
+[9.657s] writing top-level names to ../../build/carm/carm.egg-info/top_level.txt
+[9.963s] reading manifest file '../../build/carm/carm.egg-info/SOURCES.txt'
+[9.967s] adding license file 'LICENSE'
+[9.972s] writing manifest file '../../build/carm/carm.egg-info/SOURCES.txt'
+[9.973s] running build
+[9.976s] running build_py
+[9.982s] running install
+[10.016s] running install_lib
+[10.185s] running install_data
+[10.187s] running install_egg_info
+[10.344s] removing '/home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm-0.0.0-py3.12.egg-info' (and everything under it)
+[10.351s] Copying ../../build/carm/carm.egg-info to /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm-0.0.0-py3.12.egg-info
+[10.363s] running install_scripts
+[11.556s] Installing carm_node script to /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/carm
+[11.564s] writing list of installed files to '/home/swpu/Desktop/Control-test/ROS2/build/carm/install.log'
+[11.862s] Invoked command in '/home/swpu/Desktop/Control-test/ROS2/src/carm' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/swpu/Desktop/Control-test/ROS2/build/carm/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/carm build --build-base /home/swpu/Desktop/Control-test/ROS2/build/carm/build install --record /home/swpu/Desktop/Control-test/ROS2/build/carm/install.log --single-version-externally-managed install_data

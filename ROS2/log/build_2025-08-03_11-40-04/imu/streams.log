@@ -1,0 +1,41 @@
+[8.297s] Invoking command in '/home/swpu/Desktop/Control-test/ROS2/src/imu': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/swpu/Desktop/Control-test/ROS2/build/imu/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/swpu/Desktop/Control-test/ROS2/install/imu/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/imu build --build-base /home/swpu/Desktop/Control-test/ROS2/build/imu/build install --record /home/swpu/Desktop/Control-test/ROS2/build/imu/install.log --single-version-externally-managed install_data
+[9.864s] running egg_info
+[9.866s] creating ../../build/imu/imu.egg-info
+[9.990s] writing ../../build/imu/imu.egg-info/PKG-INFO
+[9.992s] writing dependency_links to ../../build/imu/imu.egg-info/dependency_links.txt
+[9.994s] writing entry points to ../../build/imu/imu.egg-info/entry_points.txt
+[9.995s] writing requirements to ../../build/imu/imu.egg-info/requires.txt
+[9.996s] writing top-level names to ../../build/imu/imu.egg-info/top_level.txt
+[9.998s] writing manifest file '../../build/imu/imu.egg-info/SOURCES.txt'
+[10.285s] reading manifest file '../../build/imu/imu.egg-info/SOURCES.txt'
+[10.287s] writing manifest file '../../build/imu/imu.egg-info/SOURCES.txt'
+[10.290s] running build
+[10.291s] running build_py
+[10.292s] creating /home/swpu/Desktop/Control-test/ROS2/build/imu/build
+[10.293s] creating /home/swpu/Desktop/Control-test/ROS2/build/imu/build/lib
+[10.293s] creating /home/swpu/Desktop/Control-test/ROS2/build/imu/build/lib/imu
+[10.294s] copying imu/JY901S.py -> /home/swpu/Desktop/Control-test/ROS2/build/imu/build/lib/imu
+[10.294s] copying imu/odem.py -> /home/swpu/Desktop/Control-test/ROS2/build/imu/build/lib/imu
+[10.295s] copying imu/__init__.py -> /home/swpu/Desktop/Control-test/ROS2/build/imu/build/lib/imu
+[10.297s] running install
+[10.330s] running install_lib
+[10.513s] creating /home/swpu/Desktop/Control-test/ROS2/install/imu/lib/python3.12/site-packages/imu
+[10.517s] copying /home/swpu/Desktop/Control-test/ROS2/build/imu/build/lib/imu/JY901S.py -> /home/swpu/Desktop/Control-test/ROS2/install/imu/lib/python3.12/site-packages/imu
+[10.518s] copying /home/swpu/Desktop/Control-test/ROS2/build/imu/build/lib/imu/odem.py -> /home/swpu/Desktop/Control-test/ROS2/install/imu/lib/python3.12/site-packages/imu
+[10.523s] copying /home/swpu/Desktop/Control-test/ROS2/build/imu/build/lib/imu/__init__.py -> /home/swpu/Desktop/Control-test/ROS2/install/imu/lib/python3.12/site-packages/imu
+[10.525s] byte-compiling /home/swpu/Desktop/Control-test/ROS2/install/imu/lib/python3.12/site-packages/imu/JY901S.py to JY901S.cpython-312.pyc
+[10.534s] byte-compiling /home/swpu/Desktop/Control-test/ROS2/install/imu/lib/python3.12/site-packages/imu/odem.py to odem.cpython-312.pyc
+[10.535s] byte-compiling /home/swpu/Desktop/Control-test/ROS2/install/imu/lib/python3.12/site-packages/imu/__init__.py to __init__.cpython-312.pyc
+[10.541s] running install_data
+[10.542s] creating /home/swpu/Desktop/Control-test/ROS2/install/imu/share/ament_index
+[10.544s] creating /home/swpu/Desktop/Control-test/ROS2/install/imu/share/ament_index/resource_index
+[10.545s] creating /home/swpu/Desktop/Control-test/ROS2/install/imu/share/ament_index/resource_index/packages
+[10.547s] copying resource/imu -> /home/swpu/Desktop/Control-test/ROS2/install/imu/share/ament_index/resource_index/packages
+[10.547s] copying package.xml -> /home/swpu/Desktop/Control-test/ROS2/install/imu/share/imu
+[10.548s] running install_egg_info
+[10.692s] Copying ../../build/imu/imu.egg-info to /home/swpu/Desktop/Control-test/ROS2/install/imu/lib/python3.12/site-packages/imu-0.0.0-py3.12.egg-info
+[10.702s] running install_scripts
+[11.760s] Installing imu_node script to /home/swpu/Desktop/Control-test/ROS2/install/imu/lib/imu
+[11.761s] Installing odem_node script to /home/swpu/Desktop/Control-test/ROS2/install/imu/lib/imu
+[11.765s] writing list of installed files to '/home/swpu/Desktop/Control-test/ROS2/build/imu/install.log'
+[12.042s] Invoked command in '/home/swpu/Desktop/Control-test/ROS2/src/imu' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/swpu/Desktop/Control-test/ROS2/build/imu/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/swpu/Desktop/Control-test/ROS2/install/imu/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/imu build --build-base /home/swpu/Desktop/Control-test/ROS2/build/imu/build install --record /home/swpu/Desktop/Control-test/ROS2/build/imu/install.log --single-version-externally-managed install_data

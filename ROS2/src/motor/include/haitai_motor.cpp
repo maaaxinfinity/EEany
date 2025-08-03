@@ -84,6 +84,9 @@ bool HaitaiMotor::openSerial(const std::string& port, int baudrate)
         closeSerial();
     }
     
+
+
+
     // 打开串口设备
     serial_fd_ = ::open(port.c_str(), O_RDWR | O_NOCTTY | O_NDELAY);
     if (serial_fd_ == -1) {

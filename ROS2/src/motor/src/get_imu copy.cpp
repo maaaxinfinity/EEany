@@ -44,7 +44,7 @@ public:
         // pitch_kp = this->get_parameter("Pitch_PID_Kp").as_double();
 
 
-        this->declare_parameter<std::string>("motor_port", "/dev/ttyUSB0");
+        this->declare_parameter<std::string>("motor_port", "/dev/ttyS0");
         this->declare_parameter<double>("Yaw_PID_Kp", 100.0);
         this->declare_parameter<double>("Pitch_PID_Kp", 100.0);
         this->declare_parameter<double>("alpha_yaw", 0.5);
@@ -161,7 +161,7 @@ private:
     double kd_pitch{0.4};
 
     std::mutex mutex_;
-    std::string motor_port_="/dev/ttyUSB0";
+    std::string motor_port_="/dev/ttyS0";
     rclcpp::Subscription<geometry_msgs::msg::Twist>::SharedPtr cmd_vel_subscription_;
     std::optional<geometry_msgs::msg::Twist> cmd_vel_;
     

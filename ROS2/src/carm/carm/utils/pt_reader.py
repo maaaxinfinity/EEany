@@ -168,7 +168,7 @@ class RealSensePredictor:
             )
             
             # 显示图像
-            cv2.imshow('RealSense YOLO Prediction (PyTorch)', annotated_image)
+          #  cv2.imshow('RealSense YOLO Prediction (PyTorch)', annotated_image)
 
             # 返回conf最大结果的box坐标
             if results and len(results) > 0 and results[0].boxes is not None and len(results[0].boxes) > 0:

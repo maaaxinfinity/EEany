@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/wx/Control-test/ROS2/src/motor/src/get_imu.cpp" "CMakeFiles/imu_get.dir/src/get_imu.cpp.o" "gcc" "CMakeFiles/imu_get.dir/src/get_imu.cpp.o.d"
+  "/home/swpu/Desktop/Control-test/ROS2/src/motor/src/get_imu.cpp" "CMakeFiles/imu_get.dir/src/get_imu.cpp.o" "gcc" "CMakeFiles/imu_get.dir/src/get_imu.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

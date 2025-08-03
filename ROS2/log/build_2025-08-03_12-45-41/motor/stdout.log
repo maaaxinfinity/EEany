@@ -1,0 +1,24 @@
+[ 25%] [32mBuilding CXX object CMakeFiles/haitai_motor.dir/include/haitai_motor.cpp.o[0m
+[ 50%] [32m[1mLinking CXX static library libhaitai_motor.a[0m
+[ 50%] Built target haitai_motor
+[ 75%] [32mBuilding CXX object CMakeFiles/imu_get.dir/src/get_imu.cpp.o[0m
+[100%] [32m[1mLinking CXX executable imu_get[0m
+[100%] Built target imu_get
+-- Install configuration: ""
+-- Installing: /home/swpu/Desktop/Control-test/ROS2/install/motor/lib/motor/imu_get
+-- Set non-toolchain portion of runtime path of "/home/swpu/Desktop/Control-test/ROS2/install/motor/lib/motor/imu_get" to ""
+-- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/ament_index/resource_index/package_run_dependencies/motor
+-- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/ament_index/resource_index/parent_prefix_path/motor
+-- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/environment/ament_prefix_path.sh
+-- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/environment/path.sh
+-- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/environment/path.dsv
+-- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/local_setup.bash
+-- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/local_setup.sh
+-- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/local_setup.zsh
+-- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/local_setup.dsv
+-- Installing: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/package.dsv
+-- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/ament_index/resource_index/packages/motor
+-- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/cmake/motorConfig.cmake
+-- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/cmake/motorConfig-version.cmake
+-- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/package.xml

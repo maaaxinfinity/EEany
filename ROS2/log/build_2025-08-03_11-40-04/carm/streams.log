@@ -1,0 +1,108 @@
+[8.332s] Invoking command in '/home/swpu/Desktop/Control-test/ROS2/src/carm': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/swpu/Desktop/Control-test/ROS2/build/carm/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/carm build --build-base /home/swpu/Desktop/Control-test/ROS2/build/carm/build install --record /home/swpu/Desktop/Control-test/ROS2/build/carm/install.log --single-version-externally-managed install_data
+[9.822s] running egg_info
+[9.823s] creating ../../build/carm/carm.egg-info
+[9.930s] writing ../../build/carm/carm.egg-info/PKG-INFO
+[9.933s] writing dependency_links to ../../build/carm/carm.egg-info/dependency_links.txt
+[9.934s] writing entry points to ../../build/carm/carm.egg-info/entry_points.txt
+[9.934s] writing requirements to ../../build/carm/carm.egg-info/requires.txt
+[9.937s] writing top-level names to ../../build/carm/carm.egg-info/top_level.txt
+[9.937s] writing manifest file '../../build/carm/carm.egg-info/SOURCES.txt'
+[10.196s] reading manifest file '../../build/carm/carm.egg-info/SOURCES.txt'
+[10.199s] adding license file 'LICENSE'
+[10.202s] writing manifest file '../../build/carm/carm.egg-info/SOURCES.txt'
+[10.205s] running build
+[10.207s] running build_py
+[10.207s] creating /home/swpu/Desktop/Control-test/ROS2/build/carm/build
+[10.208s] creating /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib
+[10.209s] creating /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm
+[10.210s] copying carm/create_template.py -> /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm
+[10.214s] copying carm/simple_test.py -> /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm
+[10.216s] copying carm/main.py -> /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm
+[10.219s] copying carm/setup.py -> /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm
+[10.221s] copying carm/test_contour_debug.py -> /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm
+[10.225s] copying carm/test_polygon.py -> /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm
+[10.227s] copying carm/__init__.py -> /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm
+[10.228s] copying carm/main copy.py -> /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm
+[10.231s] creating /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm/utils
+[10.233s] copying carm/utils/warp.py -> /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm/utils
+[10.236s] copying carm/utils/maxAera_select.py -> /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm/utils
+[10.238s] copying carm/utils/Polygon.py -> /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm/utils
+[10.239s] copying carm/utils/Black_dected.py -> /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm/utils
+[10.241s] copying carm/utils/minAera_filter.py -> /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm/utils
+[10.242s] copying carm/utils/matrixTools.py -> /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm/utils
+[10.243s] copying carm/utils/motor.py -> /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm/utils
+[10.244s] copying carm/utils/complexity.py -> /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm/utils
+[10.245s] copying carm/utils/lbvs.py -> /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm/utils
+[10.246s] copying carm/utils/pt_reader.py -> /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm/utils
+[10.247s] copying carm/utils/__init__.py -> /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm/utils
+[10.248s] copying carm/utils/kalman_filter.py -> /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm/utils
+[10.252s] creating /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm/srcipts
+[10.253s] copying carm/srcipts/realsense_test.py -> /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm/srcipts
+[10.253s] copying carm/srcipts/__init__.py -> /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm/srcipts
+[10.256s] copying carm/srcipts/test_matrix_tools.py -> /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm/srcipts
+[10.257s] copying carm/srcipts/chep.py -> /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm/srcipts
+[10.257s] running install
+[10.286s] running install_lib
+[10.431s] creating /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm
+[10.433s] copying /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm/create_template.py -> /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm
+[10.436s] copying /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm/simple_test.py -> /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm
+[10.438s] copying /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm/main.py -> /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm
+[10.440s] copying /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm/setup.py -> /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm
+[10.442s] creating /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/utils
+[10.445s] copying /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm/utils/warp.py -> /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/utils
+[10.446s] copying /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm/utils/maxAera_select.py -> /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/utils
+[10.449s] copying /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm/utils/Polygon.py -> /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/utils
+[10.451s] copying /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm/utils/Black_dected.py -> /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/utils
+[10.453s] copying /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm/utils/minAera_filter.py -> /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/utils
+[10.456s] copying /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm/utils/matrixTools.py -> /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/utils
+[10.458s] copying /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm/utils/motor.py -> /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/utils
+[10.459s] copying /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm/utils/complexity.py -> /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/utils
+[10.460s] copying /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm/utils/lbvs.py -> /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/utils
+[10.460s] copying /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm/utils/pt_reader.py -> /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/utils
+[10.462s] copying /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm/utils/__init__.py -> /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/utils
+[10.464s] copying /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm/utils/kalman_filter.py -> /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/utils
+[10.467s] copying /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm/test_contour_debug.py -> /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm
+[10.468s] copying /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm/test_polygon.py -> /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm
+[10.469s] copying /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm/__init__.py -> /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm
+[10.470s] creating /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/srcipts
+[10.474s] copying /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm/srcipts/realsense_test.py -> /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/srcipts
+[10.477s] copying /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm/srcipts/__init__.py -> /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/srcipts
+[10.478s] copying /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm/srcipts/test_matrix_tools.py -> /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/srcipts
+[10.478s] copying /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm/srcipts/chep.py -> /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/srcipts
+[10.479s] copying /home/swpu/Desktop/Control-test/ROS2/build/carm/build/lib/carm/main copy.py -> /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm
+[10.480s] byte-compiling /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/create_template.py to create_template.cpython-312.pyc
+[10.481s] byte-compiling /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/simple_test.py to simple_test.cpython-312.pyc
+[10.483s] byte-compiling /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/main.py to main.cpython-312.pyc
+[10.486s] byte-compiling /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/setup.py to setup.cpython-312.pyc
+[10.487s] byte-compiling /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/utils/warp.py to warp.cpython-312.pyc
+[10.492s] byte-compiling /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/utils/maxAera_select.py to maxAera_select.cpython-312.pyc
+[10.496s] byte-compiling /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/utils/Polygon.py to Polygon.cpython-312.pyc
+[10.509s] byte-compiling /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/utils/Black_dected.py to Black_dected.cpython-312.pyc
+[10.510s] byte-compiling /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/utils/minAera_filter.py to minAera_filter.cpython-312.pyc
+[10.519s] byte-compiling /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/utils/matrixTools.py to matrixTools.cpython-312.pyc
+[10.525s] byte-compiling /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/utils/motor.py to motor.cpython-312.pyc
+[10.532s] byte-compiling /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/utils/complexity.py to complexity.cpython-312.pyc
+[10.552s] byte-compiling /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/utils/lbvs.py to lbvs.cpython-312.pyc
+[10.570s] byte-compiling /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/utils/pt_reader.py to pt_reader.cpython-312.pyc
+[10.575s] byte-compiling /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/utils/__init__.py to __init__.cpython-312.pyc
+[10.576s] byte-compiling /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/utils/kalman_filter.py to kalman_filter.cpython-312.pyc
+[10.586s] byte-compiling /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/test_contour_debug.py to test_contour_debug.cpython-312.pyc
+[10.593s] byte-compiling /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/test_polygon.py to test_polygon.cpython-312.pyc
+[10.594s] byte-compiling /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/__init__.py to __init__.cpython-312.pyc
+[10.597s] byte-compiling /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/srcipts/realsense_test.py to realsense_test.cpython-312.pyc
+[10.597s] byte-compiling /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/srcipts/__init__.py to __init__.cpython-312.pyc
+[10.598s] byte-compiling /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/srcipts/test_matrix_tools.py to test_matrix_tools.cpython-312.pyc
+[10.599s] byte-compiling /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/srcipts/chep.py to chep.cpython-312.pyc
+[10.605s] byte-compiling /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm/main copy.py to main copy.cpython-312.pyc
+[10.611s] running install_data
+[10.612s] creating /home/swpu/Desktop/Control-test/ROS2/install/carm/share/ament_index
+[10.613s] creating /home/swpu/Desktop/Control-test/ROS2/install/carm/share/ament_index/resource_index
+[10.616s] creating /home/swpu/Desktop/Control-test/ROS2/install/carm/share/ament_index/resource_index/packages
+[10.617s] copying resource/carm -> /home/swpu/Desktop/Control-test/ROS2/install/carm/share/ament_index/resource_index/packages
+[10.617s] copying package.xml -> /home/swpu/Desktop/Control-test/ROS2/install/carm/share/carm
+[10.618s] running install_egg_info
+[10.766s] Copying ../../build/carm/carm.egg-info to /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages/carm-0.0.0-py3.12.egg-info
+[10.774s] running install_scripts
+[11.849s] Installing carm_node script to /home/swpu/Desktop/Control-test/ROS2/install/carm/lib/carm
+[11.862s] writing list of installed files to '/home/swpu/Desktop/Control-test/ROS2/build/carm/install.log'
+[12.179s] Invoked command in '/home/swpu/Desktop/Control-test/ROS2/src/carm' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/swpu/Desktop/Control-test/ROS2/build/carm/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/carm build --build-base /home/swpu/Desktop/Control-test/ROS2/build/carm/build install --record /home/swpu/Desktop/Control-test/ROS2/build/carm/install.log --single-version-externally-managed install_data

@@ -116,7 +116,7 @@ class VisualServoingNode(Node):
                 if rectangle_corners is not None:
                     contour_image, rectangle_corners, center_point = draw_corners(contour_image, rectangle_corners)
                     # 将中心点转换到世界坐标系
-                    feature_3d_world = np.array([270, 180, 0])
+                    feature_3d_world = np.array([135, 85, 0])
                     
                     # 计算位姿和平移向量
                     try:
@@ -177,7 +177,7 @@ class VisualServoingNode(Node):
                             # cv2.putText(pose_visualization, f"Error: ({error[0]:.4f}, {error[1]:.4f})", 
                             #         (10, 90), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (255, 255, 255), 2)
                             
-                            cv2.imshow('Pose Visualization', pose_visualization)
+                          #  cv2.imshow('Pose Visualization', pose_visualization)
                             cv2.waitKey(1)
                             
                     except Exception as e:

@@ -1,0 +1,38 @@
+[2.404s] Invoking command in '/home/swpu/Desktop/Control-test/ROS2/build/motor': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/swpu/Desktop/Control-test/ROS2/install/imu:/home/swpu/Desktop/Control-test/ROS2/install/carm:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/swpu/Desktop/Control-test/ROS2/build/motor -- -j4 -l4
+[3.015s] [ 25%] [32mBuilding CXX object CMakeFiles/haitai_motor.dir/include/haitai_motor.cpp.o[0m
+[7.056s] [01m[K/home/swpu/Desktop/Control-test/ROS2/src/motor/include/haitai_motor.cpp:[m[K In member function ‘[01m[Kstd::vector<unsigned char> HaitaiMotor::[01;32m[KsendAndReceive[m[K(uint8_t, const std::vector<unsigned char>&, int)[m[K’:
+[7.057s] [01m[K/home/swpu/Desktop/Control-test/ROS2/src/motor/include/haitai_motor.cpp:277:13:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kseq[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[7.058s]   277 |     uint8_t [01;35m[Kseq[m[K = response[1];
+[7.058s]       |             [01;35m[K^~~[m[K
+[7.064s] [01m[K/home/swpu/Desktop/Control-test/ROS2/src/motor/include/haitai_motor.cpp:293:14:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kcrc_received[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[7.065s]   293 |     uint16_t [01;35m[Kcrc_received[m[K = response[data_end] | (response[data_end + 1] << 8);
+[7.065s]       |              [01;35m[K^~~~~~~~~~~~[m[K
+[7.068s] [01m[K/home/swpu/Desktop/Control-test/ROS2/src/motor/include/haitai_motor.cpp:294:14:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kcrc_calculated[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[7.069s]   294 |     uint16_t [01;35m[Kcrc_calculated[m[K = calculateCRC16(std::vector<uint8_t>(response.begin(), response.begin() + data_end));
+[7.070s]       |              [01;35m[K^~~~~~~~~~~~~~[m[K
+[10.171s] [ 50%] [32m[1mLinking CXX static library libhaitai_motor.a[0m
+[10.465s] [ 50%] Built target haitai_motor
+[10.681s] [ 75%] [32mBuilding CXX object CMakeFiles/imu_get.dir/src/get_imu.cpp.o[0m
+[50.149s] [100%] [32m[1mLinking CXX executable imu_get[0m
+[53.714s] [100%] Built target imu_get
+[53.820s] Invoked command in '/home/swpu/Desktop/Control-test/ROS2/build/motor' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/swpu/Desktop/Control-test/ROS2/install/imu:/home/swpu/Desktop/Control-test/ROS2/install/carm:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/swpu/Desktop/Control-test/ROS2/build/motor -- -j4 -l4
+[53.898s] Invoking command in '/home/swpu/Desktop/Control-test/ROS2/build/motor': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/swpu/Desktop/Control-test/ROS2/install/imu:/home/swpu/Desktop/Control-test/ROS2/install/carm:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/swpu/Desktop/Control-test/ROS2/build/motor
+[53.948s] -- Install configuration: ""
+[53.958s] -- Installing: /home/swpu/Desktop/Control-test/ROS2/install/motor/lib/motor/imu_get
+[53.997s] -- Set non-toolchain portion of runtime path of "/home/swpu/Desktop/Control-test/ROS2/install/motor/lib/motor/imu_get" to ""
+[54.004s] -- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/ament_index/resource_index/package_run_dependencies/motor
+[54.006s] -- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/ament_index/resource_index/parent_prefix_path/motor
+[54.019s] -- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/environment/ament_prefix_path.sh
+[54.021s] -- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/environment/ament_prefix_path.dsv
+[54.022s] -- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/environment/path.sh
+[54.023s] -- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/environment/path.dsv
+[54.025s] -- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/local_setup.bash
+[54.026s] -- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/local_setup.sh
+[54.027s] -- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/local_setup.zsh
+[54.028s] -- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/local_setup.dsv
+[54.029s] -- Installing: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/package.dsv
+[54.032s] -- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/ament_index/resource_index/packages/motor
+[54.034s] -- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/cmake/motorConfig.cmake
+[54.035s] -- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/cmake/motorConfig-version.cmake
+[54.040s] -- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/package.xml
+[54.050s] Invoked command in '/home/swpu/Desktop/Control-test/ROS2/build/motor' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/swpu/Desktop/Control-test/ROS2/install/imu:/home/swpu/Desktop/Control-test/ROS2/install/carm:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/swpu/Desktop/Control-test/ROS2/build/motor

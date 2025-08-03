@@ -1,0 +1,240 @@
+[3.011s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[3.012s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0xffff921c9190>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffff92bce780>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffff92bce780>>)
+[3.223s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[3.224s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[3.224s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[3.225s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[3.225s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[3.225s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[3.225s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/swpu/Desktop/Control-test/ROS2'
+[3.226s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[3.226s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[3.227s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[3.227s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[3.227s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[3.228s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[3.228s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[3.228s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[3.228s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[3.412s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[3.412s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[3.412s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[3.413s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[3.413s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[3.414s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[3.414s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[3.415s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[3.416s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[3.417s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[3.417s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[3.418s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[3.419s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[3.419s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[3.420s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[3.421s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[3.421s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[3.422s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[3.422s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[3.422s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[3.423s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[3.423s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[3.423s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[3.424s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[3.424s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[3.425s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[3.425s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[3.425s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[3.426s] Level 1:colcon.colcon_core.package_identification:_identify(src/carm) by extensions ['ignore', 'ignore_ament_install']
+[3.427s] Level 1:colcon.colcon_core.package_identification:_identify(src/carm) by extension 'ignore'
+[3.427s] Level 1:colcon.colcon_core.package_identification:_identify(src/carm) by extension 'ignore_ament_install'
+[3.428s] Level 1:colcon.colcon_core.package_identification:_identify(src/carm) by extensions ['colcon_pkg']
+[3.428s] Level 1:colcon.colcon_core.package_identification:_identify(src/carm) by extension 'colcon_pkg'
+[3.428s] Level 1:colcon.colcon_core.package_identification:_identify(src/carm) by extensions ['colcon_meta']
+[3.428s] Level 1:colcon.colcon_core.package_identification:_identify(src/carm) by extension 'colcon_meta'
+[3.429s] Level 1:colcon.colcon_core.package_identification:_identify(src/carm) by extensions ['ros']
+[3.429s] Level 1:colcon.colcon_core.package_identification:_identify(src/carm) by extension 'ros'
+[3.453s] DEBUG:colcon.colcon_core.package_identification:Package 'src/carm' with type 'ros.ament_python' and name 'carm'
+[3.454s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu) by extensions ['ignore', 'ignore_ament_install']
+[3.454s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu) by extension 'ignore'
+[3.455s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu) by extension 'ignore_ament_install'
+[3.455s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu) by extensions ['colcon_pkg']
+[3.456s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu) by extension 'colcon_pkg'
+[3.456s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu) by extensions ['colcon_meta']
+[3.456s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu) by extension 'colcon_meta'
+[3.457s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu) by extensions ['ros']
+[3.457s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu) by extension 'ros'
+[3.461s] DEBUG:colcon.colcon_core.package_identification:Package 'src/imu' with type 'ros.ament_python' and name 'imu'
+[3.462s] Level 1:colcon.colcon_core.package_identification:_identify(src/motor) by extensions ['ignore', 'ignore_ament_install']
+[3.463s] Level 1:colcon.colcon_core.package_identification:_identify(src/motor) by extension 'ignore'
+[3.463s] Level 1:colcon.colcon_core.package_identification:_identify(src/motor) by extension 'ignore_ament_install'
+[3.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/motor) by extensions ['colcon_pkg']
+[3.465s] Level 1:colcon.colcon_core.package_identification:_identify(src/motor) by extension 'colcon_pkg'
+[3.465s] Level 1:colcon.colcon_core.package_identification:_identify(src/motor) by extensions ['colcon_meta']
+[3.465s] Level 1:colcon.colcon_core.package_identification:_identify(src/motor) by extension 'colcon_meta'
+[3.466s] Level 1:colcon.colcon_core.package_identification:_identify(src/motor) by extensions ['ros']
+[3.466s] Level 1:colcon.colcon_core.package_identification:_identify(src/motor) by extension 'ros'
+[3.470s] DEBUG:colcon.colcon_core.package_identification:Package 'src/motor' with type 'ros.ament_cmake' and name 'motor'
+[3.470s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[3.471s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[3.471s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[3.471s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[3.471s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[3.607s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[3.607s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[3.635s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 285 installed packages in /opt/ros/jazzy
+[3.640s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[4.094s] Level 5:colcon.colcon_core.verb:set package 'carm' build argument 'cmake_args' from command line to 'None'
+[4.095s] Level 5:colcon.colcon_core.verb:set package 'carm' build argument 'cmake_target' from command line to 'None'
+[4.095s] Level 5:colcon.colcon_core.verb:set package 'carm' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[4.095s] Level 5:colcon.colcon_core.verb:set package 'carm' build argument 'cmake_clean_cache' from command line to 'False'
+[4.095s] Level 5:colcon.colcon_core.verb:set package 'carm' build argument 'cmake_clean_first' from command line to 'False'
+[4.095s] Level 5:colcon.colcon_core.verb:set package 'carm' build argument 'cmake_force_configure' from command line to 'False'
+[4.095s] Level 5:colcon.colcon_core.verb:set package 'carm' build argument 'ament_cmake_args' from command line to 'None'
+[4.095s] Level 5:colcon.colcon_core.verb:set package 'carm' build argument 'catkin_cmake_args' from command line to 'None'
+[4.095s] Level 5:colcon.colcon_core.verb:set package 'carm' build argument 'catkin_skip_building_tests' from command line to 'False'
+[4.095s] DEBUG:colcon.colcon_core.verb:Building package 'carm' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/swpu/Desktop/Control-test/ROS2/build/carm', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/swpu/Desktop/Control-test/ROS2/install/carm', 'merge_install': False, 'path': '/home/swpu/Desktop/Control-test/ROS2/src/carm', 'symlink_install': False, 'test_result_base': None}
+[4.097s] Level 5:colcon.colcon_core.verb:set package 'imu' build argument 'cmake_args' from command line to 'None'
+[4.097s] Level 5:colcon.colcon_core.verb:set package 'imu' build argument 'cmake_target' from command line to 'None'
+[4.097s] Level 5:colcon.colcon_core.verb:set package 'imu' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[4.097s] Level 5:colcon.colcon_core.verb:set package 'imu' build argument 'cmake_clean_cache' from command line to 'False'
+[4.097s] Level 5:colcon.colcon_core.verb:set package 'imu' build argument 'cmake_clean_first' from command line to 'False'
+[4.097s] Level 5:colcon.colcon_core.verb:set package 'imu' build argument 'cmake_force_configure' from command line to 'False'
+[4.098s] Level 5:colcon.colcon_core.verb:set package 'imu' build argument 'ament_cmake_args' from command line to 'None'
+[4.098s] Level 5:colcon.colcon_core.verb:set package 'imu' build argument 'catkin_cmake_args' from command line to 'None'
+[4.098s] Level 5:colcon.colcon_core.verb:set package 'imu' build argument 'catkin_skip_building_tests' from command line to 'False'
+[4.098s] DEBUG:colcon.colcon_core.verb:Building package 'imu' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/swpu/Desktop/Control-test/ROS2/build/imu', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/swpu/Desktop/Control-test/ROS2/install/imu', 'merge_install': False, 'path': '/home/swpu/Desktop/Control-test/ROS2/src/imu', 'symlink_install': False, 'test_result_base': None}
+[4.099s] Level 5:colcon.colcon_core.verb:set package 'motor' build argument 'cmake_args' from command line to 'None'
+[4.099s] Level 5:colcon.colcon_core.verb:set package 'motor' build argument 'cmake_target' from command line to 'None'
+[4.099s] Level 5:colcon.colcon_core.verb:set package 'motor' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[4.100s] Level 5:colcon.colcon_core.verb:set package 'motor' build argument 'cmake_clean_cache' from command line to 'False'
+[4.100s] Level 5:colcon.colcon_core.verb:set package 'motor' build argument 'cmake_clean_first' from command line to 'False'
+[4.100s] Level 5:colcon.colcon_core.verb:set package 'motor' build argument 'cmake_force_configure' from command line to 'False'
+[4.100s] Level 5:colcon.colcon_core.verb:set package 'motor' build argument 'ament_cmake_args' from command line to 'None'
+[4.100s] Level 5:colcon.colcon_core.verb:set package 'motor' build argument 'catkin_cmake_args' from command line to 'None'
+[4.100s] Level 5:colcon.colcon_core.verb:set package 'motor' build argument 'catkin_skip_building_tests' from command line to 'False'
+[4.100s] DEBUG:colcon.colcon_core.verb:Building package 'motor' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/swpu/Desktop/Control-test/ROS2/build/motor', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/swpu/Desktop/Control-test/ROS2/install/motor', 'merge_install': False, 'path': '/home/swpu/Desktop/Control-test/ROS2/src/motor', 'symlink_install': False, 'test_result_base': None}
+[4.101s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[4.104s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[4.105s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/swpu/Desktop/Control-test/ROS2/src/carm' with build type 'ament_python'
+[4.105s] Level 1:colcon.colcon_core.shell:create_environment_hook('carm', 'ament_prefix_path')
+[4.127s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[4.129s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/swpu/Desktop/Control-test/ROS2/install/carm/share/carm/hook/ament_prefix_path.ps1'
+[4.132s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/swpu/Desktop/Control-test/ROS2/install/carm/share/carm/hook/ament_prefix_path.dsv'
+[4.135s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/swpu/Desktop/Control-test/ROS2/install/carm/share/carm/hook/ament_prefix_path.sh'
+[4.139s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.139s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.157s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/swpu/Desktop/Control-test/ROS2/src/imu' with build type 'ament_python'
+[4.157s] Level 1:colcon.colcon_core.shell:create_environment_hook('imu', 'ament_prefix_path')
+[4.158s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/swpu/Desktop/Control-test/ROS2/install/imu/share/imu/hook/ament_prefix_path.ps1'
+[4.161s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/swpu/Desktop/Control-test/ROS2/install/imu/share/imu/hook/ament_prefix_path.dsv'
+[4.164s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/swpu/Desktop/Control-test/ROS2/install/imu/share/imu/hook/ament_prefix_path.sh'
+[4.167s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.168s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.185s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/swpu/Desktop/Control-test/ROS2/src/motor' with build type 'ament_cmake'
+[4.186s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/swpu/Desktop/Control-test/ROS2/src/motor'
+[4.187s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.187s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[5.246s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/swpu/Desktop/Control-test/ROS2/src/carm'
+[5.246s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[5.247s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[6.232s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/swpu/Desktop/Control-test/ROS2/src/imu'
+[6.233s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[6.233s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[6.268s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/swpu/Desktop/Control-test/ROS2/build/motor': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/swpu/Desktop/Control-test/ROS2/build/motor -- -j4 -l4
+[7.594s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/swpu/Desktop/Control-test/ROS2/build/motor' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/swpu/Desktop/Control-test/ROS2/build/motor -- -j4 -l4
+[7.673s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/swpu/Desktop/Control-test/ROS2/build/motor': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/swpu/Desktop/Control-test/ROS2/build/motor
+[7.782s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(motor)
+[7.797s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/swpu/Desktop/Control-test/ROS2/build/motor' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/swpu/Desktop/Control-test/ROS2/build/motor
+[7.809s] Level 1:colcon.colcon_core.environment:checking '/home/swpu/Desktop/Control-test/ROS2/install/motor' for CMake module files
+[7.813s] Level 1:colcon.colcon_core.environment:checking '/home/swpu/Desktop/Control-test/ROS2/install/motor' for CMake config files
+[7.816s] Level 1:colcon.colcon_core.shell:create_environment_hook('motor', 'cmake_prefix_path')
+[7.818s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/hook/cmake_prefix_path.ps1'
+[7.821s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/hook/cmake_prefix_path.dsv'
+[7.824s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/hook/cmake_prefix_path.sh'
+[7.830s] Level 1:colcon.colcon_core.environment:checking '/home/swpu/Desktop/Control-test/ROS2/install/motor/lib'
+[7.831s] Level 1:colcon.colcon_core.environment:checking '/home/swpu/Desktop/Control-test/ROS2/install/motor/bin'
+[7.832s] Level 1:colcon.colcon_core.environment:checking '/home/swpu/Desktop/Control-test/ROS2/install/motor/lib/pkgconfig/motor.pc'
+[7.833s] Level 1:colcon.colcon_core.environment:checking '/home/swpu/Desktop/Control-test/ROS2/install/motor/lib/python3.12/site-packages'
+[7.834s] Level 1:colcon.colcon_core.environment:checking '/home/swpu/Desktop/Control-test/ROS2/install/motor/bin'
+[7.836s] INFO:colcon.colcon_core.shell:Creating package script '/home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/package.ps1'
+[7.841s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/package.dsv'
+[7.846s] INFO:colcon.colcon_core.shell:Creating package script '/home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/package.sh'
+[7.851s] INFO:colcon.colcon_core.shell:Creating package script '/home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/package.bash'
+[7.855s] INFO:colcon.colcon_core.shell:Creating package script '/home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/package.zsh'
+[7.861s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/swpu/Desktop/Control-test/ROS2/install/motor/share/colcon-core/packages/motor)
+[7.865s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(motor)
+[7.867s] Level 1:colcon.colcon_core.environment:checking '/home/swpu/Desktop/Control-test/ROS2/install/motor' for CMake module files
+[7.871s] Level 1:colcon.colcon_core.environment:checking '/home/swpu/Desktop/Control-test/ROS2/install/motor' for CMake config files
+[7.874s] Level 1:colcon.colcon_core.shell:create_environment_hook('motor', 'cmake_prefix_path')
+[7.875s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/hook/cmake_prefix_path.ps1'
+[7.878s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/hook/cmake_prefix_path.dsv'
+[7.880s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/hook/cmake_prefix_path.sh'
+[7.884s] Level 1:colcon.colcon_core.environment:checking '/home/swpu/Desktop/Control-test/ROS2/install/motor/lib'
+[7.884s] Level 1:colcon.colcon_core.environment:checking '/home/swpu/Desktop/Control-test/ROS2/install/motor/bin'
+[7.885s] Level 1:colcon.colcon_core.environment:checking '/home/swpu/Desktop/Control-test/ROS2/install/motor/lib/pkgconfig/motor.pc'
+[7.886s] Level 1:colcon.colcon_core.environment:checking '/home/swpu/Desktop/Control-test/ROS2/install/motor/lib/python3.12/site-packages'
+[7.887s] Level 1:colcon.colcon_core.environment:checking '/home/swpu/Desktop/Control-test/ROS2/install/motor/bin'
+[7.889s] INFO:colcon.colcon_core.shell:Creating package script '/home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/package.ps1'
+[7.892s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/package.dsv'
+[7.895s] INFO:colcon.colcon_core.shell:Creating package script '/home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/package.sh'
+[7.898s] INFO:colcon.colcon_core.shell:Creating package script '/home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/package.bash'
+[7.900s] INFO:colcon.colcon_core.shell:Creating package script '/home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/package.zsh'
+[7.902s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/swpu/Desktop/Control-test/ROS2/install/motor/share/colcon-core/packages/motor)
+[11.324s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/swpu/Desktop/Control-test/ROS2/src/imu': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/swpu/Desktop/Control-test/ROS2/build/imu/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/swpu/Desktop/Control-test/ROS2/install/imu/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/imu build --build-base /home/swpu/Desktop/Control-test/ROS2/build/imu/build install --record /home/swpu/Desktop/Control-test/ROS2/build/imu/install.log --single-version-externally-managed install_data
+[11.351s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/swpu/Desktop/Control-test/ROS2/src/carm': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/swpu/Desktop/Control-test/ROS2/build/carm/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/carm build --build-base /home/swpu/Desktop/Control-test/ROS2/build/carm/build install --record /home/swpu/Desktop/Control-test/ROS2/build/carm/install.log --single-version-externally-managed install_data
+[14.950s] Level 1:colcon.colcon_core.environment:checking '/home/swpu/Desktop/Control-test/ROS2/install/carm' for CMake module files
+[14.955s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/swpu/Desktop/Control-test/ROS2/src/carm' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/swpu/Desktop/Control-test/ROS2/build/carm/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/carm build --build-base /home/swpu/Desktop/Control-test/ROS2/build/carm/build install --record /home/swpu/Desktop/Control-test/ROS2/build/carm/install.log --single-version-externally-managed install_data
+[14.961s] Level 1:colcon.colcon_core.environment:checking '/home/swpu/Desktop/Control-test/ROS2/install/carm' for CMake config files
+[14.969s] Level 1:colcon.colcon_core.environment:checking '/home/swpu/Desktop/Control-test/ROS2/install/carm/lib'
+[14.969s] Level 1:colcon.colcon_core.environment:checking '/home/swpu/Desktop/Control-test/ROS2/install/carm/bin'
+[14.970s] Level 1:colcon.colcon_core.environment:checking '/home/swpu/Desktop/Control-test/ROS2/install/carm/lib/pkgconfig/carm.pc'
+[14.972s] Level 1:colcon.colcon_core.environment:checking '/home/swpu/Desktop/Control-test/ROS2/install/carm/lib/python3.12/site-packages'
+[14.973s] Level 1:colcon.colcon_core.shell:create_environment_hook('carm', 'pythonpath')
+[14.974s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/swpu/Desktop/Control-test/ROS2/install/carm/share/carm/hook/pythonpath.ps1'
+[14.979s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/swpu/Desktop/Control-test/ROS2/install/carm/share/carm/hook/pythonpath.dsv'
+[14.983s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/swpu/Desktop/Control-test/ROS2/install/carm/share/carm/hook/pythonpath.sh'
+[14.990s] Level 1:colcon.colcon_core.environment:checking '/home/swpu/Desktop/Control-test/ROS2/install/carm/bin'
+[14.991s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(carm)
+[14.993s] INFO:colcon.colcon_core.shell:Creating package script '/home/swpu/Desktop/Control-test/ROS2/install/carm/share/carm/package.ps1'
+[15.000s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/swpu/Desktop/Control-test/ROS2/install/carm/share/carm/package.dsv'
+[15.006s] INFO:colcon.colcon_core.shell:Creating package script '/home/swpu/Desktop/Control-test/ROS2/install/carm/share/carm/package.sh'
+[15.012s] INFO:colcon.colcon_core.shell:Creating package script '/home/swpu/Desktop/Control-test/ROS2/install/carm/share/carm/package.bash'
+[15.017s] INFO:colcon.colcon_core.shell:Creating package script '/home/swpu/Desktop/Control-test/ROS2/install/carm/share/carm/package.zsh'
+[15.022s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/swpu/Desktop/Control-test/ROS2/install/carm/share/colcon-core/packages/carm)
+[15.072s] Level 1:colcon.colcon_core.environment:checking '/home/swpu/Desktop/Control-test/ROS2/install/imu' for CMake module files
+[15.075s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/swpu/Desktop/Control-test/ROS2/src/imu' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/swpu/Desktop/Control-test/ROS2/build/imu/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/swpu/Desktop/Control-test/ROS2/install/imu/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/imu build --build-base /home/swpu/Desktop/Control-test/ROS2/build/imu/build install --record /home/swpu/Desktop/Control-test/ROS2/build/imu/install.log --single-version-externally-managed install_data
+[15.078s] Level 1:colcon.colcon_core.environment:checking '/home/swpu/Desktop/Control-test/ROS2/install/imu' for CMake config files
+[15.081s] Level 1:colcon.colcon_core.environment:checking '/home/swpu/Desktop/Control-test/ROS2/install/imu/lib'
+[15.082s] Level 1:colcon.colcon_core.environment:checking '/home/swpu/Desktop/Control-test/ROS2/install/imu/bin'
+[15.083s] Level 1:colcon.colcon_core.environment:checking '/home/swpu/Desktop/Control-test/ROS2/install/imu/lib/pkgconfig/imu.pc'
+[15.084s] Level 1:colcon.colcon_core.environment:checking '/home/swpu/Desktop/Control-test/ROS2/install/imu/lib/python3.12/site-packages'
+[15.085s] Level 1:colcon.colcon_core.shell:create_environment_hook('imu', 'pythonpath')
+[15.086s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/swpu/Desktop/Control-test/ROS2/install/imu/share/imu/hook/pythonpath.ps1'
+[15.089s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/swpu/Desktop/Control-test/ROS2/install/imu/share/imu/hook/pythonpath.dsv'
+[15.092s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/swpu/Desktop/Control-test/ROS2/install/imu/share/imu/hook/pythonpath.sh'
+[15.096s] Level 1:colcon.colcon_core.environment:checking '/home/swpu/Desktop/Control-test/ROS2/install/imu/bin'
+[15.098s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(imu)
+[15.099s] INFO:colcon.colcon_core.shell:Creating package script '/home/swpu/Desktop/Control-test/ROS2/install/imu/share/imu/package.ps1'
+[15.103s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/swpu/Desktop/Control-test/ROS2/install/imu/share/imu/package.dsv'
+[15.106s] INFO:colcon.colcon_core.shell:Creating package script '/home/swpu/Desktop/Control-test/ROS2/install/imu/share/imu/package.sh'
+[15.109s] INFO:colcon.colcon_core.shell:Creating package script '/home/swpu/Desktop/Control-test/ROS2/install/imu/share/imu/package.bash'
+[15.111s] INFO:colcon.colcon_core.shell:Creating package script '/home/swpu/Desktop/Control-test/ROS2/install/imu/share/imu/package.zsh'
+[15.113s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/swpu/Desktop/Control-test/ROS2/install/imu/share/colcon-core/packages/imu)
+[15.115s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[15.117s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[15.118s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[15.119s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[15.147s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[15.148s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[15.148s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[15.224s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[15.225s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/swpu/Desktop/Control-test/ROS2/install/local_setup.ps1'
+[15.230s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/swpu/Desktop/Control-test/ROS2/install/_local_setup_util_ps1.py'
+[15.239s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/swpu/Desktop/Control-test/ROS2/install/setup.ps1'
+[15.244s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/swpu/Desktop/Control-test/ROS2/install/local_setup.sh'
+[15.248s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/swpu/Desktop/Control-test/ROS2/install/_local_setup_util_sh.py'
+[15.252s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/swpu/Desktop/Control-test/ROS2/install/setup.sh'
+[15.256s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/swpu/Desktop/Control-test/ROS2/install/local_setup.bash'
+[15.259s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/swpu/Desktop/Control-test/ROS2/install/setup.bash'
+[15.265s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/swpu/Desktop/Control-test/ROS2/install/local_setup.zsh'
+[15.268s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/swpu/Desktop/Control-test/ROS2/install/setup.zsh'

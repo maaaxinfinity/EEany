@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/wx/Control-test/ROS2/src/motor
+CMAKE_SOURCE_DIR = /home/swpu/Desktop/Control-test/ROS2/src/motor
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/wx/Control-test/ROS2/build/motor
+CMAKE_BINARY_DIR = /home/swpu/Desktop/Control-test/ROS2/build/motor
 
 # Utility rule file for motor_uninstall.
 
@@ -67,7 +67,7 @@ include CMakeFiles/motor_uninstall.dir/compiler_depend.make
 include CMakeFiles/motor_uninstall.dir/progress.make
 
 CMakeFiles/motor_uninstall:
-	/usr/bin/cmake -P /home/wx/Control-test/ROS2/build/motor/ament_cmake_uninstall_target/ament_cmake_uninstall_target.cmake
+	/usr/bin/cmake -P /home/swpu/Desktop/Control-test/ROS2/build/motor/ament_cmake_uninstall_target/ament_cmake_uninstall_target.cmake
 
 motor_uninstall: CMakeFiles/motor_uninstall
 motor_uninstall: CMakeFiles/motor_uninstall.dir/build.make
@@ -82,6 +82,6 @@ CMakeFiles/motor_uninstall.dir/clean:
 .PHONY : CMakeFiles/motor_uninstall.dir/clean
 
 CMakeFiles/motor_uninstall.dir/depend:
-	cd /home/wx/Control-test/ROS2/build/motor && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/wx/Control-test/ROS2/src/motor /home/wx/Control-test/ROS2/src/motor /home/wx/Control-test/ROS2/build/motor /home/wx/Control-test/ROS2/build/motor /home/wx/Control-test/ROS2/build/motor/CMakeFiles/motor_uninstall.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/swpu/Desktop/Control-test/ROS2/build/motor && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/swpu/Desktop/Control-test/ROS2/src/motor /home/swpu/Desktop/Control-test/ROS2/src/motor /home/swpu/Desktop/Control-test/ROS2/build/motor /home/swpu/Desktop/Control-test/ROS2/build/motor /home/swpu/Desktop/Control-test/ROS2/build/motor/CMakeFiles/motor_uninstall.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/motor_uninstall.dir/depend
 

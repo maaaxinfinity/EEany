@@ -80,7 +80,7 @@
 //         // Read sensor data using the persistent member motor objects
 //         pitch_data = motor_pitch_.readEncoderData();
 //         yaw_data = motor_yaw_.readEncoderData();
-        
+
 //         // --- Step 2: Calculate motor speeds from the last command ---
 //         auto desired_pitch_speed = msg->angular.y * pitch_kp + (0 - pitch_data["speed"]) * kd_pitch;
 //         auto desired_yaw_speed = msg->angular.z * yaw_kp + (0 - yaw_data["speed"]) * kd_yaw;
@@ -164,10 +164,9 @@ class MotorController : public rclcpp::Node
 {
 public:
     MotorController()
-    : Node("motor_controller")
+        : Node("motor_controller")
     {
         // Parameter declaration...
-
 
         // // Get all parameters...
         // yaw_alpha_ = this->get_parameter("alpha_yaw").as_double();
@@ -175,7 +174,6 @@ public:
         // motor_port_ = this->get_parameter("motor_port").as_string();
         // yaw_kp = this->get_parameter("Yaw_PID_Kp").as_double();
         // pitch_kp = this->get_parameter("Pitch_PID_Kp").as_double();
-
 
         this->declare_parameter<std::string>("motor_port", "/dev/ttyUSB0");
         this->declare_parameter<double>("Yaw_PID_Kp", 100.0);
@@ -221,8 +219,10 @@ private:
     void task()
     {
         RCLCPP_INFO(this->get_logger(), "Control task waiting for rclcpp to be ready...");
-        while (!rclcpp::ok()) {
-            if (!rclcpp::ok()) return; // Exit if shutdown is requested during setup
+        while (!rclcpp::ok())
+        {
+            if (!rclcpp::ok())
+                return; // Exit if shutdown is requested during setup
             std::this_thread::sleep_for(std::chrono::milliseconds(100));
         }
 
@@ -232,17 +232,17 @@ private:
         RCLCPP_INFO(this->get_logger(), "Control task started.");
         HaitaiMotor motor_pitch(motor_port_, 115200, 0x01, 1.0);
         HaitaiMotor motor_yaw(motor_port_, 115200, 0x02, 1.0);
-        
+
         RCLCPP_INFO(this->get_logger(), "Motors returning to origin...");
         motor_pitch.returnToOriginShortest();
         motor_yaw.returnToOriginShortest();
         std::this_thread::sleep_for(std::chrono::seconds(5));
         RCLCPP_INFO(this->get_logger(), "Motors homed.");
-        
+
         auto pitch_data = motor_pitch.absolutePositionControl(0);
         auto yaw_data = motor_yaw.absolutePositionControl(0);
         RCLCPP_INFO(this->get_logger(), "System calibrated. Entering control loop.");
-        
+
         // OPTIMIZATION 1: Declare the command variable OUTSIDE the loop.
         // This makes it "remember" the last command received.
         geometry_msgs::msg::Twist last_cmd_vel;
@@ -250,12 +250,12 @@ private:
         // OPTIMIZATION 3: Use a Rate object for efficient, stable loop timing.
         rclcpp::Rate loop_rate(200); // 100 Hz
 
-        while (rclcpp::ok()) 
+        while (rclcpp::ok())
         {
             // --- Step 1: Get the latest command ---
             {
                 std::lock_guard<std::mutex> lock(mutex_);
-                if(cmd_vel_.has_value())
+                if (cmd_vel_.has_value())
                 {
                     // A new command has arrived, update our persistent variable
                     last_cmd_vel = cmd_vel_.value();
@@ -264,12 +264,11 @@ private:
             }
 
             // --- Step 2: Calculate motor speeds from the last command ---
-            double desired_pitch_speed = last_cmd_vel.angular.y * pitch_kp+(0-pitch_data["speed"])*kd_yaw;
-            double desired_yaw_speed = last_cmd_vel.angular.z * yaw_kp+(0-yaw_data["speed"])*kd_pitch;
+            double desired_pitch_speed = last_cmd_vel.angular.y * pitch_kp + (0 - pitch_data["speed"]) * kd_yaw;
+            double desired_yaw_speed = last_cmd_vel.angular.z * yaw_kp + (0 - yaw_data["speed"]) * kd_pitch;
 
             // std::cout << std::fixed << std::setprecision(2)
             // << "Pitch (cmd | filtered): " << desired_pitch_speed << ", Yaw (cmd | filtered): " << desired_yaw_speed <<  std::endl;
-
 
             // OPTIMIZATION 2: Apply the filter and USE the result.
             // The filtered value is assigned back to the variable.
@@ -297,15 +296,15 @@ private:
     double kd_pitch{0.3};
 
     std::mutex mutex_;
-    std::string motor_port_="/dev/ttyUSB0";
+    std::string motor_port_ = "/dev/ttyUSB0";
     rclcpp::Subscription<geometry_msgs::msg::Twist>::SharedPtr cmd_vel_subscription_;
     std::optional<geometry_msgs::msg::Twist> cmd_vel_;
-    
+
     // OPTIMIZATION 4: Member variable for the thread
     std::thread control_thread_;
 };
 
-int main(int argc, char * argv[])
+int main(int argc, char *argv[])
 {
     rclcpp::init(argc, argv);
     rclcpp::spin(std::make_shared<MotorController>());

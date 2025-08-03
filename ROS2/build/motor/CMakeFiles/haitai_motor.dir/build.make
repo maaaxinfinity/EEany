@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/wx/Control-test/ROS2/src/motor
+CMAKE_SOURCE_DIR = /home/swpu/Desktop/Control-test/ROS2/src/motor
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/wx/Control-test/ROS2/build/motor
+CMAKE_BINARY_DIR = /home/swpu/Desktop/Control-test/ROS2/build/motor
 
 # Include any dependencies generated for this target.
 include CMakeFiles/haitai_motor.dir/depend.make
@@ -70,18 +70,18 @@ include CMakeFiles/haitai_motor.dir/progress.make
 include CMakeFiles/haitai_motor.dir/flags.make
 
 CMakeFiles/haitai_motor.dir/include/haitai_motor.cpp.o: CMakeFiles/haitai_motor.dir/flags.make
-CMakeFiles/haitai_motor.dir/include/haitai_motor.cpp.o: /home/wx/Control-test/ROS2/src/motor/include/haitai_motor.cpp
+CMakeFiles/haitai_motor.dir/include/haitai_motor.cpp.o: /home/swpu/Desktop/Control-test/ROS2/src/motor/include/haitai_motor.cpp
 CMakeFiles/haitai_motor.dir/include/haitai_motor.cpp.o: CMakeFiles/haitai_motor.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wx/Control-test/ROS2/build/motor/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/haitai_motor.dir/include/haitai_motor.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/haitai_motor.dir/include/haitai_motor.cpp.o -MF CMakeFiles/haitai_motor.dir/include/haitai_motor.cpp.o.d -o CMakeFiles/haitai_motor.dir/include/haitai_motor.cpp.o -c /home/wx/Control-test/ROS2/src/motor/include/haitai_motor.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/swpu/Desktop/Control-test/ROS2/build/motor/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/haitai_motor.dir/include/haitai_motor.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/haitai_motor.dir/include/haitai_motor.cpp.o -MF CMakeFiles/haitai_motor.dir/include/haitai_motor.cpp.o.d -o CMakeFiles/haitai_motor.dir/include/haitai_motor.cpp.o -c /home/swpu/Desktop/Control-test/ROS2/src/motor/include/haitai_motor.cpp
 
 CMakeFiles/haitai_motor.dir/include/haitai_motor.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/haitai_motor.dir/include/haitai_motor.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/wx/Control-test/ROS2/src/motor/include/haitai_motor.cpp > CMakeFiles/haitai_motor.dir/include/haitai_motor.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/swpu/Desktop/Control-test/ROS2/src/motor/include/haitai_motor.cpp > CMakeFiles/haitai_motor.dir/include/haitai_motor.cpp.i
 
 CMakeFiles/haitai_motor.dir/include/haitai_motor.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/haitai_motor.dir/include/haitai_motor.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/wx/Control-test/ROS2/src/motor/include/haitai_motor.cpp -o CMakeFiles/haitai_motor.dir/include/haitai_motor.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/swpu/Desktop/Control-test/ROS2/src/motor/include/haitai_motor.cpp -o CMakeFiles/haitai_motor.dir/include/haitai_motor.cpp.s
 
 # Object files for target haitai_motor
 haitai_motor_OBJECTS = \
@@ -93,7 +93,7 @@ haitai_motor_EXTERNAL_OBJECTS =
 libhaitai_motor.a: CMakeFiles/haitai_motor.dir/include/haitai_motor.cpp.o
 libhaitai_motor.a: CMakeFiles/haitai_motor.dir/build.make
 libhaitai_motor.a: CMakeFiles/haitai_motor.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/wx/Control-test/ROS2/build/motor/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX static library libhaitai_motor.a"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/swpu/Desktop/Control-test/ROS2/build/motor/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX static library libhaitai_motor.a"
 	$(CMAKE_COMMAND) -P CMakeFiles/haitai_motor.dir/cmake_clean_target.cmake
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/haitai_motor.dir/link.txt --verbose=$(VERBOSE)
 
@@ -106,6 +106,6 @@ CMakeFiles/haitai_motor.dir/clean:
 .PHONY : CMakeFiles/haitai_motor.dir/clean
 
 CMakeFiles/haitai_motor.dir/depend:
-	cd /home/wx/Control-test/ROS2/build/motor && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/wx/Control-test/ROS2/src/motor /home/wx/Control-test/ROS2/src/motor /home/wx/Control-test/ROS2/build/motor /home/wx/Control-test/ROS2/build/motor /home/wx/Control-test/ROS2/build/motor/CMakeFiles/haitai_motor.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/swpu/Desktop/Control-test/ROS2/build/motor && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/swpu/Desktop/Control-test/ROS2/src/motor /home/swpu/Desktop/Control-test/ROS2/src/motor /home/swpu/Desktop/Control-test/ROS2/build/motor /home/swpu/Desktop/Control-test/ROS2/build/motor /home/swpu/Desktop/Control-test/ROS2/build/motor/CMakeFiles/haitai_motor.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/haitai_motor.dir/depend
 

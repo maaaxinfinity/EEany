@@ -54,10 +54,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/wx/Control-test/ROS2/src/motor
+CMAKE_SOURCE_DIR = /home/swpu/Desktop/Control-test/ROS2/src/motor
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/wx/Control-test/ROS2/build/motor
+CMAKE_BINARY_DIR = /home/swpu/Desktop/Control-test/ROS2/build/motor
 
 #=============================================================================
 # Directory level rules for the build root directory
@@ -85,14 +85,14 @@ clean: CMakeFiles/imu_get.dir/clean
 CMakeFiles/haitai_motor.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/haitai_motor.dir/build.make CMakeFiles/haitai_motor.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/haitai_motor.dir/build.make CMakeFiles/haitai_motor.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/wx/Control-test/ROS2/build/motor/CMakeFiles --progress-num=1,2 "Built target haitai_motor"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/swpu/Desktop/Control-test/ROS2/build/motor/CMakeFiles --progress-num=1,2 "Built target haitai_motor"
 .PHONY : CMakeFiles/haitai_motor.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/haitai_motor.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/wx/Control-test/ROS2/build/motor/CMakeFiles 2
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/swpu/Desktop/Control-test/ROS2/build/motor/CMakeFiles 2
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/haitai_motor.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/wx/Control-test/ROS2/build/motor/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/swpu/Desktop/Control-test/ROS2/build/motor/CMakeFiles 0
 .PHONY : CMakeFiles/haitai_motor.dir/rule
 
 # Convenience name for target.
@@ -111,14 +111,14 @@ CMakeFiles/haitai_motor.dir/clean:
 CMakeFiles/uninstall.dir/all: CMakeFiles/motor_uninstall.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/uninstall.dir/build.make CMakeFiles/uninstall.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/uninstall.dir/build.make CMakeFiles/uninstall.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/wx/Control-test/ROS2/build/motor/CMakeFiles --progress-num= "Built target uninstall"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/swpu/Desktop/Control-test/ROS2/build/motor/CMakeFiles --progress-num= "Built target uninstall"
 .PHONY : CMakeFiles/uninstall.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/uninstall.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/wx/Control-test/ROS2/build/motor/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/swpu/Desktop/Control-test/ROS2/build/motor/CMakeFiles 0
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/uninstall.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/wx/Control-test/ROS2/build/motor/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/swpu/Desktop/Control-test/ROS2/build/motor/CMakeFiles 0
 .PHONY : CMakeFiles/uninstall.dir/rule
 
 # Convenience name for target.
@@ -137,14 +137,14 @@ CMakeFiles/uninstall.dir/clean:
 CMakeFiles/motor_uninstall.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/motor_uninstall.dir/build.make CMakeFiles/motor_uninstall.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/motor_uninstall.dir/build.make CMakeFiles/motor_uninstall.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/wx/Control-test/ROS2/build/motor/CMakeFiles --progress-num= "Built target motor_uninstall"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/swpu/Desktop/Control-test/ROS2/build/motor/CMakeFiles --progress-num= "Built target motor_uninstall"
 .PHONY : CMakeFiles/motor_uninstall.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/motor_uninstall.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/wx/Control-test/ROS2/build/motor/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/swpu/Desktop/Control-test/ROS2/build/motor/CMakeFiles 0
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/motor_uninstall.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/wx/Control-test/ROS2/build/motor/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/swpu/Desktop/Control-test/ROS2/build/motor/CMakeFiles 0
 .PHONY : CMakeFiles/motor_uninstall.dir/rule
 
 # Convenience name for target.
@@ -163,14 +163,14 @@ CMakeFiles/motor_uninstall.dir/clean:
 CMakeFiles/imu_get.dir/all: CMakeFiles/haitai_motor.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/imu_get.dir/build.make CMakeFiles/imu_get.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/imu_get.dir/build.make CMakeFiles/imu_get.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/wx/Control-test/ROS2/build/motor/CMakeFiles --progress-num=3,4 "Built target imu_get"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/swpu/Desktop/Control-test/ROS2/build/motor/CMakeFiles --progress-num=3,4 "Built target imu_get"
 .PHONY : CMakeFiles/imu_get.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/imu_get.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/wx/Control-test/ROS2/build/motor/CMakeFiles 4
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/swpu/Desktop/Control-test/ROS2/build/motor/CMakeFiles 4
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/imu_get.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/wx/Control-test/ROS2/build/motor/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/swpu/Desktop/Control-test/ROS2/build/motor/CMakeFiles 0
 .PHONY : CMakeFiles/imu_get.dir/rule
 
 # Convenience name for target.

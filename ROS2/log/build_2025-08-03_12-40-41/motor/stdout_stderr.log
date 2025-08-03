@@ -1,0 +1,33 @@
+[ 25%] [32mBuilding CXX object CMakeFiles/haitai_motor.dir/include/haitai_motor.cpp.o[0m
+[01m[K/home/swpu/Desktop/Control-test/ROS2/src/motor/include/haitai_motor.cpp:[m[K In member function ‘[01m[Kstd::vector<unsigned char> HaitaiMotor::[01;32m[KsendAndReceive[m[K(uint8_t, const std::vector<unsigned char>&, int)[m[K’:
+[01m[K/home/swpu/Desktop/Control-test/ROS2/src/motor/include/haitai_motor.cpp:277:13:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kseq[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  277 |     uint8_t [01;35m[Kseq[m[K = response[1];
+      |             [01;35m[K^~~[m[K
+[01m[K/home/swpu/Desktop/Control-test/ROS2/src/motor/include/haitai_motor.cpp:293:14:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kcrc_received[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  293 |     uint16_t [01;35m[Kcrc_received[m[K = response[data_end] | (response[data_end + 1] << 8);
+      |              [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/swpu/Desktop/Control-test/ROS2/src/motor/include/haitai_motor.cpp:294:14:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kcrc_calculated[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  294 |     uint16_t [01;35m[Kcrc_calculated[m[K = calculateCRC16(std::vector<uint8_t>(response.begin(), response.begin() + data_end));
+      |              [01;35m[K^~~~~~~~~~~~~~[m[K
+[ 50%] [32m[1mLinking CXX static library libhaitai_motor.a[0m
+[ 50%] Built target haitai_motor
+[ 75%] [32m[1mLinking CXX executable imu_get[0m
+[100%] Built target imu_get
+-- Install configuration: ""
+-- Installing: /home/swpu/Desktop/Control-test/ROS2/install/motor/lib/motor/imu_get
+-- Set non-toolchain portion of runtime path of "/home/swpu/Desktop/Control-test/ROS2/install/motor/lib/motor/imu_get" to ""
+-- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/ament_index/resource_index/package_run_dependencies/motor
+-- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/ament_index/resource_index/parent_prefix_path/motor
+-- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/environment/ament_prefix_path.sh
+-- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/environment/path.sh
+-- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/environment/path.dsv
+-- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/local_setup.bash
+-- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/local_setup.sh
+-- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/local_setup.zsh
+-- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/local_setup.dsv
+-- Installing: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/package.dsv
+-- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/ament_index/resource_index/packages/motor
+-- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/cmake/motorConfig.cmake
+-- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/cmake/motorConfig-version.cmake
+-- Up-to-date: /home/swpu/Desktop/Control-test/ROS2/install/motor/share/motor/package.xml
