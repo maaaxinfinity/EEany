@@ -79,5 +79,6 @@
         "shared_mutex": "cpp",
         "stdfloat": "cpp",
         "valarray": "cpp"
-    }
+    },
+    "cmake.sourceDirectory": "/home/wx/end/Control-test/motor_cpp"
 }
